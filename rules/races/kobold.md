@@ -1,10 +1,10 @@
 ---
-name: Steppe Kobold
+name: Kobold
 kind: Race
 source: Homebrew
 icon: type-dragon
 ---
-# Steppe Kobold (Race)
+# Kobold (Race)
 
 Wild kobolds of the mountains and canyons who call themselves heirs of the dragons. The Monsters of the Multiverse kobold rules, unchanged.
 
