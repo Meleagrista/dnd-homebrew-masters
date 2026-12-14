@@ -1,0 +1,34 @@
+# Challenge rating inputs. Everything that changes a number is listed here; the base
+# numbers (HP, AC, DC, attacks) come from the stat block. See guides/reference/challenge-rating.md.
+name: Nyxara
+pronoun: she
+page: npc.html
+
+defense:
+  hp_multiplier: none
+  hp_bonus:
+    - {name: Strength of the Grave, rule: house, value: 7, prose: Strength of the Grave adds about 7 more}
+  ac_bonus:
+    - {name: Flying, rule: flying, value: 2, prose: flying}
+    - {name: Shield, rule: spell, value: 2, prose: "*shield*"}
+    - {name: Additional Save, rule: saves, value: 2, prose: three saves}
+    - {name: Magic Resistance, rule: magic-resistance, value: 2, prose: Magic Resistance}
+
+offense:
+  compare: dc
+  compare_from: Spellcasting
+  compare_bonus: []
+  rounds:
+    - summary: twinned *blight*
+      damage:
+        - {name: "blight (4th level, twinned)", dice: 8d8, times: 1, targets: 2}
+    - summary: "*fireball*, two targets"
+      damage:
+        - {name: fireball (3rd level), dice: 8d6, times: 1, targets: 2}
+    - summary: "*fireball*, two targets"
+      damage:
+        - {name: fireball (3rd level), dice: 8d6, times: 1, targets: 2}
+
+final:
+  rounding: none
+  rounding_reason: ""

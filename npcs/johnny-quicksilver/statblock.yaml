@@ -1,0 +1,105 @@
+# Stat block (page 2). Numbers are worked out from scores and proficiency; see guides/reference/npc-details.md.
+name: Jonathan “Quicksilver” Sterling
+short_name: Johnny
+pronoun: he
+size: Medium
+type: humanoid (human)
+alignment: chaotic neutral
+armor_class:
+  value: 16
+  note: Armor of Shadows
+hit_points:
+  dice: 8d8
+  maximum: true
+speed: 30 ft.
+proficiency: 3
+scores:
+  STR: 10
+  DEX: 14
+  CON: 14
+  INT: 12
+  WIS: 14
+  CHA: 20
+saving_throws:
+- DEX
+- WIS
+- CHA
+skills:
+  proficient:
+  - Deception
+  - Investigation
+  - Persuasion
+  - Sleight of Hand
+  - Stealth
+  expertise: []
+damage_resistances: lightning, necrotic
+senses: ''
+languages: Common, Thieves' Cant, plus two other languages
+challenge: 7
+spellcasting:
+  class: warlock
+  level: 8
+  ability: CHA
+  spells:
+    cantrips: [eldritch blast, lightning lure, prestidigitation, shocking grasp, thaumaturgy, thunderclap]
+    at_will: [detect magic, mage armor]
+    1: [feather fall, thunderwave]
+    2: [heat metal, knock]
+    3: [call lightning, fly, lightning bolt, thunder step]
+    4: [freedom of movement]
+  glance:
+    agonizing_blast: true
+    damage_bonus: {lightning: CHA}        # Elemental Affinity
+    order: [eldritch blast, lightning lure, shocking grasp, thunderclap, lightning bolt, call lightning, thunder step, thunderwave, heat metal]
+    notes:
+      shocking grasp: advantage vs. metal armor; no reactions until its next turn
+      lightning bolt: 5 ft. wide
+      thunder step: he teleports up to 90 ft.
+      thunderwave: pushed 10 ft. on a failure
+    summary:
+      lightning lure: one creature within 15 ft.; DC {DC} Str save (with disadvantage) or pulled 10 ft. toward him, taking {DAMAGE} if it ends within 5 ft.
+      call lightning: open sky only. An action each turn, a bolt within 120 ft.; 5-ft. radius, DC {DC} Dex save, {DAMAGE}, half on a success
+      heat metal: a metal object within 60 ft.; {DAMAGE} to its holder, again as a bonus action each turn. Con save or drop it, or disadvantage on attacks and checks
+    closing: His remaining cantrips are *prestidigitation* for small tricks and *thaumaturgy* to make his voice boom or his flames flicker. He also knows *fly* (concentration, 60 ft. flying speed, up to two creatures), *freedom of movement*, *feather fall* and *knock*, and casts *detect magic* and *mage armor* at will.
+traits:
+- name: Silver Tongue
+  text: Wisdom (Insight) checks made to tell whether Johnny is lying have disadvantage.
+- name: Collected Souls
+  text: Johnny can hold up to 8 soul dice (d6s), the debts of those who died under his mark. Whenever a creature bearing his Mark of Death dies, he gains one soul die.
+- name: Favorable Omen
+  text: When Johnny makes an attack roll, ability check, or saving throw, or when a creature makes an attack roll against him, he can expend one soul die after seeing the d20 but before the outcome is determined. He rolls the die and adds the number to his own roll or subtracts it from the attacker's.
+- name: Eye of the Storm
+  text: Each creature within 30 feet of Johnny has disadvantage on saving throws against any spell that deals lightning damage.
+- name: Elemental Affinity
+  text: When Johnny casts a spell that deals lightning damage, he adds his Charisma modifier ({CHA}) to one damage roll of that spell.
+- name: Agonizing Blast
+  text: When Johnny hits a creature with *eldritch blast*, he adds his Charisma modifier ({CHA}) to the damage.
+- name: Eldritch Mind
+  text: Johnny has advantage on Constitution saving throws that he makes to maintain concentration on a spell.
+- name: Eldritch Sight
+  text: Johnny can cast *detect magic* at will, without expending a spell slot.
+- name: Armor of Shadows
+  text: Johnny can cast *mage armor* on himself at will, without expending a spell slot.
+actions:
+- name: Dagger
+  attack:
+    type: Melee or Ranged Weapon Attack
+    ability: DEX
+    range: reach 5 ft. or range 20/60 ft.
+    target: one target
+    damage:
+    - dice: 1d4
+      type: piercing
+- name: Khazaash's Toll
+  text: Johnny expends all his soul dice (minimum 1) and rolls them. The creature bearing his Mark of Death, if within 60 feet of him, must make a DC {DC} Charisma saving throw. On a failed save, the target dies if its current hit points are equal to or less than the total; otherwise it takes necrotic damage equal to the total. On a successful save, it takes half as much damage.
+bonus_actions:
+- name: Light Fingers
+  text: Johnny makes a Dexterity (Sleight of Hand) check contested by the Wisdom (Perception) check of a creature within 5 feet of him. If he wins, he steals one object the creature is wearing or carrying but not holding.
+- name: Stormborne Stride
+  text: If Johnny casts a spell that deals lightning or thunder damage this turn, including a cantrip, he can fly up to 30 feet. This movement doesn't provoke opportunity attacks, and he must end it on a solid surface.
+- name: Mark of Death
+  text: Johnny marks one living creature he can see within 60 feet of him for 1 minute. Only one creature can bear the mark at a time; undead and constructs are immune. If the marked creature dies, Johnny can move the mark to a new creature as a bonus action.
+reactions:
+- name: Transferred Debt
+  uses: short rest
+  text: When Johnny takes damage from a source he can see, he can redirect it to the creature bearing his Mark of Death, if that creature is within 60 feet of him. Johnny takes none of that damage. Roll a d6. The marked creature takes the damage as necrotic damage, split as evenly as possible across that many of its turns, starting with its next turn. If it dies first, the remaining damage is lost.

@@ -1,0 +1,119 @@
+# Stat block (page 2). Numbers are worked out from scores and proficiency; see guides/reference/npc-details.md.
+name: Skellug
+pronoun: he
+size: Medium
+type: fey (satyr)
+alignment: chaotic evil
+armor_class:
+  value: 18
+  note: +1 scale mail
+hit_points:
+  dice: 8d10
+  maximum: true
+speed: 40 ft., climb 40 ft., swim 40 ft.
+proficiency: 3
+scores:
+  STR: 8
+  DEX: 18
+  CON: 16
+  INT: 8
+  WIS: 20
+  CHA: 14
+saving_throws:
+- STR
+- DEX
+skills:
+  proficient:
+  - Deception
+  - Performance
+  - Persuasion
+  - Sleight of Hand
+  - Stealth
+  expertise:
+  - Perception
+  bonus:
+  - skill: Deception
+    ability: WIS
+    reason: Otherworldly Glamour
+  - skill: Performance
+    ability: WIS
+    reason: Otherworldly Glamour
+  - skill: Persuasion
+    ability: WIS
+    reason: Otherworldly Glamour
+damage_resistances: necrotic
+senses: ''
+languages: Abyssal, Common, Sylvan
+challenge: 7
+spellcasting:
+  class: ranger
+  level: 8
+  ability: WIS
+  extra: He can cast *speak with animals* and *beast sense* once each per day without a spell slot.
+  spells:
+    1: [charm person, hail of thorns, hunter's mark, speak with animals, zephyr strike]
+    2: [beast sense, misty step, spike growth, summon beast]
+  glance:
+    cast_at: {hail of thorns: 2}
+    order: [hunter's mark, hail of thorns, summon beast, spike growth, zephyr strike, charm person, misty step]
+    notes:
+      spike growth: difficult terrain, 5 (2d4) piercing damage for every 5 ft. moved
+      misty step: teleport up to 30 ft.
+    summary:
+      charm person: one humanoid within 30 ft.; DC {DC} Wis save or charmed for 1 hour
+      hunter's mark: one creature within 90 ft.; +3 (1d6) damage on each of his weapon hits, advantage on Perception and Survival checks to find it
+      hail of thorns: his next ranged weapon hit makes the target and each creature within 5 ft. of it succeed on a DC {DC} Dex save or take {DAMAGE} at 2nd level, half on a success
+      summon beast: "a bestial spirit (air, land or water) appears within 90 ft. and acts right after him; AC 13, 30 hit points (20 air); Maul {SPELL_ATTACK} to hit, 10 (1d8 + 6) piercing damage"
+      zephyr strike: "his movement doesn't provoke opportunity attacks; once, one weapon attack has advantage, deals an extra 4 (1d8) force damage on a hit, and his speed rises by 30 ft. that turn"
+    closing: He uses *speak with animals* and *beast sense* to scout, usually as rituals.
+traits:
+- name: Collected Souls
+  text: Skellug can hold up to 5 soul dice (d4s), the debts of those who died under his mark. Whenever a creature bearing his Mark of Death dies, he gains one soul die.
+- name: Favorable Omen
+  text: When Skellug makes an attack roll, ability check, or saving throw, or when a creature makes an attack roll against him, he can expend one soul die after seeing the d20 but before the outcome is determined. He rolls the die and adds the number to his own roll or subtracts it from the attacker's.
+- name: Dreadful Strikes
+  text: Once on each of Skellug's turns, when he hits a creature with a weapon, it takes an extra 2 (1d4) psychic damage. A creature can take this damage only once per turn.
+- name: Evasion
+  text: If Skellug is subjected to an effect that allows him to make a Dexterity saving throw to take only half damage, he instead takes no damage if he succeeds on the saving throw, and only half damage if he fails.
+- name: Favored Foe
+  uses: 3/day
+  text: When Skellug hits a creature with an attack, he can mark it for 1 minute (as if concentrating on a spell). The first time on each of his turns that he hits the marked creature, it takes an extra 3 (1d6) damage.
+- name: Land's Stride
+  text: Nonmagical difficult terrain costs Skellug no extra movement, and nonmagical plants don't slow or harm him. He has advantage on saving throws against plants that are magically created or manipulated to impede movement.
+- name: Magic Resistance
+  text: Skellug has advantage on saving throws against spells and other magical effects.
+- name: Mirthful Leaps
+  text: Whenever Skellug makes a long or high jump, he rolls a d8 and adds that many feet to the distance, even without a running start.
+- name: Beguiling Resolve
+  text: Skellug has advantage on saving throws against being charmed or frightened.
+actions:
+- multiattack: [{attack: [Shortsword, Elven Longbow], times: 2}]
+- name: Shortsword
+  attack:
+    type: Melee Weapon Attack
+    ability: DEX
+    range: reach 5 ft.
+    target: one target
+    damage:
+    - dice: 1d6
+      type: piercing
+- name: Elven Longbow
+  attack:
+    type: Ranged Weapon Attack
+    ability: DEX
+    range: range 150/600 ft.
+    target: one target
+    damage:
+    - dice: 1d10
+      type: piercing
+    to_hit_bonus: 2
+- name: Khazaash's Toll
+  text: Skellug expends all his soul dice (minimum 1) and rolls them. The creature bearing his Mark of Death, if within 60 feet of him, must make a DC {DC} Charisma saving throw. On a failed save, the target dies if its current hit points are equal to or less than the total; otherwise it takes necrotic damage equal to the total. On a successful save, it takes half as much damage.
+bonus_actions:
+- name: Mark of Death
+  text: Skellug marks one living creature he can see within 60 feet of him for 1 minute. Only one creature can bear the mark at a time; undead and constructs are immune. If the marked creature dies, he can move the mark to a new creature as a bonus action.
+- name: Off-Hand Shortsword
+  text: After making a Shortsword attack, Skellug makes one more Shortsword attack. *Hit:* 3 (1d6) piercing damage.
+reactions:
+- name: Beguiling Twist
+  text: When Skellug or a creature he can see within 120 feet of him succeeds on a saving throw against being charmed or frightened, he forces a different creature he can see within 120 feet of him to make a DC {DC} Wisdom saving throw. On a failure, the target is charmed or frightened by him (his choice) for 1 minute. It repeats the saving throw at the end of each of its turns, ending the effect on a success.
