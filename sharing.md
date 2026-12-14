@@ -7,7 +7,7 @@ The website has one copy per role. Each person logs in and gets only their copy,
 | Role | Sees |
 |---|---|
 | **Admin** | Everything: every DM's content, every spoiler, every character. |
-| **DM** | Every tab. Shared content, their own content, spoilers for DMs and their own named spoilers. Only the characters whose `dm` is them. |
+| **DM** | Every tab. Shared content, their own content, spoilers for DMs and their own named spoilers. The characters whose `dm` is them, and the ones they play themselves (`player` spelled like their DM name), without the spoilers of the DM who runs those. |
 | **Player** | Worldbuilding, Workshop, Characters (only their own) and Chronicles, plus the Reference catalogs. Shared content and the content of their characters' DMs. No spoilers. |
 | **Player without a character** | The same, without the Characters tab. |
 
