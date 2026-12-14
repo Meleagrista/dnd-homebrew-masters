@@ -1,0 +1,90 @@
+# Who sees what
+
+The website has one copy per role. Each person logs in and gets only their copy, so what they can't see isn't hidden: it isn't there at all, not even in the page source.
+
+## The roles
+
+| Role | Sees |
+|---|---|
+| **Admin** | Everything: every DM's content, every spoiler, every character. |
+| **DM** | Every tab. Shared content, their own content, spoilers for DMs and their own named spoilers. Only the characters whose `dm` is them. |
+| **Player** | Worldbuilding, Workshop, Characters (only their own) and Chronicles, plus the Reference catalogs. Shared content and the content of their characters' DMs. No spoilers. |
+| **Player without a character** | The same, without the Characters tab. |
+
+A DM with nothing of their own yet sees the shared content and no characters. The live home page on your computer always shows everything, like the admin.
+
+## Giving people access
+
+On the server, in `/srv/docker/dnd-homebrew/config/access.yaml`, one line per email:
+
+```yaml
+users:
+  you@gmail.com: admin
+  ana@gmail.com: dm Ana
+  martin@gmail.com: player Martín
+  martin.work@company.com: player Martín   # several emails can be the same person
+  friend@gmail.com: player                 # no character yet
+```
+
+- Names are matched without accents or capitals: `Martín`, `martin` and `MARTÍN` are the same.
+- A player's name is the `player` in their `character.json`. A DM's name is the one used in `owner`, `spoiler` and a character's `dm`.
+- Every email must also be allowed in the Cloudflare Access policy, or it can't log in.
+- Older lines still work: `dm` alone means admin, and a bare name (`Martín`) means that player.
+
+## Characters: which DM
+
+A character shows up for the DM named in its `dm` field (and for the admin):
+
+```json
+"player": "Martín",
+"dm": "Ana",
+```
+
+Without `dm`, only the admin sees the character (and its player).
+
+## Owner: content for one DM
+
+Add `owner: Ana` to the top of a file and only Ana, the admin and Ana's players (the players whose characters have `"dm": "Ana"`) see it. Without `owner`, everyone sees it as usual.
+
+| What | Where the line goes |
+|---|---|
+| NPC, monster | front matter of `npc.md` / `monster.md` |
+| World doc | its front matter |
+| Rule (race, subclass, feat, background...) | its front matter |
+| Spell | a top-level line in its `.yaml` |
+| Magic item | a comment on the first line of `item.html`: `<!-- owner: Ana -->` |
+
+NPCs and monsters are never shown to players anyway; `owner` keeps them from the other DMs.
+
+## Spoilers
+
+A whole file:
+
+| Line | Who sees it |
+|---|---|
+| `spoiler: true` | DMs and the admin, no players |
+| `spoiler: Ana` | Ana and the admin only |
+
+Part of a text (world docs, backstories, rules):
+
+```markdown
+The tower stands empty.
+
+::: spoiler
+The lich sleeps in the cellar.
+:::
+
+::: spoiler Ana
+Ana's table killed the lich in session 12.
+:::
+```
+
+Those who may see a spoiler get it in a dashed box marked "Spoiler · DMs only" or "Spoiler · Ana only". A spoiler block can't hold a `::: note` box.
+
+A link to a doc someone can't see becomes plain text for them, and the doc is left out of every list and History.
+
+## Good to know
+
+- NPC and monster pages are printed pages, built once: a `::: spoiler` block inside `npc.md` is not removed. Use `owner` or `spoiler` on the whole NPC instead.
+- Chronicles is the same for everyone (it's empty for now).
+- Spoilers and owners only matter on the website. The files are all in the repo, so anyone with access to the repo can read them.
