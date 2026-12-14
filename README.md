@@ -44,6 +44,7 @@ The toolkit's guides explain each format, step by step:
 | The world | [`guides/world.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/world.md) |
 | Every allowed value (tags, types, icons) | [`guides/pick-lists.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/pick-lists.md) |
 | Where each thing goes | [`guides/where-things-go.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/where-things-go.md) |
+| Who sees what: owners, spoilers, roles | [`guides/sharing.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/sharing.md) |
 
 Short version:
 
@@ -51,6 +52,8 @@ Short version:
 - **YAML files** (`statblock.yaml`, `loot.yaml`, `cr.yaml`, spells): two-space indent, no tabs. In stat block text write `{DC}`, `{CHA}`... instead of numbers.
 - **Art**: drop the original in `images/source/` and run `python dnd.py art <slug> <image> --bg none|white|black` in the toolkit; it makes the page portrait.
 - **Spanish versions**: `page.es.md` next to `page.md` is the same page in Spanish.
+- **For one DM**: `owner: Ana` at the top (front matter; a top-level line in a spell's `.yaml`; `<!-- owner: Ana -->` on the first line of `item.html`). Only Ana, the admin and Ana's players see it; without it every DM sees it.
+- **Spoilers**: `spoiler: true` hides a whole file from players, `spoiler: Ana` from everyone but Ana and the admin. In world docs and rules, `::: spoiler` … `:::` (or `::: spoiler Ana`) hides a part. They are left out of the website copies, not just hidden.
 
 ## Working on it
 
