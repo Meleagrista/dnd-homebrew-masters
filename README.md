@@ -44,7 +44,7 @@ The toolkit's guides explain each format, step by step:
 | The world | [`guides/world.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/world.md) |
 | Every allowed value (tags, types, icons) | [`guides/pick-lists.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/pick-lists.md) |
 | Where each thing goes | [`guides/where-things-go.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/where-things-go.md) |
-| Who sees what: owners, spoilers, roles | [`guides/sharing.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/sharing.md) |
+| Who sees what: owners, spoilers, roles | [`sharing.md`](sharing.md) |
 
 Short version:
 
