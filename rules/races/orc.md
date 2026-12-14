@@ -1,10 +1,10 @@
 ---
-name: Steppe Orc
+name: Orc
 kind: Race
 source: Homebrew
 icon: world-orc
 ---
-# Steppe Orc (Race)
+# Orc (Race)
 
 Steppe orcs take their name from the land they live in: rougher, coarser and thicker-skinned than their northern kin.
 
