@@ -1,0 +1,8 @@
+{
+  "_about": "Where each picture's face is, as fractions of the picture (x from the left, y from the top). The Races cards centre on it; a picture missing here is centred on the top of the figure.",
+  "harpy": [0.30, 0.43],
+  "reptilard": [0.40, 0.28],
+  "slime": [0.48, 0.13],
+  "steppe-kobold": [0.25, 0.33],
+  "steppe-orc": [0.38, 0.18]
+}
