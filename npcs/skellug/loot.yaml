@@ -1,0 +1,15 @@
+# Loot Dropped. Every key is required; use "" or [] for none. Format: guides/reference/npc-details.md.
+coins: 14 gp and 6 sp in a belt pouch
+gear: [thieves' tools, a quiver of 20 arrows, a coil of silk rope, a grappling hook]
+other: []
+items:
+  - name: Scale Mail, +1
+    type: Armor (scale mail)
+    rarity: rare
+    attunement: false
+    note: Armor of too high quality to be honestly his.
+  - name: Elven Longbow
+    type: Weapon (longbow)
+    rarity: uncommon
+    attunement: false
+    note: These bows are exclusive to forest elves; it is probably stolen.

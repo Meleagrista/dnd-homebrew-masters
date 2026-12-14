@@ -1,0 +1,2012 @@
+# Wild Magic Surge, d1000 mode (adapted: weak or non-D&D entries rewritten, 900-999 Jackpot range written for this repo). Pandemonium Incarnate by Sandro A.D. (Magical Games, Ink.), CC BY-NC 4.0: credit kept, non-commercial use.
+# Rolls run 000-999 (start: 0). [Text in brackets] is for the GM only.
+name: Wild Magic Surge
+topic: Wild Magic Surge
+mode: d1000
+die: d1000
+start: 0
+source: Pandemonium Incarnate, by Sandro A.D. (Magical Games, Ink.)
+license: CC BY-NC 4.0, adapted (many entries replaced or rewritten, 900–999 added)
+short: Pandemonium Incarnate
+intro: "Roll a d1000 (three d10s, or a d10 for the hundreds and a d100): the hundreds digit picks the theme, from Raw Chaos (000-099) to Elder Calling (800-899), and 900-999 is the Jackpot, a hundred legendary boons. Effects talk about the Caster (who rolled) and the Target (who the magic hit). Text in [brackets] is for the GM only: do not read it aloud. The original table holds crude language, gore, one-hit kills and campaign-changing events, so agree on it with your table first."
+entries:
+  - roll: 0
+    text: "Everything in a 30 ft. radius turns purple. Creatures in it have disadvantage on Stealth checks and can’t benefit from camouflage until the end of your next turn."
+  - roll: 1
+    text: "You and the nearest sentient thing switch bodies, but not positions. Permanently."
+  - roll: 2
+    text: "A highly aggressive Unicorn is ripped from the Aether and appears beside you."
+  - roll: 3
+    text: "A kindly Unicorn is ripped from the Aether and appears beside you."
+  - roll: 4
+    text: "You gain the favor of a legally distinctive eye-ball monster who is summoned to the field."
+  - roll: 5
+    text: "You gain the favor of a Bee Holder (a fellow who holds Bees) who is summoned to the field."
+  - roll: 6
+    text: "You belch out a booming, ghostly *thaumaturgy* roar. Every creature within 30 feet must succeed on a Wisdom save or be frightened of you until the start of your next turn."
+  - roll: 7
+    text: "You are empowered with Chaos and will make a Wild Magic roll for the next 2 Turns."
+  - roll: 8
+    text: "??? [Every weapon that attempts to DMG the Caster until their next turn is transformed into highly durable macaroni art.]"
+  - roll: 9
+    text: "You are granted a second head on your shoulders which you control. [It can be safely removed by severing it.]"
+  - roll: 10
+    text: "Every shoe on the field is filled with water. Each creature’s speed is reduced by 5 feet until the end of the next Turn."
+  - roll: 11
+    text: "Every shoe in a 20’ radius is filled with lava. This lava causes d10 DMG per turn."
+  - roll: 12
+    text: "??? [The next non-magical ranged attack’s ammo is replaced with a “BANG” flag.]"
+  - roll: 13
+    text: "One of your parents is ripped from the Aether and appears beside you. If they are dead, their corpse or ashes appear."
+  - roll: 14
+    text: "A health potion smacks against your Target’s head, ironically causing 3d4 DMG."
+  - roll: 15
+    text: "Everyone in a 20’ radius is incapacitated with laughter, including yourself. You may make a joke if you’d like."
+  - roll: 16
+    text: "Everyone in a 20’ radius is now dressed in clown attire, including yourself."
+  - roll: 17
+    text: "Everyone in a 20’ radius is now down to their underwear, their armor returned to their inventory. This includes you."
+  - roll: 18
+    text: "Your pockets are full of rats. They scatter into a swarm of rats that fights for you for 1 minute."
+  - roll: 19
+    text: "Your Target’s pockets are full of rats. A swarm of rats bursts out and attacks them (2d4 piercing damage, Dexterity save for half)."
+  - roll: 20
+    text: "You spawn a 40’ cube of molasses that spills on to the field, causing havoc."
+  - roll: 21
+    text: "Roll a dice at your target. Any token hit takes 2d10 DMG."
+  - roll: 22
+    text: "You roll out of the way to a new space, through solid matter if desired."
+  - roll: 23
+    text: "Any walls in a 30’ radius turn to hay."
+  - roll: 24
+    text: "Your bowels betray you at the worst possible moment. Every creature within 10 feet has disadvantage on attacks against you until the start of your next turn, out of sheer disgust."
+  - roll: 25
+    text: "A dead person is ripped through the Aether beside you. The bloody murder weapon is now in your hands."
+  - roll: 26
+    text: "You gain 150 lbs to distribute among you and your party as you see fit."
+  - roll: 27
+    text: "A magical air horn blasts across the field. Every creature within 60 feet makes a Constitution save or is deafened for 1 minute and loses concentration on any spell."
+  - roll: 28
+    text: "Rainbows cut through your soul and heal 2d10 DMG as you scream in agony."
+  - roll: 29
+    text: "You are unaffected by gravity for one turn and must perform a check to hold on to your rapidly moving planet."
+  - roll: 30
+    text: "A tavern bard who happened to witness this instantly writes a ballad about you. For the next week, commoners recognize you and you have advantage on Charisma checks against them."
+  - roll: 31
+    text: "A fully cooked pasta dinner is ripped through the Aether and appears in front of you."
+  - roll: 32
+    text: "Your Target is drenched in tomato sauce. They are slippery: they have disadvantage on grapples and creatures that love food are drawn to them for 1 minute."
+  - roll: 33
+    text: "A whirlwind of assorted vegetables is ripped through the Aether and hits your Target for 2d10 DMG."
+  - roll: 34
+    text: "Your tongue becomes prehensile for 1 hour. You can hold an object or open a door within 10 feet with it, and you can lash out with it as an unarmed strike for 1d4 bludgeoning damage."
+  - roll: 35
+    text: "Time of day advances 12 hours."
+  - roll: 36
+    text: "All glass on the field shatters causing 2d4 DMG to any Units beside it."
+  - roll: 37
+    text: "Your nose twitches and you can smell magic for 24 hours. You know the direction and school of any magic item or spell within 60 feet."
+  - roll: 38
+    text: "Your Target sneezes uncontrollably. At the start of their next two turns, they release a 15-foot cone of wind (as *gust of wind*) in a random direction."
+  - roll: 39
+    text: "Your Target is duplicated. The duplicate ages rapidly and will die of old age in 8 hours."
+  - roll: 40
+    text: "You gain a duplicate. Your duplicate ages rapidly and will die of old age in 72 hours."
+  - roll: 41
+    text: "Your Target’s head explodes."
+  - roll: 42
+    text: "Until your next turn, all DMG is determined by Fashion Competitions."
+  - roll: 43
+    text: "The field is stormed by a herd of corgis."
+  - roll: 44
+    text: "There is always a rock in your shoe for the next 24 hours. Reduce your Speed by 1."
+  - roll: 45
+    text: "You can respec your entire character."
+  - roll: 46
+    text: "Your footsteps are silent for 24 hours."
+  - roll: 47
+    text: "Your footsteps make a loud, clown-like squeaking noise for 24 hours."
+  - roll: 48
+    text: "You vomit 100 Gold."
+  - roll: 49
+    text: "Your Target vomits 100 Gold."
+  - roll: 50
+    text: "Your Target is inexplicably drowning and must make a save next turn not to suffocate."
+  - roll: 51
+    text: "Your Target is obsessed with making you happy and pleasing you."
+  - roll: 52
+    text: "Your Target shrinks to half their size."
+  - roll: 53
+    text: "Every creature on the field is outlined in blue light for 1 minute. As in *faerie fire*, none can benefit from invisibility, and attacks against them have advantage."
+  - roll: 54
+    text: "Make a wish. Literally anything you want. [The wish will come true in 48 hours if they still remember it.]"
+  - roll: 55
+    text: "Your size (and DMG) doubles for 1 Turn. Take 2d10 DMG if your head hits the ceiling as you grow."
+  - roll: 56
+    text: "Your Target turns into a sheep."
+  - roll: 57
+    text: "You and your Target instantly trade places."
+  - roll: 58
+    text: "You and the nearest ally instantly trade places, and both gain advantage on your next attack roll."
+  - roll: 59
+    text: "All foliage in a 30’ radius turns to spiders."
+  - roll: 60
+    text: "Your hair stands on end with static. Until your next turn, creatures that hit you with a melee attack take 1d4 lightning damage."
+  - roll: 61
+    text: "Your Target’s hair turns into writhing snakes for 1 minute. They can’t be surprised, but have disadvantage on Charisma checks."
+  - roll: 62
+    text: "It starts raining heavily on the field, even if you are indoors."
+  - roll: 63
+    text: "You fall into a vivid dream and are unconscious until the start of your next turn. When you wake, you have advantage on your next three d20 rolls and regain one 1st-level spell slot."
+  - roll: 64
+    text: "??? [Caster’s next d20 roll is a 1.]"
+  - roll: 65
+    text: "??? [Caster’s next d20 roll is a 20.]"
+  - roll: 66
+    text: "??? [Caster’s next d20 roll is a 99.]"
+  - roll: 67
+    text: "A rift in the ground drops you and your Target 10 feet down. Each of you takes 1d6 bludgeoning damage and ends prone."
+  - roll: 68
+    text: "A booming voice from nowhere declares you the Chosen of Chaos. For 1 minute you may reroll one d20 per turn, keeping the new result."
+  - roll: 69
+    text: "Your Target is coated in a thin layer of melted cheese. Their AC is reduced by 2, and every rat, dog and goblin within 60 feet is drawn to them for 1 minute."
+  - roll: 70
+    text: "Everyone on the field is turned into felt puppets (with weakness to fire) for 24 hours."
+  - roll: 71
+    text: "You must talk in an “Adowabwe voiwce UwU” until your next Long Rest."
+  - roll: 72
+    text: "You explode dealing 3d20 DMG to all adjacent Units. You inexplicably survive at 1 HP."
+  - roll: 73
+    text: "The room is filled with the sound of cacophonous bagpipes, making communication impossible for the next 15 minutes."
+  - roll: 74
+    text: "A giant loaf of bread falls on you and your Target, each taking 1d6 bludgeoning damage. It then splits into 2 days of rations for each of you."
+  - roll: 75
+    text: "For the next turn you only have a head, 2 hands and 2 feet. If you didn’t have any of these appendages you briefly gain them."
+  - roll: 76
+    text: "For the next turn your Target only has a head, 2 hands and 2 feet. If they didn’t have any of these appendages they briefly gain them."
+  - roll: 77
+    text: "Gain 3 Wild Magic Poprocks. [Eating one causes a Wild Magic Roll and takes no actions. They taste sour and sweet at the same time.]"
+  - roll: 78
+    text: "You speak every language! But you can’t understand most of them… yet."
+  - roll: 79
+    text: "You understand every language! But you can’t speak most of them… Yet."
+  - roll: 80
+    text: "Your hair is now rainbow colored. Gain +1 CHA! [Any Natural 1 CHA Checks to seduce now cause the Target’s head to explode.]"
+  - roll: 81
+    text: "Your Target’s attire changes based off your desire."
+  - roll: 82
+    text: "Your Target’s armor vanishes in a puff of smoke and reappears folded on the ground nearby. They must spend an action to don it again, and their AC drops in the meantime."
+  - roll: 83
+    text: "The field fills with a soothing lute melody. Every creature regains 1d6 hit points at the start of its next turn, enemies included."
+  - roll: 84
+    text: "A mischievous goose steals your weapon. You must chase it down to recover it."
+  - roll: 85
+    text: "Your pockets are full of spaghetti. You can pull a 30-foot rope of it that is as strong as hemp rope and edible."
+  - roll: 86
+    text: "Your blood turns to liquid luck. Until the end of your next turn, you can add 1d6 to any attack roll, saving throw or ability check."
+  - roll: 87
+    text: "You hear the voice of the GM narrate the results of your roll. Gain +1 INT or WIS."
+  - roll: 88
+    text: "A plush toy of your choosing animates as a tiny familiar (as *find familiar*) and stays with you until the next dawn."
+  - roll: 89
+    text: "Your weapon now talks."
+  - roll: 90
+    text: "Your Target’s weapon now talks."
+  - roll: 91
+    text: "You and your Target gain the same Random Curse (pg. 21). As a free action you can bond over this."
+  - roll: 92
+    text: "You and your Target switch vision for 3 hours."
+  - roll: 93
+    text: "A bucket of red paint is dropped on your Target, blinding them for 1 Turn."
+  - roll: 94
+    text: "You get a Tape Worm. It consumes 1d4 of all your healing until it is removed."
+  - roll: 95
+    text: "Your skin shimmers like a disco ball for 1 minute. You shed bright light in a 20-foot radius, and enemies that start their turn within 10 feet of you must succeed on a Constitution save or be blinded until the end of that turn."
+  - roll: 96
+    text: "You gain the ability to cast spells from your eyes without any components."
+  - roll: 97
+    text: "You learn a new instrument and gain proficiency with it. When you play it, creatures of your choice within 30 feet have advantage on their next save against being charmed or frightened."
+  - roll: 98
+    text: "Your target gains a mysterious shimmering potion. [Its function is inscrutable. The drinker of this potion is granted one wish.]"
+  - roll: 99
+    text: "You cause a butterfly to flap its wings, in turn causing a localized storm directly above your target. They are struck by lightning and take 5d20 DMG."
+  - roll: 100
+    text: "Your boots fill with seawater and sprout tiny fins. For 1 hour, you and your Target can walk on the surface of water."
+  - roll: 101
+    text: "You feel a storm a’ brewin’. [A violent storm will begin on the Caster’s next turn.]"
+  - roll: 102
+    text: "You must speak like a pirate for the next 24 hours."
+  - roll: 103
+    text: "Your target must speak like a pirate, permanently."
+  - roll: 104
+    text: "You gain a bucket of endless seawater. Once per turn you can pour it to flood or douse a 10-foot area."
+  - roll: 105
+    text: "A mop is violently ripped through the Aether and hist you and your Target for 2d10 DMG each."
+  - roll: 106
+    text: "You gain a silly pirate hat. While you wear it, you have advantage on saving throws against being frightened."
+  - roll: 107
+    text: "Your body is covered in barnacles. You gain +1 AC and resistance to bludgeoning damage for 1 hour, but your speed is reduced by 5 feet."
+  - roll: 108
+    text: "Your target is now covered in barnacles. +1 AC…"
+  - roll: 109
+    text: "All ground in a 30ft radius is covered in barnacles, becoming difficult terrain."
+  - roll: 110
+    text: "You gain a plank of wood. It can’t be destroyed or sunk, and holds up to 500 pounds on water."
+  - roll: 111
+    text: "Your hand becomes a hook. It is a magical weapon (1d6 slashing, finesse), and you have advantage on Strength (Athletics) checks to climb."
+  - roll: 112
+    text: "Your Target feels like they’re drowning for 1 minute."
+  - roll: 113
+    text: "You feel like you’re drowning until your next Turn."
+  - roll: 114
+    text: "A whirlpool opens beneath your Target. They must succeed on a Strength save or be pulled 15 feet in a random direction and take 2d6 bludgeoning damage."
+  - roll: 115
+    text: "You lose the ability to swim for a week."
+  - roll: 116
+    text: "Your Target loses the ability to swim for a week."
+  - roll: 117
+    text: "You gain the ability to swim, if you couldn’t already. If you could, you gain an extra set of gills!"
+  - roll: 118
+    text: "Your Target throws a salty insult on you, causing minor emotional DMG and granting you an Attack of Oppurtunity against the Target."
+  - roll: 119
+    text: "A school of silver fish bursts from your pockets. Enemies within 10 feet must succeed on a Dexterity save or be blinded until the start of your next turn."
+  - roll: 120
+    text: "Your Target is a porportionally sized lobster for the next 3 Turns."
+  - roll: 121
+    text: "One of your arms is replaced with a crab arm."
+  - roll: 122
+    text: "One of your ally’s arms is replaced with a tentacle arm."
+  - roll: 123
+    text: "You gain an additional tentacle arm."
+  - roll: 124
+    text: "Brine ice coats your weapon. For 1 hour, your attacks deal an extra 1d4 cold damage."
+  - roll: 125
+    text: "You can breathe under water for the next week."
+  - roll: 126
+    text: "You can only breathe under water for the next 24 hours. Gain a fishbowl helmet full of water, if no large body of water is nearby."
+  - roll: 127
+    text: "Your Target is covered in warm butter. For 1 hour they have advantage on checks to escape grapples, but disadvantage on checks to hold on to objects."
+  - roll: 128
+    text: "Your target’s weapon becomes a fish for the next hour. [Weapon stats are not retained.]"
+  - roll: 129
+    text: "Your weapon becomes a fish permanently. [Weapon stats are retained.]"
+  - roll: 130
+    text: "Your target’s pockets are full of heavy sea shells, halving their movement until they remove them."
+  - roll: 131
+    text: "Sea glass bound into your gear shimmers. For 1 hour, you and your allies within 30 feet have resistance to cold damage."
+  - roll: 132
+    text: "Gain a pet hermit crab. It can speak to you via telepathy. Its power allows you to use gain an additional d4 level d4 Spell Slots, or comprobable magical boons."
+  - roll: 133
+    text: "The field fills with an inspiring sea shanty, giving allies +1 to all Rolls for their next Turns."
+  - roll: 134
+    text: "You vomit sea water, then a small treasure: 2d6 gold coins."
+  - roll: 135
+    text: "Your Target vomits a stream of sea water. It pushes them back 10 feet and extinguishes any flames on them."
+  - roll: 136
+    text: "Your gear is now water-proof!"
+  - roll: 137
+    text: "Your Target’s metal armor and weapons rust. They have -1 to AC and -1 to attack rolls with metal weapons until their next long rest."
+  - roll: 138
+    text: "Your Target gains a dolphin mount."
+  - roll: 139
+    text: "You gain a dolphin mount."
+  - roll: 140
+    text: "You gain a historically accurate, weathered pirate hat."
+  - roll: 141
+    text: "A water elemental is ripped through the Aether and appears beside you. Flip a coin to see if its friendly."
+  - roll: 142
+    text: "Your Target is drenched and tangled in sticky seaweed. Their speed is halved until they spend an action to cut free."
+  - roll: 143
+    text: "You can speak with fish for the next week. Aquatic creatures are friendly to you, and you can ask for directions in water."
+  - roll: 144
+    text: "A mischievous aquatic spirit teaches you a sailor’s trick. For 1 day, you have advantage on Dexterity (Acrobatics) checks on ships and slippery surfaces."
+  - roll: 145
+    text: "A sea turtle sage whispers directions in your head. For 1 week you can’t be lost and always know true north."
+  - roll: 146
+    text: "A ship canon is ripped from the Aether and appears beside you. It’s loaded…"
+  - roll: 147
+    text: "A giant violent horseshoe crab bursts into the field and gains an immediate action. Afterwards everyone rerolls initiative with the crab included."
+  - roll: 148
+    text: "Your target gains a blunderbuss that shoots crabs."
+  - roll: 149
+    text: "A tidal wave hits you and your target moving you 20’ - Roll a d4 to determine direction."
+  - roll: 150
+    text: "You gain goggles that let you see clearly underwater and through fog. You have advantage on sight-based Wisdom (Perception) checks in mist or water."
+  - roll: 151
+    text: "You gain a brief but vivid flashback of a fishing trip you had with someone you cherish. +2 on your next Roll!"
+  - roll: 152
+    text: "A dinghy is ripped from the Aether and appears by you. Flip a coin to see if it’s below you or above you."
+  - roll: 153
+    text: "A dinghy is ripped from the Aether and appears by your Target. Flip a coin to see if it’s below or above them."
+  - roll: 154
+    text: "A portal to a realm of pure water opens beside you. For the next 3 turns it spills copious amounts of water onto the field."
+  - roll: 155
+    text: "Your shoes are full of sand. Half movement speed."
+  - roll: 156
+    text: "Your Target’s shoes are full of sand. Half movement speed. If your target does not have shoes they gain shoes… which are full of sand. Place wherever works."
+  - roll: 157
+    text: "You sink your Target’s battleship. If they have no battleship, you hear distant canon fire and they take 2d10 DMG from a rogue canon ball."
+  - roll: 158
+    text: "All books and scrolls on the field are now soaked in water and must be dried to be read."
+  - roll: 159
+    text: "You grow fins for 48 hours. You gain a swim speed equal to your walking speed."
+  - roll: 160
+    text: "You gain a fin permanently. You gain a swim speed equal to half your walking speed."
+  - roll: 161
+    text: "You grow shark teeth. You gain a bite attack (1d6 piercing), and each time it hits you regain 1d4 hit points."
+  - roll: 162
+    text: "Your target now has shark teeth. +2d4 DMG to any of their bites!"
+  - roll: 163
+    text: "A coconut crab with a blunderbuss is ripped from the Aether and appears beside you. It craves violence."
+  - roll: 164
+    text: "Your target’s mouth is full of crabs. They take 2d4 DMG each turn they don’t spit them out."
+  - roll: 165
+    text: "Your armor is full of crabs. Take 2d4 DMG each turn you don’t take off the armor or remove the crabs."
+  - roll: 166
+    text: "You reek of chum. Predatory beasts within 120 feet are drawn to you for 1 hour."
+  - roll: 167
+    text: "You gain a barnacled coin. When flipped, it lands however you call it, once. It then crumbles to sand."
+  - roll: 168
+    text: "A sandstorm kicks up, heavily obscuring a 20-foot radius around you and your Target for 1 minute."
+  - roll: 169
+    text: "The field becomes slippery for the next minute. Saves must be made to not trip."
+  - roll: 170
+    text: "The field floods ankle-deep for 1 minute. It becomes difficult terrain, fire damage is halved and lightning damage is increased by 1d6."
+  - roll: 171
+    text: "The severed tentacle of a juvenile kraken is ripped through the Aether and slaps your Target for 2d10 DMG."
+  - roll: 172
+    text: "The severed tentacle of a juvenile kraken is ripped through the Aether and slaps you for 2d10 DMG."
+  - roll: 173
+    text: "A ghostly ship’s bell tolls. You and your allies within 30 feet gain 10 temporary hit points."
+  - roll: 174
+    text: "A gentle wave lifts you and carries you 30 feet to any spot you can see, ignoring opportunity attacks."
+  - roll: 175
+    text: "A wave sweeps your Target 30 feet in a direction you choose and knocks them prone."
+  - roll: 176
+    text: "A barnacle covered chest appears on the field… [It holds 100 Gold!]"
+  - roll: 177
+    text: "A barnacle covered chest appears on the field… [It is a mimic.]"
+  - roll: 178
+    text: "A barnacle covered chest appears on the field… [It is cursed and will apply a Random Curse (pg. 21) to whoever opens it!]"
+  - roll: 179
+    text: "You gain a large water bag filled with piranhas."
+  - roll: 180
+    text: "Flip a coin to see if you or your Target is now covered in leeches. The leeches make you immune to poison but cause 1 DMG each Turn they aren’t removed."
+  - roll: 181
+    text: "A siren’s voice whispers in your ear. Once in the next hour you can issue a one-word command to a creature that can hear you, as with *command*."
+  - roll: 182
+    text: "A magnificent lobster dinner appears. Up to six creatures that eat it regain 1d8 hit points and remove one level of exhaustion."
+  - roll: 183
+    text: "A talking parrot is ripped from the Aether and appears on your shoulder. It’s friendly but will encourage greed."
+  - roll: 184
+    text: "A freshwater spring bubbles up on the field. Any creature that drinks from it regains 2d4 hit points, once."
+  - roll: 185
+    text: "A giant pearl is ripped from the Aether and hits you and your Target for 2d10 DMG."
+  - roll: 186
+    text: "A rain of silver fish falls on the field. The ground becomes slippery difficult terrain, and creatures must succeed on a Dexterity save when they move or fall prone."
+  - roll: 187
+    text: "A rousing sea shanty seizes you. For 1 hour you and your Target have advantage on Performance checks and can’t be charmed."
+  - roll: 188
+    text: "You gain a surfboard which you can inexplicably ride on for the rest of the encounter. It provides +10 Speed."
+  - roll: 189
+    text: "You gain the deed to a mysterious light house."
+  - roll: 190
+    text: "A mournful foghorn sounds. Every creature within 60 feet must succeed on a Wisdom save or be frightened until the start of your next turn."
+  - roll: 191
+    text: "You become incredibly superstitious about 3 things. [Choose one of their superstitions that’s 100% true.]"
+  - roll: 192
+    text: "You gain an indestructible oar. It functions as a +1 quarterstaff."
+  - roll: 193
+    text: "Flip a coin to see if you or your Target’s bottom half is now that of a fish."
+  - roll: 194
+    text: "Flip a coin to see if you or your Target’s top half is now that of a fish."
+  - roll: 195
+    text: "An accountant is bursts onto the field to inform you that you’ve gained an old pirate captain’s ship… and inherited their debts."
+  - roll: 196
+    text: "You gain a line of infinite fishing wire."
+  - roll: 197
+    text: "You and your Target now share a chain looped through an anchor between the two of you."
+  - roll: 198
+    text: "You gain a perfect mental map of everything within 3 miles of your current position. Take 5 DMG."
+  - roll: 199
+    text: "A dead kraken is ripped through the Aether and dropped on your target dealing 5d20 DMG."
+  - roll: 200
+    text: "Any time your hands touch metal you get shocked for 2d4 DMG. [This effect will wear off in 48 hours.]"
+  - roll: 201
+    text: "You learn the Cantrip “Jolt of Life” and can stabilize the dying simply by touching them."
+  - roll: 202
+    text: "You gain the Cantrip “Jolt of Death” and can zap someone for 4d4 DMG simply by touching them."
+  - roll: 203
+    text: "Any time your Target’s hands touch metal they are shocked for 2d10 DMG for the next hour."
+  - roll: 204
+    text: "Your mouth fills with sour sparks. You can spit a 10-foot line of lightning once in the next minute (2d6 lightning damage, Dexterity save for half)."
+  - roll: 205
+    text: "All metal in a 30’ Radius is electrically charged until your next turn."
+  - roll: 206
+    text: "A mighty wind blows through the field, pushing your Target 15’ closer to you. If you two connect, you both topple to the ground."
+  - roll: 207
+    text: "You learn a new language of your choice, and the secret to a minor magical trick: you know the *prestidigitation* cantrip."
+  - roll: 208
+    text: "You reveal a shocking secret to everyone. All creatures within 60 feet are stunned until the end of their next turn if they fail a Wisdom save."
+  - roll: 209
+    text: "Your target reveals a shocking secret to everyone."
+  - roll: 210
+    text: "A random party member reveals a shocking secret to everyone."
+  - roll: 211
+    text: "You feel a jolt of energy and no longer need to sleep for the next week to gain the benefits of resting."
+  - roll: 212
+    text: "You feel a jolt of energy and can no longer sleep, making each Long Rest a Short rest."
+  - roll: 213
+    text: "You feel a jolt of energy… followed by an immediate crash. Pass out for one turn and gain all the benefits of a Long Rest on awakening."
+  - roll: 214
+    text: "Your movement speed is doubled for the next hour."
+  - roll: 215
+    text: "Your Target’s movement speed is doubled for the next hour."
+  - roll: 216
+    text: "Your movement speed is increased by a factor of 10 for 30 minutes. You must perform checks not to hit walls or trip on objects in front of you."
+  - roll: 217
+    text: "Your Target moves like lightning giving them an extra action on their next turn."
+  - roll: 218
+    text: "You and your Target can move freely around the entire field with no restrictions for 10 minutes."
+  - roll: 219
+    text: "Your target’s weapon is now electrically charged."
+  - roll: 220
+    text: "Your weapon is now electrically charged."
+  - roll: 221
+    text: "Your weapon now has a gun built into it. If it was already a gun, build in another gun."
+  - roll: 222
+    text: "The field is covered in snow. It becomes difficult terrain, and creatures have advantage on Stealth checks while prone."
+  - roll: 223
+    text: "Your target is frozen in ice, perfectly preserved and protected until they break free or the ice thaws."
+  - roll: 224
+    text: "The field is covered in black ice until your next turn. All units who move must perform a save or fall."
+  - roll: 225
+    text: "You gain a bottle of lightning. When opened, it releases a 60-foot line of lightning (6d6 lightning damage, Dexterity save for half)."
+  - roll: 226
+    text: "You gain a bottle of thunder. When uncorked, creatures within 10 feet take 2d6 thunder damage (Constitution save for half) and are deafened until your next turn."
+  - roll: 227
+    text: "An aggressive mechanized wolf is ripped from the Aether an appears between you and your target."
+  - roll: 228
+    text: "Your movements are now lightning fast, and you’re first in all initiatives for the next 24 hours."
+  - roll: 229
+    text: "You or your Target’s moves are slowed by an enchanted frost, putting you at the bottom of all initiatives for the next week. Flip a coin to see who."
+  - roll: 230
+    text: "You can always predict tomorrow’s weather. Once, you can instead decide it: choose between clear, rain, fog or snow."
+  - roll: 231
+    text: "Once a day, change the weather as you desire. It lasts for 1 hour."
+  - roll: 232
+    text: "The weather now changes with your mood. When you’re angry, it storms: creatures that start their turn within 30 feet of you take 1d6 lightning damage."
+  - roll: 233
+    text: "The weather turns dark and stormy. Ranged attacks have disadvantage, and lightning damage is increased by 1d6 for 1 minute."
+  - roll: 234
+    text: "The weather turns bright and clear. Undead and creatures averse to sunlight have disadvantage on attacks for 1 minute."
+  - roll: 235
+    text: "A blizzard covers the field for 1 minute. The area is heavily obscured, and creatures take 1d6 cold damage at the end of their turns."
+  - roll: 236
+    text: "You feel intensely cold and only hot milk can warm you up for the next week."
+  - roll: 237
+    text: "Your Target feels intensely cold and only your body heat can warm them up for the next 48 hours."
+  - roll: 238
+    text: "Sparks fly from your hands and eyes. Until your next turn, any creature that touches you or hits you with a melee weapon takes 1d6 lightning damage."
+  - roll: 239
+    text: "Sparks fly from your hands… Doing seemingly nothing. [The next person the Caster touches will take 2d20 DMG as the electrical charge passes.]"
+  - roll: 240
+    text: "Your target gains shock immunity for 24 hours."
+  - roll: 241
+    text: "You gain immunity to lightning damage for 24 hours, and your next lightning spell deals double damage."
+  - roll: 242
+    text: "You gain a crystal of endless power. Once per day it restores one expended spell slot of up to 3rd level."
+  - roll: 243
+    text: "You are a living conductor. Once in the next hour you can channel a lightning bolt through any metal you touch: creatures touching it take 4d6 lightning damage."
+  - roll: 244
+    text: "You become a masterful conductor of arcane energy. Until your next long rest, you can use your bonus action to give an ally within 30 feet advantage on their next d20 roll."
+  - roll: 245
+    text: "Your pouch is filled with spark gems. Each can be thrown at a point within 30 feet to deal 1d6 lightning damage to creatures within 5 feet (Dexterity save for half)."
+  - roll: 246
+    text: "Your pouch is filled with lit fireworks. Each one that goes off dazzles creatures within 10 feet until the start of their next turn."
+  - roll: 247
+    text: "Your Target’s pouch is filled with lit fireworks. They take 2d6 fire damage and are blinded until the end of their next turn."
+  - roll: 248
+    text: "You gain a cloud mount."
+  - roll: 249
+    text: "Your Target gains a cloud mount."
+  - roll: 250
+    text: "Shockingly, nothing happens. [Anyone who expresses relief is hit by lightning for 2d10 DMG.]"
+  - roll: 251
+    text: "You learn to pilot almost any machine."
+  - roll: 252
+    text: "You are engulfed in a snowman made of you. You are restrained and have resistance to all damage until you break free (AC 10, 10 hit points)."
+  - roll: 253
+    text: "Your Target is encased in a snowman made of them. They are restrained until they spend an action to break free."
+  - roll: 254
+    text: "You gain a snow fort that gain withstand 10 DMG."
+  - roll: 255
+    text: "Static builds up in you. The next creature you touch takes 2d6 lightning damage."
+  - roll: 256
+    text: "You gain a gnomish buzzing gauntlet. It deals 1d4 lightning damage on a hit and can stun a creature (Constitution save) once."
+  - roll: 257
+    text: "Your weapon is coated in solid ice permanently."
+  - roll: 258
+    text: "Your armor is coated in solid ice permanently."
+  - roll: 259
+    text: "Your Target’s weapon now freezes anything it kills, perpetually capturing them as an ice statue in the moment of death."
+  - roll: 260
+    text: "??? [Anyone on the field who swears (either by cursing or in swearing an oath) is shocked by lightning for 3d4 DMG.]"
+  - roll: 261
+    text: "Your pockets are full of electric eels."
+  - roll: 262
+    text: "Your target’s pockets are full of electric eels."
+  - roll: 263
+    text: "Your tongue feels numb. [DMG passes harmlessly through the Caster on the next Attack.]"
+  - roll: 264
+    text: "You gain 3d10 Potions of Energy. Each lets you take one extra action on your turn, then you take 1d6 psychic damage as you crash."
+  - roll: 265
+    text: "You gain 2d6 Potions of Haste. Each acts as *haste* for 1 minute, and you gain a mild dependence on them."
+  - roll: 266
+    text: "Every potion in a 3 mile radius fizzes and glows. Anyone drinking one regains an extra 1d6 hit points."
+  - roll: 267
+    text: "You and your Target are wired with insomnia. You can’t be put to sleep for 24 hours and gain advantage on Perception checks."
+  - roll: 268
+    text: "You explode with energy dealing an additional d20 DMG to your Target… and then fall right to sleep."
+  - roll: 269
+    text: "Your Target gains a jar of healing sparks. Whoever holds it can heal 3d4 hit points once per turn, 3 uses."
+  - roll: 270
+    text: "Your Target is now a mechanized version of whatever they were. [Their brain is still organic.]"
+  - roll: 271
+    text: "You gain a mule-drawn cart of your choosing, tireless and loyal for the rest of the day. It carries 1,000 pounds and moves at twice normal speed."
+  - roll: 272
+    text: "A lightning sprite is ripped from the Aether and leaps onto your shoulder, wishing to be your friend."
+  - roll: 273
+    text: "A lighting sprite is ripped from the Aether and decides to cause you minor trouble until you return it to its elemental plane."
+  - roll: 274
+    text: "You can levitate 2d4 inches above the ground! [Does not work over water.]"
+  - roll: 275
+    text: "Your Target gains a lamp that never goes out. It sheds bright light and ghostly spirits that dislike light stay at least 30 feet away."
+  - roll: 276
+    text: "You gain a lamp. If it ever goes out, something horrible will happen, but while lit you have advantage on saves against being frightened."
+  - roll: 277
+    text: "The lights go out. For 1 minute the whole field is plunged into magical darkness, as the *darkness* spell. Darkvision does not see through it."
+  - roll: 278
+    text: "A party member on the field gain advantage for the next 3 turns! [If the party member asks for an explanation they are hit by lighting and are now rolling with disadvantage for their next 3 turns.]"
+  - roll: 279
+    text: "A famed gnome inventor’s spirit grants you their blueprints. You gain proficiency with tinker’s tools and can add 1d4 to any check with them."
+  - roll: 280
+    text: "Gain a mechanical duplicate of yourself. It sucks at fighting."
+  - roll: 281
+    text: "Gain a mechanical familiar."
+  - roll: 282
+    text: "Fiesta! Confetti and music erupt. All creatures of your choice within 30 feet gain advantage on their next saving throw."
+  - roll: 283
+    text: "You become hyper-focused. Until your next long rest you can’t be surprised and gain +5 to Wisdom (Perception) checks that rely on sight."
+  - roll: 284
+    text: "Your Target loses all lightning. They gain vulnerability to lightning damage for 1 minute and can’t take bonus actions."
+  - roll: 285
+    text: "You unplug something important in the world. A random magic item in the nearest town stops working for 1 day."
+  - roll: 286
+    text: "You gain the ability to rhyme anything, any time."
+  - roll: 287
+    text: "Arcs of neon lightning leap among the metal on the field. Every creature wearing metal armor takes 1d6 lightning damage."
+  - roll: 288
+    text: "You learn dazzling tumbling tricks. For 1 hour you gain proficiency in Acrobatics and can move through enemy spaces."
+  - roll: 289
+    text: "You gain an infinite packet of minty chewing gum. Chewed gum sticks anything: you can glue an object to a surface once per turn."
+  - roll: 290
+    text: "A storm giant’s observatory welcomes your Target. They gain truesight 60 feet for 1 hour and advantage on Intelligence checks."
+  - roll: 291
+    text: "All food in a 50 foot radius is replaced with raw sugar. Creatures that eat it gain 5 temporary hit points and are hyper for 1 hour."
+  - roll: 292
+    text: "A bolt of sparkling sorcery gives you a free, simple spell of your choice up to 2nd level. It doesn’t use a spell slot."
+  - roll: 293
+    text: "??? [Caster will always rolls snake eyes when rolling 2d6]"
+  - roll: 294
+    text: "Your Target has electric blood which can be studied for its magical properties."
+  - roll: 295
+    text: "A gnomish contraption alters time. Everyone on the field rerolls initiative and moves in a new order."
+  - roll: 296
+    text: "Your sense of fashion skyrockets, and everyone notices. Gain +1 CHA."
+  - roll: 297
+    text: "Everyone on the field gets a flickering blade of light. Each is a shortsword that deals 1d8 radiant damage and fades after 3 Turns."
+  - roll: 298
+    text: "You gain a perfect understanding of local physics. Gain +1 INT!"
+  - roll: 299
+    text: "Your target is hit by lighting taking 2d20 DMG. Another lightning bolt hits the same spot dealing another 3d20 DMG."
+  - roll: 300
+    text: "You catch fire and take 2d10 DMG."
+  - roll: 301
+    text: "Your Target catches fire and takes 2d10 DMG."
+  - roll: 302
+    text: "Everything in a 30’ radius (including you and any flammable objects) catches fire and takes 2d10 DMG."
+  - roll: 303
+    text: "You belch a jet of flame. All creatures in a 10-foot cone take 2d6 fire damage (Dexterity save for half)."
+  - roll: 304
+    text: "A large barrel of oil is ripped from the Aether and appears beside you."
+  - roll: 305
+    text: "A large barrel of oil is ripped from the Aether and appears beside you. It then catches fire."
+  - roll: 306
+    text: "Add d100 Torches to your inventory."
+  - roll: 307
+    text: "Your weapon or fists are imbued with flame for the next 3 Turns."
+  - roll: 308
+    text: "Your Target’s pants catches fire. If they do not have pants they gain pants which then catch fire. They take 1d4 Fire DMG per turn the pants aren’t removed."
+  - roll: 309
+    text: "Your pants catch fire. Remove them now or take 3d4 Fire DMG."
+  - roll: 310
+    text: "Fire sprites burn away the road ahead of you. For 1 hour, you ignore difficult terrain and are immune to being slowed."
+  - roll: 311
+    text: "Somewhere, an important villain’s stronghold just caught fire. It will burn for 1d4 hours."
+  - roll: 312
+    text: "The nearest settlement has a cataclysmic conflagration, destroying many buildings and causing d100 casualties."
+  - roll: 313
+    text: "All the food in your inventory catches fire. Fire-resistant creatures eating it gain 2d6 temporary hit points."
+  - roll: 314
+    text: "All liquids in your inventory become oil. You can fill an alchemist’s fire flask with one."
+  - roll: 315
+    text: "Your Target can now breathe fire."
+  - roll: 316
+    text: "You can now breathe fire."
+  - roll: 317
+    text: "A random party member uncontrollably lets out a breath of fire causing 2d10 DMG to the nearest unit."
+  - roll: 318
+    text: "A burning rash covers you. You have disadvantage on concentration saves until you get some cream, but deal 1d4 extra fire damage with melee attacks for 1 minute."
+  - roll: 319
+    text: "You are immune to fire damage for 1 minute, but you have vulnerability to cold damage."
+  - roll: 320
+    text: "Your Target’s hair catches fire, dealing DMG proportional to how much hair they have."
+  - roll: 321
+    text: "Your Target turns into a giant fire-breathing butterfly for 2d4 Turns. They can fly but can only breathe fire (15-foot cone, 2d6) for attacks."
+  - roll: 322
+    text: "Any wood in a 50’ radius catches fire. Creatures in it take 2d6 fire damage (Dexterity save for half)."
+  - roll: 323
+    text: "Any still bodies and skeletons in a 50’ radius catch fire and will soon burn to ash."
+  - roll: 324
+    text: "Your heart is burning! Add +5 to your next Roll!"
+  - roll: 325
+    text: "Your heart burns with courage. Until your next long rest, you can’t be frightened."
+  - roll: 326
+    text: "You’re on fire! Take an extra action! [After the extra action they realize they’re actually on fire and take 2d4 DGM to put it out.]"
+  - roll: 327
+    text: "Your Target gains fire wings."
+  - roll: 328
+    text: "You gain fire wings."
+  - roll: 329
+    text: "You create an illusionary fire that covers the field."
+  - roll: 330
+    text: "A Fire Elemental is ripped through the Aether and appears beside you. Flip a coin to see if it’s friendly."
+  - roll: 331
+    text: "You gain a pouch of sulfur. Thrown, it creates a 10-foot cloud of poison fumes (2d6 poison damage) that lasts 1 minute."
+  - roll: 332
+    text: "Your Target casts Fireball for free."
+  - roll: 333
+    text: "You cast Fireball for free."
+  - roll: 334
+    text: "You gain a Scroll of Fireball with 3 uses… It is currently on fire."
+  - roll: 335
+    text: "You learn *burning hands*. You can cast it once per long rest without a slot, as a 2nd-level spell."
+  - roll: 336
+    text: "The floor is lava! Any objects taller than 4” are unaffected. Lava lasts until the end of the encounter."
+  - roll: 337
+    text: "You gain a magical anvil pendant. Once, you can plant it into the ground to raise a 10-foot-tall rock wall, as *wall of stone*."
+  - roll: 338
+    text: "The sun gets especially hot for a minute, dealing 1d4 DMG to units not in shade. Crops are affected."
+  - roll: 339
+    text: "Demon horns sprout from your head. You gain a gore attack (1d8 piercing) and resistance to fire for 1 hour."
+  - roll: 340
+    text: "You gain a demon tail for 1 hour. It makes a reach 10-foot melee attack (1d6 bludgeoning, +1d6 fire)."
+  - roll: 341
+    text: "Your Target gains a demon pet."
+  - roll: 342
+    text: "Your Target is covered in flammable oil. They are vulnerable to fire damage until they clean it off."
+  - roll: 343
+    text: "You are covered in flammable oil. You have disadvantage on Dexterity saves against fire until you clean it off."
+  - roll: 344
+    text: "All books and scrolls in a 15’ radius catch fire. They will turn to ash on the Caster’s next turn."
+  - roll: 345
+    text: "You roast your Target, proverbially speaking, causing emotional DMG."
+  - roll: 346
+    text: "You roast your target, literally, dealing 2d10 DMG. If they die they become instantly edible!"
+  - roll: 347
+    text: "The field is filled with a meaty smelling smoke, obscuring vision somewhat and stimulating hunger."
+  - roll: 348
+    text: "You are consumed with Pyromania! If you don’t set something on fire in the next 2 Turns, take 30 DMG."
+  - roll: 349
+    text: "Every visible object on the field that is on fire or holds fire has their fire extinguished. [Every other visible object catches on fire next Turn.]"
+  - roll: 350
+    text: "Your footsteps spark fire for the next 48 hours. Better not step on something flammable!"
+  - roll: 351
+    text: "3 Molotov Cocktails appear in your inventory. Flip a coin to see if they’re lit!"
+  - roll: 352
+    text: "The war in hell briefly spills onto the field. A demon leaves behind an axe of incredible power between you and your Target."
+  - roll: 353
+    text: "A devil freezes time to offer you a lucrative contract. Flip a coin to see if you must agree."
+  - roll: 354
+    text: "You get really hot. +1 CHA!"
+  - roll: 355
+    text: "A bonfire rises where you stand. Any creature that rests beside it for 1 minute regains 2d6 hit points and ends one condition. It burns for 1 hour."
+  - roll: 356
+    text: "Your Target becomes exactly your type. Roll Disadvantage when attacking them."
+  - roll: 357
+    text: "You come up with a legendary riff. Everyone who hears it gains Bardic Inspiration (1d6) to use within the next hour."
+  - roll: 358
+    text: "You are completely hidden in a hay bail that appears on the field. The hay bail is on fire."
+  - roll: 359
+    text: "All liquid outside of sentient creatures within a 30’ radius evaporates. [Includes plants.]"
+  - roll: 360
+    text: "You gain a bottle of fire extinguishing fluid."
+  - roll: 361
+    text: "Your target has a fiery bowl movement and loses their next turn."
+  - roll: 362
+    text: "Your Target is now in a comically large cauldron full of boiling water. They take 2d10 DMG each turn they start in the cauldron."
+  - roll: 363
+    text: "You gain an uncomfortably warm sweater. While worn, you have resistance to cold damage, but disadvantage on Constitution saves against heat."
+  - roll: 364
+    text: "You can ignite any flammable object you touch. You also add 1d4 fire damage to a weapon attack once per turn for 1 minute."
+  - roll: 365
+    text: "Everything you eat for the next hour grants 1d4 temporary hit points, but tastes like fire."
+  - roll: 366
+    text: "You gain 10 Ghost Peppers. Eating one lets you breathe fire (15-foot cone, 2d6 fire damage) as an action."
+  - roll: 367
+    text: "Your skin is sun-scorched. You have vulnerability to radiant damage for 1 hour, but resistance to fire."
+  - roll: 368
+    text: "You burn with fury. The next time you deal damage you deal an extra 2d6 fire damage."
+  - roll: 369
+    text: "Your Target gains a lute that shoots fire."
+  - roll: 370
+    text: "A smoking habit makes you hard to find. You are lightly obscured by smoke for 1 hour and have advantage on Stealth checks in cities."
+  - roll: 371
+    text: "Your Target turns bright red and is overcome with rage. They have advantage on attacks but are vulnerable to cold."
+  - roll: 372
+    text: "Your Target’s armor fills with hot coals and deals 2d4 DMG per turn until removed."
+  - roll: 373
+    text: "Your armor is now super heated. Take it all off or suffer 2d10 DMG."
+  - roll: 374
+    text: "You gain a warm, glowing egg. It hatches into a pseudodragon in 1d4 days."
+  - roll: 375
+    text: "Solar flare! All creatures within 60 feet make a Constitution save or are blinded for 1 minute."
+  - roll: 376
+    text: "You and your Target gain a hell-beast mount."
+  - roll: 377
+    text: "A rage burns inside you, setting all your hair on fire and giving you +4 on all your rolls for the rest of the encounter!"
+  - roll: 378
+    text: "You are immune to fire for the rest of the encounter."
+  - roll: 379
+    text: "Your Target is immune to fire for the rest of the encounter."
+  - roll: 380
+    text: "All parties involved now find themselves sitting around a campfire in the middle of the field, toasting marshmallows."
+  - roll: 381
+    text: "A random party member gains an eternally hot coal… In their hands… It’s hot."
+  - roll: 382
+    text: "Your weapon is primed to blow. You can either throw it at your Target dealing 100 DMG (but destroying the weapon) or defuse it."
+  - roll: 383
+    text: "You smell like burning flesh. Beasts and undead within 60 feet are frightened of you for 1 minute."
+  - roll: 384
+    text: "Your Target’s hands are burned causing them to drop everything they’re holding."
+  - roll: 385
+    text: "You and your Target get soap in your eyes, causing a burning sensation and blindness for 1d4 Turns."
+  - roll: 386
+    text: "Your red books fill with knowledge. You gain one skill proficiency of your choice and a +2 bonus to checks with it for 1 hour."
+  - roll: 387
+    text: "Disco Inferno! A wave of fire sweeps across the field. All creatures take 1d10 fire damage (Dexterity save for half), then you may choose a creature to dance."
+  - roll: 388
+    text: "You can now blow blinding smoke after you eat meat. The smoke sits in a 10’x10’ square."
+  - roll: 389
+    text: "Your Target can shoot rays of flame from their eyes (range 60 feet, 2d6 fire damage) for 1 hour."
+  - roll: 390
+    text: "All liquids in you and your Target’s inventory turn to a spicy and potent whiskey."
+  - roll: 391
+    text: "Something smells like burnt toast and you briefly worry you’re having a stroke. You then remember that there’s no evidence suggesting that phantosmia is a sign of a stroke. You and your Target then pass out from the knock-out gas that got through the Aether."
+  - roll: 392
+    text: "Your cooking turns to charcoal for the next day, but you cast *fire shield* on yourself."
+  - roll: 393
+    text: "A highly aggressive juvenille sand-worm is ripped through the Aether. Flip a coin to see if it’s underneath you or your Target."
+  - roll: 394
+    text: "Gain a jar of highly aggressive Fire Ants."
+  - roll: 395
+    text: "Fire ants crawl up your legs. You take 1d6 fire damage, but enemies that hit you with melee attacks take 1d6 fire damage for 1 minute."
+  - roll: 396
+    text: "A well of crude oil appears on the field."
+  - roll: 397
+    text: "Both you and your target have your pockets filled with gun powder."
+  - roll: 398
+    text: "Your target is convinced they are on fire and that you are the cause. [They actually are on fire. The flames are invisible.]"
+  - roll: 399
+    text: "Your Target takes d100 DMG. Then catches fire."
+  - roll: 400
+    text: "You or your Target’s bottom half turns to stone. Flip a coin to see who."
+  - roll: 401
+    text: "You or your Target’s body (excepting your head) is turned to stone. Flip a coin to see who."
+  - roll: 402
+    text: "You suddenly understand every young creature perfectly. For 1 hour you can speak with children and juvenile beasts."
+  - roll: 403
+    text: "Your elder instincts awaken. You gain proficiency in History and Insight for 24 hours."
+  - roll: 404
+    text: "Everything your Target touches turns to fool's gold."
+  - roll: 405
+    text: "??? [The next book the Caster reads will come to life as a telepathic being.]"
+  - roll: 406
+    text: "Your pouch is full of wands, three of them grants a wild effect, the rest are devoid of magic. A check can be made to sort the wands."
+  - roll: 407
+    text: "Your firstborn is or will be kidnapped by a witch and kept in her care until you free them."
+  - roll: 408
+    text: "You can now cast spells without components as long as you use jazz hands."
+  - roll: 409
+    text: "Your target now shoots magic missiles whenever they yell."
+  - roll: 410
+    text: "All your magic shoots out from your eyes now for 1 minute. You can cast spells without gestures or components, but must be able to see your target."
+  - roll: 411
+    text: "You gain a flying broom mount."
+  - roll: 412
+    text: "Your target gains a flying broom mount."
+  - roll: 413
+    text: "A flying broom is ripped from the Aether and hits you and your target for 2d4 DMG. It can only be communicated with when touching it."
+  - roll: 414
+    text: "A sentient mop with arms is ripped from the Aerther and appears beside you. It can only follow the first command you give it."
+  - roll: 415
+    text: "Flip a coin every time you encounter something sentient. If you win, you learn its true name."
+  - roll: 416
+    text: "You gain cursory knowledge of all monsters. Take 2d4 DMG."
+  - roll: 417
+    text: "Yelling the name of the spell you cast now grants that spell Advantage."
+  - roll: 418
+    text: "Your pouch is filled with peppermint candy. Each piece restores 1d4 hit points and cures one level of exhaustion."
+  - roll: 419
+    text: "Your pouch is filled with peppermint candy. [It’s poisonous.]"
+  - roll: 420
+    text: "Your mouth and your Target’s mouth fill with both sugar and spice. You each gain 1d6 temporary hit points."
+  - roll: 421
+    text: "You and your Target grow outrageously long gray beards. You each gain advantage on Intelligence checks for 24 hours."
+  - roll: 422
+    text: "You gain a Green Potion! [Grants a Wild Magic Roll.]"
+  - roll: 423
+    text: "You gain a Blue Potion! [Inflicts a Random Curse (pg. 21) on Drinker]"
+  - roll: 424
+    text: "You gain a Red Potion! [ Cures all wounds and Curses.]"
+  - roll: 425
+    text: "You gain a Grey Potion! [Reduces HP to 1.]"
+  - roll: 426
+    text: "You gain a Yellow Potion! [Resurrects a corpse, or gives you the runs.]"
+  - roll: 427
+    text: "You gain a Clear Potion! [It’s just water.]"
+  - roll: 428
+    text: "You alter your fate, changing one physical attribute about you."
+  - roll: 429
+    text: "Your Target doesn’t believe you are real. They have disadvantage on attacks against you for 1 minute."
+  - roll: 430
+    text: "You don’t believe your Target is real. You have advantage on saves against their spells for 1 minute."
+  - roll: 431
+    text: "Your Target no longer believes magic is real or can harm them."
+  - roll: 432
+    text: "You no longer believe magic is real or can harm you for the next 48 hours."
+  - roll: 433
+    text: "For thenext turn, no one on the field believes magic is real or can harm them."
+  - roll: 434
+    text: "For the next turn, magic is not real and cannot harm anyone."
+  - roll: 435
+    text: "The nearest building is turned into a gingerbread candy house."
+  - roll: 436
+    text: "A portal to the nearest friendly town opens beside you."
+  - roll: 437
+    text: "A portal to your childhood home opens beside you."
+  - roll: 438
+    text: "A portal to the cruel vacuum of space opens beside you."
+  - roll: 439
+    text: "Your Target gains a big purple pointy hat. It confers +1 WIS and +1 INT."
+  - roll: 440
+    text: "A mirror of fate shows you and your Target’s true selves. You each learn one of the other’s secrets."
+  - roll: 441
+    text: "You oryour Target are invincible until the end of your next turn. Flip a coin to see who."
+  - roll: 442
+    text: "Youoryour Target deal double DMG on your next turn. Flip a coin to see who."
+  - roll: 443
+    text: "You or your Target get an immediate free Turn. Flip a coin to see who."
+  - roll: 444
+    text: "Your most read book in your possession gains sentience and telepathy. If it is a magical tome, it can cast some magic."
+  - roll: 445
+    text: "You gain a big blue pointy hat in your inventory. [It applies a random Curse to the first 3 people to wear it.]"
+  - roll: 446
+    text: "You transform into a mimic chest for the next 24 hours."
+  - roll: 447
+    text: "All your coins now talk."
+  - roll: 448
+    text: "All your armor and equipment is teleported to a chest that appears beside your Target. The chest is thankfully unlocked."
+  - roll: 449
+    text: "All your Target’s armor and equipment is teleported to a chest that appears beside you. It’s locked and they have the key."
+  - roll: 450
+    text: "Surprise Birthday Party! Cake, confetti and gifts appear. Everyone on the field regains 1d6 hit points, and one random creature gets a minor magic item."
+  - roll: 451
+    text: "All your copper is transformed to gold!"
+  - roll: 452
+    text: "All your gold is transformed to... copper..."
+  - roll: 453
+    text: "All your coins now have a distinctive rainbow coloration. This potentially could increase their value, or devalue them entirely."
+  - roll: 454
+    text: "Your Target’s boots turn to solid gold. If they did not have boots they now gain solid gold boots."
+  - roll: 455
+    text: "A murky darkness appears above your head. You may ask it one question. [You can only answer with Magic Eight Ball responses; ex “It is certain”, “Outlook not so good”, or “Ask again later.”]"
+  - roll: 456
+    text: "The Aether reveals one detail about your future. [Should this not come to pass, something cataclysmic will happen as the Aether attempts to adjust.]"
+  - roll: 457
+    text: "You and your Target switch noses. For 1 hour, you each gain advantage on Perception checks that rely on smell."
+  - roll: 458
+    text: "You and your Target switch arms and hands for the next hour. This includes whatever you were holding."
+  - roll: 459
+    text: "You and your Target switch legs for the next hour."
+  - roll: 460
+    text: "You and your Target switch voices for the next 24 hours."
+  - roll: 461
+    text: "Perform the action that caused the Wild Magic again at no cost. If it kills your Target you can also perform the Wild Magic again."
+  - roll: 462
+    text: "A church bell imp is ripped through the Aether and onto the field. He's playing the 1812 Overture perfectly with just a church bell. But also holy shit it’s really loud."
+  - roll: 463
+    text: "All books on the field become sentient, grow teeth and are ravenous. They are next in initiative queue. [This effect ends in 30 minutes.]"
+  - roll: 464
+    text: "Right here, right now you can choose to teleport anywhere through the Aether. [When a location is chosen, flip a coin to see if they hit something.]"
+  - roll: 465
+    text: "Your Target gains the ability to teleport anywhere on the field instead of moving. [This is caused by a magical gland they just grew.]"
+  - roll: 466
+    text: "You gain a plague doctor’s full attire. While worn, you have advantage on saves against disease and poison."
+  - roll: 467
+    text: "You and your Target swap all hair. For 1 hour, your Target’s Charisma checks are made at disadvantage and yours at advantage."
+  - roll: 468
+    text: "You and your Target switch bodies for 1 Turn each."
+  - roll: 469
+    text: "A random Party Member is now tagged as “It”. [Refer to Tag rules when determining how Players can remove the “It” Status Effect.]"
+  - roll: 470
+    text: "You are now covered in leeches. [They heal the Caster 2d4 DMG for the next 3 turns or until they die or are removed.]"
+  - roll: 471
+    text: "Dancing lights wash over the field. All creatures of your choice within 30 feet have advantage on their next attack roll."
+  - roll: 472
+    text: "An arcane tutor drills you with ancient wordplay. You learn one cantrip of your choice from any class list."
+  - roll: 473
+    text: "You immediately become elderly, but will never age again."
+  - roll: 474
+    text: "Your Target immediately becomes elderly, but will never age again."
+  - roll: 475
+    text: "You and your Target’s most powerful possessions are teleported into a chest between the two of you. [Whoever opens the chest gains a Random Curse (pg. 21) but also gets to claim both items.]"
+  - roll: 476
+    text: "You gain a massive talking boil on your cheek. +1 WIS!"
+  - roll: 477
+    text: "A sentient hand claws its way out of your sleeve. It acts as a *mage hand* under your control for 1 hour."
+  - roll: 478
+    text: "Your hand has a mouth that can consume the power of evil spirits."
+  - roll: 479
+    text: "You’re a wizard now."
+  - roll: 480
+    text: "You decide it’s time to retire."
+  - roll: 481
+    text: "Your Target decides it’s time to retire."
+  - roll: 482
+    text: "A mascot grants you the power to be a magical girl."
+  - roll: 483
+    text: "You gain the most valuable tome of knowledge that will ever be known... It’s empty as it hasn't been written yet."
+  - roll: 484
+    text: "An angelic envoy is ripped through the Aether and appears beside your Target. Flip a coin to see who will hear its message. [Hearing the message deals 2d10 DMG, but also gains the favor of the angel.]"
+  - roll: 485
+    text: "You are marked for death as part of the ritual end of your realm."
+  - roll: 486
+    text: "Your Target is marked for death as part of the ritual end of their realm."
+  - roll: 487
+    text: "You gain a set of 10 magical unbreakable nails."
+  - roll: 488
+    text: "An Opportunity. You gain advantage on your next three d20 rolls."
+  - roll: 489
+    text: "You gain magical tattoos that channel arcane power. +2 WIS!"
+  - roll: 490
+    text: "Your Target gains magical tattoos that channel arcane power. +2 WIS!"
+  - roll: 491
+    text: "You gain a jar of healing leeches."
+  - roll: 492
+    text: "You are briefly brought to a blue velvet room and must draw a tarot card. This card expresses a part of your true self which you can unleash as an attack once you have fully come to terms with it."
+  - roll: 493
+    text: "You flip through your spellbook mid-battle and find a forgotten spell. You may prepare or learn one spell of 3rd level or lower until your next long rest."
+  - roll: 494
+    text: "You drain your opponent’s mind and deal 3d10 psychic damage."
+  - roll: 495
+    text: "You attune to the ley lines and regain one expended spell slot of 3rd level or lower, plus an extra turn."
+  - roll: 496
+    text: "Your Target monologues about their entire master plan, giving away at least one secret. They also gain advantage on their next 3 rolls."
+  - roll: 497
+    text: "You were into this Wild Magic Table before it was cool. Cast any Spell below 9th level for free and instantly. Thanks for your support!"
+  - roll: 498
+    text: "Cast a spell that you totally just made up and doesn’t completely alter reality. (ex: You can't cast Legally Distinct Wish.) [This Spell is learned by the Target immediately.]"
+  - roll: 499
+    text: "A mountain of magical texts drops on your target dealing 5d100 DMG. Only d6 of the tomes are actually useful."
+  - roll: 500
+    text: "Your Target is invisible forever now."
+  - roll: 501
+    text: "You can’t see for the next 24 hours."
+  - roll: 502
+    text: "You gain darkvision out to 120 feet for 24 hours. Bright light, however, dazzles you (disadvantage on attacks)."
+  - roll: 503
+    text: "Your Target can’t see for the next hour, but gains blindsight 10 feet."
+  - roll: 504
+    text: "All light sources within a mile go out. Darkvision is unaffected."
+  - roll: 505
+    text: "Your Target falls asleep."
+  - roll: 506
+    text: "Everyone on the field (except you and your Target) fall asleep for one turn."
+  - roll: 507
+    text: "A shadowy spy network owes you a favor. You can ask them for one piece of information, once, in the next week."
+  - roll: 508
+    text: "A pocket of unnatural dusk settles over the field for 10 minutes. It is as if under the *darkness* spell, but only your allies can see through it."
+  - roll: 509
+    text: "You move silently for the next 24 hours."
+  - roll: 510
+    text: "You can see through all darkness, magical and non-magical, for the next 24 hours."
+  - roll: 511
+    text: "You can see through all darkness, magical and non-magical. Light really hurts your eyes though."
+  - roll: 512
+    text: "Your clothes are dyed black and shimmer. You gain advantage on Stealth checks in dim light or darkness for 24 hours."
+  - roll: 513
+    text: "All clothes on the field are dyed black. Creatures gain advantage on Stealth checks until the end of the encounter."
+  - roll: 514
+    text: "A bleak outlook sharpens your mind. You have advantage on saves against being charmed, but disadvantage on Persuasion."
+  - roll: 515
+    text: "You fall into a deep sleep, only magic or true love’s kiss can wake you now…"
+  - roll: 516
+    text: "The ground on the field becomes an inky black goo and is now difficult terrain."
+  - roll: 517
+    text: "Your pockets overflow with caltrops."
+  - roll: 518
+    text: "A mysterious sniper takes a shot at your target from the shadows dealing 2d10 DMG."
+  - roll: 519
+    text: "A mysterious sniper takes a shot at you from the shadows dealing 2d10 DMG."
+  - roll: 520
+    text: "You teleport to any shadow you can see."
+  - roll: 521
+    text: "A thick fog fills the air for 10 minutes. It is heavily obscured, and creatures have advantage on Stealth."
+  - roll: 522
+    text: "A thick fog fills the air… You realize it’s actually hot steam and everyone is a bit wet now."
+  - roll: 523
+    text: "You gain a bottle of foggy weather."
+  - roll: 524
+    text: "You summon a shadow clone of yourself beside you, it will obey your every command but cannot fight. It will dissipate when exposed to sunlight."
+  - roll: 525
+    text: "Your Target’s shadow leaps into the fight to aid them. [Sunlight or the Target’s death are the only things capable of harming it.]"
+  - roll: 526
+    text: "A talking crow companion is ripped from the Aether and appears on your shoulder."
+  - roll: 527
+    text: "A talking crow is ripped through the Aether and pissed at you for bringing it here. It attempts to peck out your eyes."
+  - roll: 528
+    text: "You permanently look and sound sleepy, and so no one suspects you. You gain advantage on Deception checks against creatures that have not seen you act."
+  - roll: 529
+    text: "You gain chocolate so dark it absorbs all light within 10 feet of it. Anyone who eats it gains darkvision 60 feet for 1 hour."
+  - roll: 530
+    text: "Your Target can’t speak or make noise for 2 hours."
+  - roll: 531
+    text: "You can now only speak to your Party Members, telepathically, up to 120 feet away for 24 hours."
+  - roll: 532
+    text: "You gain a mysterious, alluring aroma. For 24 hours you have advantage on Charisma (Persuasion) checks."
+  - roll: 533
+    text: "A shadowy doppelganger of your Target appears and offers to switch places. If they agree, you may command it."
+  - roll: 534
+    text: "You are afflicted by kleptomania for 24 hours."
+  - roll: 535
+    text: "No one trusts your Target for the next 24 hours."
+  - roll: 536
+    text: "You can only tell lies for the next hour."
+  - roll: 537
+    text: "Your Target can only tell lies for the next hour."
+  - roll: 538
+    text: "You are seriously afraid of the dark."
+  - roll: 539
+    text: "Your Target is seriously afraid of the dark."
+  - roll: 540
+    text: "A bat appears in your mouth."
+  - roll: 541
+    text: "A bat is ripped from the Aether and hits your target for 2d4 DMG. Flip a coin to see if the bat survives the impact."
+  - roll: 542
+    text: "Your pockets are full of melted dark chocolate. Each handful heals 1d6 hit points when eaten."
+  - roll: 543
+    text: "You are completely hidden in a hay bail that appears on the field."
+  - roll: 544
+    text: "You are completely hidden sitting on a bench that appears on the field."
+  - roll: 545
+    text: "You can detect magic via sent for the next week."
+  - roll: 546
+    text: "You vomit out a smoke bomb that goes off."
+  - roll: 547
+    text: "Your target vomits out inky black goo. It’s alive?"
+  - roll: 548
+    text: "You expertly dodge roll out of the way of the next Attack that targets you."
+  - roll: 549
+    text: "You gain a cloak and a dagger. The cloak is a *cloak of elvenkind*, but only works in darkness; the dagger is a +1 dagger."
+  - roll: 550
+    text: "Your Target gains a blindfold… on them. They are blinded until they spend an action to remove it."
+  - roll: 551
+    text: "A comcially large bomb is ripped from the Aether an appears between you and your Target. It will detonate at the end of your next Turn. [It deals 3d20 DMG to any units adjacent to it and is 3’ wide.]"
+  - roll: 552
+    text: "Your armor fills with crow feathers. For 1 hour you can glide, falling at 60 feet per round and taking no falling damage."
+  - roll: 553
+    text: "Your Target grows crow feathers all over. They gain a fly speed of 20 feet for 1 hour but have disadvantage on Stealth checks."
+  - roll: 554
+    text: "You eyes are now cat eyes. If you already had cat eyes, your eyes are now dog eyes."
+  - roll: 555
+    text: "The time of day is shifted to midnight."
+  - roll: 556
+    text: "You can perfectly throw your voice up to 50’ for the next 24 hours."
+  - roll: 557
+    text: "You can’t stop recommending this one band to your Target. They are charmed by you for 1 minute, as long as you keep talking."
+  - roll: 558
+    text: "Your Target turns into a fine Gothic painting. [If they were near death they remain like this. If not they burst through the painting to attack anyone who tries to touch it.]"
+  - roll: 559
+    text: "You gain a locket with a sand dial on it. [It counts down the time until the Caster’s natural death.]"
+  - roll: 560
+    text: "You gain a locket with a skull on it. [It will curse whoever opens it.]"
+  - roll: 561
+    text: "You Target gains a locket with tear drop on it. [It will scream loudly whenever opened.]"
+  - roll: 562
+    text: "Your nails turn black and sharp. They are claws that deal 1d4 slashing damage for 1 hour."
+  - roll: 563
+    text: "The field is lit with moody candlelight. All creatures have advantage on Charisma checks, and no light-based spell works."
+  - roll: 564
+    text: "You are now inside an elaborate blanket fort that lets in no light. The fort has 5 HP."
+  - roll: 565
+    text: "You become unsettling to meet. For 1 hour, creatures within 30 feet must make a Wisdom save or have disadvantage on attacks against you."
+  - roll: 566
+    text: "The sky outside is covered with thick black cloud. It blocks all light for 48 hours."
+  - roll: 567
+    text: "A portal to a realm of pure pitch blackness opens beside you for the next 3 Turns."
+  - roll: 568
+    text: "You and your Target gain an unreasonably good chemistry. You each have advantage on attack rolls against the other’s enemies for 1 minute."
+  - roll: 569
+    text: "You sleep soundly. You now gain the benefits of a long rest from a short rest… and can never be woken up until you’d normally wake up."
+  - roll: 570
+    text: "You gain a warm blanket. As a free action you can give your Target a warm blanket. While wrapped in it, a creature has resistance to cold and advantage on saves against being frightened."
+  - roll: 571
+    text: "You consider the merits of pacifism. Until your next turn, you take half damage from the next creature that attacks you."
+  - roll: 572
+    text: "You can only whisper for 24 hours. You gain advantage on Stealth checks and can’t be heard from beyond 10 feet."
+  - roll: 573
+    text: "Your Target can only speak in a whisper. They can’t cast spells with verbal components for 1 hour."
+  - roll: 574
+    text: "Your whispers are now silent to all but your allies."
+  - roll: 575
+    text: "Your Target is covered in pitch. They are slowed (speed halved) and take double fire damage for 1 minute."
+  - roll: 576
+    text: "You and your party are covered in pitch. All of you have advantage on Stealth checks in darkness for 1 hour."
+  - roll: 577
+    text: "Your Target loses the will to fight until it is attacked or sufficiently provoked."
+  - roll: 578
+    text: "The Target’s purse is cut and money spills out onto the field."
+  - roll: 579
+    text: "A random party member relives the worst memory of their life in vivid detail. Everyone on the field sees and experiences it."
+  - roll: 580
+    text: "The Target relives the worst memory of their life in vivid detail. Everyone on the field sees and experiences it."
+  - roll: 581
+    text: "All of your Target’s wealth in solid assets are transferred to your pouch. [This will likely weigh the Caster down severely and potentially cause DMG.]"
+  - roll: 582
+    text: "All of your Target’s wealth in liquid assets are now legally transferred into your possession. [The Caster will have to pay taxes where applicable.]"
+  - roll: 583
+    text: "Neither you nor your Target can ever see each other again. You’re totally invisible to one another."
+  - roll: 584
+    text: "A miniature black hole opens on the field for 5 seconds. Everyone must perform a check not to get sucked into oblivion."
+  - roll: 585
+    text: "A 50’ pit opens beneath your Target’s feet."
+  - roll: 586
+    text: "A 50’ pit opens beneath your feet."
+  - roll: 587
+    text: "You fail all stealth checks for the next 24 hours because your dice rolling is too loud."
+  - roll: 588
+    text: "Your Target’s allies betray them."
+  - roll: 589
+    text: "You think now would be the best time to betray your allies, and get a Natural 20 on your first act of betrayal should you choose to do it."
+  - roll: 590
+    text: "You go prone and can’t stand up (for fear of being spotted) for 2 hours."
+  - roll: 591
+    text: "Your Target crouches and becomes invisible, they are now aware they have this power."
+  - roll: 592
+    text: "You can speak with most rodents. A rat messenger can deliver a short message to a named creature within 5 miles."
+  - roll: 593
+    text: "You gain a small group of loyal rats who are also professional thieves."
+  - roll: 594
+    text: "You gain a small group of loyal rats who are also professional chefs."
+  - roll: 595
+    text: "Whenever you fail a stealth roll, flip a coin. If you win there were also rats running by you which distract whoever you were sneaking next to."
+  - roll: 596
+    text: "Only your allies can recognize your face. Enemies lose track of you the moment you leave their sight."
+  - roll: 597
+    text: "A murder of crows are ripped through the Aether and appear beside your Target. They now head your Target’s every word."
+  - roll: 598
+    text: "You gain a Cardboard Box that gives you a +5 to all Stealth Rolls while you’re inside it."
+  - roll: 599
+    text: "Your Target is stabbed in the back by 5 different assassins at once. The Target takes 5d20 DMG before the assassins retreat."
+  - roll: 600
+    text: "Any Undead with less than 20 health on the field are resurrected as their original living selves."
+  - roll: 601
+    text: "Your Target is covered in vines and cannot move."
+  - roll: 602
+    text: "Your Target is covered in poison ivy and cannot move. [The rash lasts for 3 days.]"
+  - roll: 603
+    text: "You are covered in poison ivy and cannot move. [The rash lasts for 3 days.]"
+  - roll: 604
+    text: "Your Target turns into a mighty and proud tree."
+  - roll: 605
+    text: "A tree is ripped through the Aether and appears in front of you. The tree is 40’ tall and 5’ wide."
+  - roll: 606
+    text: "Your hands are covered in tree sap, causing Disadvantage on all Rolls for the next hour."
+  - roll: 607
+    text: "Your Target is covered in tree sap, causing them Disadvantage on all Rolls for the next hour."
+  - roll: 608
+    text: "You smell like fresh mint. Aberrations and undead within 30 feet have disadvantage on attacks against you for 1 minute."
+  - roll: 609
+    text: "You smell like durian. Every creature within 10 feet must succeed on a Constitution save or be poisoned until the end of your next turn."
+  - roll: 610
+    text: "Your pouch fills with ripe fruit. It counts as 10 *goodberries*."
+  - roll: 611
+    text: "Your pouch is filled with assorted rotting veggies. Thrown, one acts as a *stinking cloud* centered on the creature hit."
+  - roll: 612
+    text: "Your pouch is filled with assorted gourds, slowing your movement by 2."
+  - roll: 613
+    text: "A gourd is ripped through the Aether and dropped on your Target’s head, causing 2d4 DMG and obscuring their vision for 1 Turn."
+  - roll: 614
+    text: "Your Target’s weapons are covered in thick moss. Their attacks deal 1d4 less damage until they clean it."
+  - roll: 615
+    text: "You and your Target’s weapons are covered in a deadly black mold."
+  - roll: 616
+    text: "Your spit is now poisonous. As an action, you can spit at a creature within 10 feet for 2d6 poison damage (Constitution save for half)."
+  - roll: 617
+    text: "Your spit is now venomous."
+  - roll: 618
+    text: "A 5’x5’ pit of acid appears behind your Target."
+  - roll: 619
+    text: "You become completely hidden in a pile of leaves. Flip a coin to see if a squirrel with rabies is in here with you."
+  - roll: 620
+    text: "All flora on the field becomes sentient and can speak telepathically for the next hour. The volume of their voices is proportional to their size."
+  - roll: 621
+    text: "You and your Target are covered in bees causing 2d4 DMG to each of you."
+  - roll: 622
+    text: "The field is filled with bees causing 2d4 DMG to anyone who moves. The bees persist for until dealt with or until 3 Turns have passed."
+  - roll: 623
+    text: "You can now speak to rocks! You can’t understand them back though… yet."
+  - roll: 624
+    text: "The rocks can speak to you! You can’t speak to them back though… yet."
+  - roll: 625
+    text: "Your Target’s blood turns into a fast-acting poison. Ironically they’ll likely die due to lack of oxygen from the blood loss, not the poison. If they have no blood, they are now coated in a fast-acting poison. Best not to touch it."
+  - roll: 626
+    text: "A gorilla is ripped through the Aether and appears beside you. Flip a coin to see if it’s friendly."
+  - roll: 627
+    text: "You gain Rancor giving you +2/+0 and Trample for 3 Turns. [Trample means any extra DMG you do to a Target after their demise now hits the nearest Target.]"
+  - roll: 628
+    text: "Turn into whichever bug you want for the next 2 turns. Max bug size is 10’ by 10’. Water-bears are allowed."
+  - roll: 629
+    text: "Transform into an elephant for 3 Turns."
+  - roll: 630
+    text: "You and your Target’s pockets are full of enchanted leaves. Chewing one cures one disease or poison."
+  - roll: 631
+    text: "All your physical wounds heal. All your emotional wounds are then converted into d4 DMG."
+  - roll: 632
+    text: "All your Target’s wounds heal. If they are Undead they take DMG equal to what would’ve been healed."
+  - roll: 633
+    text: "You have 30 seconds to decide someone you’d like to bring back from the dead. [Start counting down now.]"
+  - roll: 634
+    text: "A soothing aria washes over you, healing 2d10 DMG."
+  - roll: 635
+    text: "You and your Target inhale hallucinogenic spores and are tripping balls for 1d4 Turns."
+  - roll: 636
+    text: "Your Target is instantly clear-headed. All charm, confusion and intoxication effects on them end."
+  - roll: 637
+    text: "A cactus is now sticking you and your Target together. Causes 2d4 DMG when you pull off of or it’s pressed in."
+  - roll: 638
+    text: "You gain a small potted succulent. Once per day, it can cast *healing word* on your behalf."
+  - roll: 639
+    text: "You can speak with plants for 24 hours. Nearby plants will tell you what passed by, and can entangle creatures for you once (as *entangle*)."
+  - roll: 640
+    text: "A large legally distinct sentient cactus is ripped from the Aether and appears in front of you. Its goals an enigma."
+  - roll: 641
+    text: "You can understand plants, but you can’t speak back to them… yet."
+  - roll: 642
+    text: "You can speak to plants, but you can’t understand what they say back… yet."
+  - roll: 643
+    text: "Your mouth is full of eggs. They hatch into 1d4 chicks that follow you around for 1 week."
+  - roll: 644
+    text: "Your Target’s blood now glitters. For 1 hour, every wound they take gives off light, revealing them even in darkness."
+  - roll: 645
+    text: "Your Target is pelted with eggs ripped from the Aether dealing d12 DMG."
+  - roll: 646
+    text: "The field is covered in egg shells. It becomes difficult terrain, and creatures moving must succeed on a Dexterity save or fall prone."
+  - roll: 647
+    text: "Your Target’s mouth is full of eggs. They are silenced for 1 minute while they deal with them."
+  - roll: 648
+    text: "Your Target vomits out a flock of friendly doves."
+  - roll: 649
+    text: "Your Target becomes an eco-warrior. They gain advantage on Nature and Survival checks, and can’t attack plants for 1 hour."
+  - roll: 650
+    text: "Everything on the field is coated in glitter. Creatures cannot hide, and invisible creatures are revealed."
+  - roll: 651
+    text: "Your pockets are full of glitter. Thrown at a creature, it must succeed on a Constitution save or be blinded until its next turn."
+  - roll: 652
+    text: "Your Target is covered in glitter. For 1 hour, every creature that sees them has advantage on attack rolls against them."
+  - roll: 653
+    text: "An owl companion is ripped from the Aether and lands on your shoulder. It can share its vision to you."
+  - roll: 654
+    text: "A violent owl is ripped from the Aether and lands on you."
+  - roll: 655
+    text: "An Owlbear is ripped from the Aether and is dropped on your Target causing 3d4 DMG."
+  - roll: 656
+    text: "A group of fey lawyers storm the field and serve you a cease and desist. A random creature of your choice within 30 feet is bound by a mild compulsion, as *geas*, for 1 hour."
+  - roll: 657
+    text: "You and your Target are afflicted by a magical sinus infection. You each have disadvantage on Constitution saves for 1 hour."
+  - roll: 658
+    text: "You lay an egg. It hatches in 1 hour into a random Tiny creature loyal to you."
+  - roll: 659
+    text: "Your Target lays an egg. What could be inside?"
+  - roll: 660
+    text: "You and your Target are cured of all illnesses."
+  - roll: 661
+    text: "Your Target gains a highly contagious illness known as Fairy Flu. It causes you to lie and sneeze a lot."
+  - roll: 662
+    text: "Your Target vomits out a rainbow. This heals any unit in front of it 2d4 DMG."
+  - roll: 663
+    text: "Your pockets and bag radiate with a bright rainbow energy whenever you open them. A random item you hold becomes magical for 1 hour."
+  - roll: 664
+    text: "A fey tutor teaches you a new tool proficiency of your choice, and you gain advantage on checks with it for 1 day."
+  - roll: 665
+    text: "A group of fairies are ripped from the Aether and help you fly for the rest of combat."
+  - roll: 666
+    text: "A group of fairies are ripped from the Aether and will continue to play pranks on you until they’re dealt with."
+  - roll: 667
+    text: "You owe a debt to a fairy queen. For 1 week you have advantage on Charisma checks with fey, but she may call in the debt."
+  - roll: 668
+    text: "You gain a fairy companion who explains the obvious."
+  - roll: 669
+    text: "You take up yoga and gain +1 Speed. You also have advantage on saves against being grappled or restrained for 1 hour."
+  - roll: 670
+    text: "You and your Target are overcome by wild fey passion. For 1 minute you each have advantage on Charisma checks and disadvantage on Wisdom saves."
+  - roll: 671
+    text: "You and your Target always smell like a mix of your body odors. For 1 week, beasts and animals within 30 feet are charmed by you."
+  - roll: 672
+    text: "A fairy is ripped from the Aether and gives a Random Curse (pg. 21) to both you and your Target."
+  - roll: 673
+    text: "You and your Target are now allergic to each other."
+  - roll: 674
+    text: "Your target is afflicted by terrible allergies for 24 hours."
+  - roll: 675
+    text: "You are afflicted with terrible allergies for 24 hours."
+  - roll: 676
+    text: "The time of day is shifted to high noon. Light-sensitive creatures are at a disadvantage for 1 hour."
+  - roll: 677
+    text: "You gain 5 years of hair growth everywhere. For 24 hours you are heavily insulated, gaining resistance to cold damage."
+  - roll: 678
+    text: "You transform into a bear for the next hour."
+  - roll: 679
+    text: "Somehow, somewhere a bear transforms into you for the next 24 hours. [There will likely be consequences…]"
+  - roll: 680
+    text: "You transform into a poison dart frog for the next hour."
+  - roll: 681
+    text: "You turn into whatever creature your Target is for the next 24 hours. You now know its language."
+  - roll: 682
+    text: "Your Target turns into whatever creature you are for the next 72 hours. It now knows your language."
+  - roll: 683
+    text: "Your Maximum HP is increased by d20."
+  - roll: 684
+    text: "Your Target’s Maximum HP is increased by 2d20."
+  - roll: 685
+    text: "For the next 12 hours you can see exactly how many hit points your opponents have left."
+  - roll: 686
+    text: "You and your target have a long, but needed talk. Even if you don’t see eye to eye, you get to know each other and yourselves better… at the cost of 2d4 DMG each."
+  - roll: 687
+    text: "A swarm of friendly bees are ripped from the Aether to your side. They’ll follow your lead… mostly."
+  - roll: 688
+    text: "There’s a frog friend who lives in your bag now."
+  - roll: 689
+    text: "D100 harmless snakes erupt from your hand."
+  - roll: 690
+    text: "You and your Target’s body hair is replaced with leaves. For 24 hours you have advantage on Stealth checks in forests."
+  - roll: 691
+    text: "Your Target finds themselves on top of a hungry raptor."
+  - roll: 692
+    text: "You find yourself on top of a very hungry raptor."
+  - roll: 693
+    text: "Your Target is covered in flowers. For 1 hour, plants and fey treat them as an ally, and their saves against being charmed have advantage."
+  - roll: 694
+    text: "Your and your Target’s mouths are filled with flower petals. A swarm of friendly butterflies lands on you, healing you 1d4 hit points."
+  - roll: 695
+    text: "You gain bee wings for an hour and can fly."
+  - roll: 696
+    text: "Your Target gains permanent bee wings and can fly."
+  - roll: 697
+    text: "Your Target is the size of a mouse but gains double HP and double DMG until the end of your next turn."
+  - roll: 698
+    text: "A tree falls in the woods and somehow hits your Target for 2d10 DMG. It does not make a sound."
+  - roll: 699
+    text: "Your target is assailed by rabid squirrels that storm the field, causing 5d20 DMG."
+  - roll: 700
+    text: "You die on the spot. You are immediately brought back to life with all your previous health! You are however now an undead."
+  - roll: 701
+    text: "Your arm is rotting off until you seek medical aid."
+  - roll: 702
+    text: "Your Target’s arm is rotting off. They have disadvantage on attacks and ability checks using that arm until cured."
+  - roll: 703
+    text: "You crave the flesh of the living for 24 hours."
+  - roll: 704
+    text: "Your Target craves the flesh of the living for 24 hours."
+  - roll: 705
+    text: "Your Target contracts the bubonic plague."
+  - roll: 706
+    text: "You can now drink the blood of the living to restore 2d4 HP."
+  - roll: 707
+    text: "Your Target becomes an undead ghoul. If they were already an undead ghoul, they become a corporate ghoul."
+  - roll: 708
+    text: "Your Target becomes an undead skeleton. If they were already a Skeleton, they inexplicably gain more bones. More skeleton!"
+  - roll: 709
+    text: "A skeleton playing a trombone is ripped through the Aether and hits you and your Target for 3d4 DMG each."
+  - roll: 710
+    text: "Your armor is now ornamented with twisted and broken bones."
+  - roll: 711
+    text: "Your Target’s armor is now ornamented with the remains of your dead loved ones. Ouch."
+  - roll: 712
+    text: "The field is now covered in broken bones and mangled corpses, becoming difficult terrain."
+  - roll: 713
+    text: "Every plant smaller than you that you touch dies for the next 24 hours."
+  - roll: 714
+    text: "A pile of rotting corpses drops on your Target dealing d20 DMG."
+  - roll: 715
+    text: "A pile of rotting corpses drops on a random ally, covering them completely, but shielding them from harm until their next turn."
+  - roll: 716
+    text: "You’ve contracted scarlet fever. You take 1d6 necrotic damage each turn, but are immune to being charmed for 1 hour."
+  - roll: 717
+    text: "You gain a talking skull. [It’s smart but sassy.]"
+  - roll: 718
+    text: "You can speak with bones for the next 24 hours."
+  - roll: 719
+    text: "You can understand what bones whisper, but you can’t speak back to them... yet."
+  - roll: 720
+    text: "You can whisper to the bones, but they have no way to whisper back to you... yet."
+  - roll: 721
+    text: "You become a skeleton for 24 hours."
+  - roll: 722
+    text: "You are marked by Death. For 24 hours you automatically stabilize when dropping to 0 hit points, but you look constantly on the edge of death."
+  - roll: 723
+    text: "You contract a mild flu. It is contagious: creatures who touch you must succeed on a Constitution save or be poisoned for 1 hour."
+  - roll: 724
+    text: "Your Target has a runny nose full of ectoplasm. For 1 minute, undead within 30 feet can sense them and have advantage on attacks against them."
+  - roll: 725
+    text: "You are swarmed by rats and take 2d4 DMG each turn until you give them something to eat."
+  - roll: 726
+    text: "Your pockets are full of plague rats. Thrown, they swarm a target (2d4 piercing damage, Dexterity save for half) and may spread disease."
+  - roll: 727
+    text: "Your Target’s pockets are full of plague rats."
+  - roll: 728
+    text: "You are covered in your Target’s blood. They take 2d4 DMG."
+  - roll: 729
+    text: "Your Target is covered in your blood. You take 2d4 DMG."
+  - roll: 730
+    text: "The field and everyone on it is drenched in blood."
+  - roll: 731
+    text: "Your breath is horrible for the next week. -1 CHA."
+  - roll: 732
+    text: "You or your Target’s teeth rot. Flip a coin to see who."
+  - roll: 733
+    text: "You or your Target throw out your back. Flip a coin to see who."
+  - roll: 734
+    text: "Your weapons are coated in poison for the next 2 hours."
+  - roll: 735
+    text: "Your Target’s weapon is imbued to always be dripping poison."
+  - roll: 736
+    text: "A passive poison dart frog is ripped from the Aether and appears between you and your Target."
+  - roll: 737
+    text: "A ghost steps into your body for 1 minute. You gain resistance to nonmagical damage, but can’t speak."
+  - roll: 738
+    text: "A ghost steps into your Target’s body for 1 minute. They take 3d6 psychic damage and are frightened of the ghost."
+  - roll: 739
+    text: "You gain sharp fangs. You gain a bite attack (1d6 piercing, +1d4 necrotic) for 1 hour."
+  - roll: 740
+    text: "You carry a spine-tingling aura. For 1 minute, you can use your bonus action to frighten a creature within 30 feet."
+  - roll: 741
+    text: "You gain a bloody nose. Flip a coin to see if it’s your nose bleeding or your Target’s nose in your hand."
+  - roll: 742
+    text: "You and your Target dance uncontrollably to one of a myriad of overplayed horror-themed dance routines (ex: Monster Mash, Time Warp, Spooky Scary Skeletons) until your next turn."
+  - roll: 743
+    text: "You gain the relative knowledge of a lich for 1 hour."
+  - roll: 744
+    text: "The souls of your Target’s dead allies will forever haunt them."
+  - roll: 745
+    text: "You are haunted by every life you’ve taken until the end of the encounter. This causes Disadvantage and other mayhem."
+  - roll: 746
+    text: "Your Target is haunted by every life they've taken for 2d4 Turns. This causes Disadvantage and other mayhem."
+  - roll: 747
+    text: "A random living thing on the field is turned undead."
+  - roll: 748
+    text: "You are resurrected! If you were not dying, take 2d20 DMG."
+  - roll: 749
+    text: "You gain a talking skeleton key. It can open any lock once per day, and gossips about what lies behind doors."
+  - roll: 750
+    text: "Your weapon turns to bone for 2 turns. It deals an extra 1d6 necrotic damage on a hit."
+  - roll: 751
+    text: "You gain a Jack O’ Lantern helmet. While worn, you shed dim light 20 feet and creatures that see you must succeed on a Wisdom save or be frightened for 1 minute."
+  - roll: 752
+    text: "You and your Target are covered in undead spiders. Make a check to see if you can shake them off, or become were-spiders."
+  - roll: 753
+    text: "You age by 30 years."
+  - roll: 754
+    text: "Your Target ages by 30 years."
+  - roll: 755
+    text: "A random unit on the field ages by 30 years."
+  - roll: 756
+    text: "All units on the field are reduced to 1 HP until your next turn. At that point all conscious units’ HP is restored to its previous state."
+  - roll: 757
+    text: "Undead ignore you and see you as one of their own for 24 hours."
+  - roll: 758
+    text: "Undead see you as particularly tasty and will prioritize attacking you for 24 hours."
+  - roll: 759
+    text: "You gain a sheet over your head with eye slits. While wearing the sheet, units must make a Save or see you as a ghost."
+  - roll: 760
+    text: "Your Target gains a ghostly aura and rotting flesh."
+  - roll: 761
+    text: "All of the consumables in your pouch spoil. Beasts and undead within 30 feet are drawn to the stink."
+  - roll: 762
+    text: "All the consumables in a 30’ radius spoil. Creatures that eat the spoiled food are poisoned for 1 hour."
+  - roll: 763
+    text: "Your Target is covered in maggots. They are poisoned until they spend an action to clean off."
+  - roll: 764
+    text: "You are covered in flies for 1 minute. Ranged attacks against you have disadvantage."
+  - roll: 765
+    text: "The tombstone of a loved one is ripped from the Aether and hits your Target for 2d20 DMG."
+  - roll: 766
+    text: "You and your Target now have bones that can never break."
+  - roll: 767
+    text: "A bone is ripped from the Aether and hits your Target for 2d10 DMG. [If anyone makes a joke about the Target “getting boned”, another bone is ripped from the Aether and hits that person for 2d10 DMG.]"
+  - roll: 768
+    text: "Your limbs are barely held together by stitches. [The limbs still function and head their brain’s command when separated.]"
+  - roll: 769
+    text: "Your Target’s limbs are barely held together by stitches. [The limbs still function and head their brain’s command when separated.]"
+  - roll: 770
+    text: "Spectral replicas of you and your Target’s skeleton are now riding on top of your respective backs. They grant advantage on Intimidation checks until they fade after 1 hour."
+  - roll: 771
+    text: "You are buried alive in a coffin 6’ beneath your current position. Everyone on the field knows this."
+  - roll: 772
+    text: "Your Target is buried alive in a coffin 6’ beneath their current position. Everyone on the field knows this."
+  - roll: 773
+    text: "You gain a xylophone made of bones! [Once per combat it can be played to grant a random party member inspiration.]"
+  - roll: 774
+    text: "Your bones are now technically made of spaghetti, but otherwise perfectly functional."
+  - roll: 775
+    text: "You can “go ghost” for the next 2 hours, allowing you to pass through walls, but also drawing a great deal of attention from paranormal forces."
+  - roll: 776
+    text: "Your spit is now corrosive. As an action, you can spit at a creature within 10 feet for 2d6 acid damage (Dexterity save for half)."
+  - roll: 777
+    text: "Your Target’s spit is now corrosive. They take 1d6 acid damage whenever they speak a verbal spell component for 1 minute."
+  - roll: 778
+    text: "You gain the deed to a haunted decrepit manor on a cliff side."
+  - roll: 779
+    text: "Everything metal on the field rusts. Metal weapons and armor have -1 to attack rolls and -1 to AC for 1 hour."
+  - roll: 780
+    text: "All of your Target’s teeth fall out in perfect condition."
+  - roll: 781
+    text: "A random party member is now being followed by the seemingly benign ghost of a gibbon."
+  - roll: 782
+    text: "A ghost stains your favorite item with ectoplasm. It gains +1 to attack rolls (if a weapon) or +1 AC (if armor) for 24 hours."
+  - roll: 783
+    text: "Your bones explode. Creatures within 10 feet take 2d6 piercing damage (Dexterity save for half), and you take 1d6."
+  - roll: 784
+    text: "You gain the deed to a very full graveyard. You have advantage on checks involving the dead in it."
+  - roll: 785
+    text: "You become hideous in a deeply hot and attractive way. +1 CHA."
+  - roll: 786
+    text: "Your great love dies of cholera. Or is brought back from the dead."
+  - roll: 787
+    text: "You gain an undead version of a prior pet or mount. If you don’t have a prior pet or mount, gain either an undead cat, dog, small reptile, small bug or small bird."
+  - roll: 788
+    text: "Gain a bag of poison. Like a potato sack. It’s dripping everywhere."
+  - roll: 789
+    text: "A random party member is covered in dead flowers."
+  - roll: 790
+    text: "You gain a magical bag. Every dawn it produces 2 days of fresh rations."
+  - roll: 791
+    text: "You gain a bag of bone dust. Sprinkling it can heal an undead creature 2d6 hit points once per day."
+  - roll: 792
+    text: "You gain a vial of ever-flowing blood. Drinking it heals 2d6 hit points, and refills each dawn."
+  - roll: 793
+    text: "Your Target gains an army of undead soldiers. They’re not here, but if the Target escapes or survives, they can command them."
+  - roll: 794
+    text: "Your body falls to the ground and possesses your Target as a ghost for 1d4 Turns. Harming yourself will require passing checks."
+  - roll: 795
+    text: "You gain an insatiable hunger for your Target’s flesh. Gain advantage when attacking them if you’re aiming to kill. You must consume them when they're dead."
+  - roll: 796
+    text: "Your Target is now the last living member of their bloodline, excluding any relatives on the field."
+  - roll: 797
+    text: "One of your eyes falls out and is replaced with a glass “ghost eye” which can see ghosts plainly."
+  - roll: 798
+    text: "Your Target now gains the powers of anyone they eat, and they are acutely aware of this ability."
+  - roll: 799
+    text: "A giant skeleton erupts from a portal and smacks your target for 5d20 DMG before dabbing and retreating from the field."
+  - roll: 800
+    text: "You realize you are a fictional character in the collective mind of human players. This brief, horrifying enlightenment allows you to choose what you roll next turn."
+  - roll: 801
+    text: "You see beyond the stars and time, to the cold dead end which awaits all of eternity. +1 WIS! You’re scarred for life now!"
+  - roll: 802
+    text: "The [The first Player to say “what” vomits a swarm of cockroaches that will devour the nearest d8 consumables.]"
+  - roll: 803
+    text: "A celestial inspector sends a private message to your GM. You know that someone is now watching you and has advantage on Insight checks against you for 1 week."
+  - roll: 804
+    text: "You can speak with the stars for 24 hours. You gain advantage on Survival checks and always know true north."
+  - roll: 805
+    text: "You can speak to the stars, but they can’t speak back… yet."
+  - roll: 806
+    text: "You can understand what the stars speak to you, but you can’t communicate back to them… yet."
+  - roll: 807
+    text: "Your mouth is full of loose eyeballs. When you spit them, creatures within 15 feet make a Wisdom save or are frightened until the end of their next turn."
+  - roll: 808
+    text: "Your Target’s mouth grows a number of eyeballs inside. They have advantage on Perception checks for 1 hour."
+  - roll: 809
+    text: "You are bathed in cosmic dust and glow with a sickening resplendence for 5d20 hours."
+  - roll: 810
+    text: "Your pouch is full of loose eyeballs. Each is an *eye of the beholder*: when thrown, it flashes and blinds a creature (Constitution save)."
+  - roll: 811
+    text: "A crazed lycanthrope is ripped from the Aether and appears on the field between you and your Target. The next unit it successfully attacks will gain lycanthropy."
+  - roll: 812
+    text: "You accept you cannot change the past and are overcome with the fear that you cannot change the future."
+  - roll: 813
+    text: "You can change one thing that happened in the past 24 hours."
+  - roll: 814
+    text: "Your pouch is filled with books in an alien script, halving speed."
+  - roll: 815
+    text: "Your Target vanishes until your next Turn. No one but you remembers your Target existing until they return."
+  - roll: 816
+    text: "Your Target is being abducted by extraterrestrial life."
+  - roll: 817
+    text: "You and a random party member are being abducted by extraterrestrial life."
+  - roll: 818
+    text: "The field is covered in rust and a staticy noise."
+  - roll: 819
+    text: "A distant scream fills the room, filling everyone with dread. Everyone on the field gets -3 on their next roll."
+  - roll: 820
+    text: "You use your next turn to scream in madness and fear."
+  - roll: 821
+    text: "Your Target takes their next turn to scream in madness and fear."
+  - roll: 822
+    text: "You can’t understand any language until your next turn, as your mind is briefly opened to the language of the cosmos."
+  - roll: 823
+    text: "Your mouth bleeds as an ancient force speaks through you, causing 2d10 DMG to any who hear its summons."
+  - roll: 824
+    text: "You can’t blink for the next 24 hours. You can’t be blinded, but your eyes burn: disadvantage on Charisma checks."
+  - roll: 825
+    text: "Your Target can’t blink for the next 24 hours."
+  - roll: 826
+    text: "You have this terrible feeling you’re forgetting something. At the start of your next turn, you remember it and gain a spell slot of up to 2nd level."
+  - roll: 827
+    text: "A carbon copy of your Target’s mind is safely implanted within your mind for the next 24 hours, allowing you to hear their thoughts constantly, even after death."
+  - roll: 828
+    text: "Your brain is now in a jar in your pouch. It can remotely communicate with your body from up to a mile away."
+  - roll: 829
+    text: "You are covered in eldritch bile granting you all thinkable elemental resistances for the next 3 Turns."
+  - roll: 830
+    text: "An eldritch being briefly notices the field, causing gravity to feel looser and objects to float."
+  - roll: 831
+    text: "An eldritch being briefly notices the field, causing a random creature within to gain a Random Curse (pg. 21)."
+  - roll: 832
+    text: "An eldritch being briefly notices the field, causing a brief pause in the fight to renegotiate before rerolling initiative."
+  - roll: 833
+    text: "You or your Target’s eyes are bleeding, causing blindness for 1 Turn. Flip a coin to see who."
+  - roll: 834
+    text: "You and your Target’s eyes are bleeding, causing blindness for d4 turns. [Anyone else who touches the blood is dealt 3d4 DMG.]"
+  - roll: 835
+    text: "You mumble an ancient name and any holy symbol within 30’ of you shatters permanently."
+  - roll: 836
+    text: "You mumble an ancient name and any unholy symbol within 30’ of you shatters permanently."
+  - roll: 837
+    text: "A group of omnipotent demi-beings listen to their proctor read off the results of a dice roll and contemplate the consequences."
+  - roll: 838
+    text: "An eldritch being offers you a deal: It’ll wipe away your Target in exchange for a Soul Debt."
+  - roll: 839
+    text: "A Soul Debt to an eldritch being has been passed to you."
+  - roll: 840
+    text: "A distant relative has passed away. An invitation has been sent for you and your party to come to their mansion to hear the reading of their will. It hits your Target for d4 DMG."
+  - roll: 841
+    text: "Gravity gets heavier making every physical action harder and causing localize havoc for the next 3 Turns."
+  - roll: 842
+    text: "Your head size is doubled for an hour. You gain +2 to Intelligence-based checks but have disadvantage on Dexterity saves."
+  - roll: 843
+    text: "Your Target’s head size is doubled for an hour. They have disadvantage on Dexterity saves and can’t wear helmets."
+  - roll: 844
+    text: "A random unit on the field gets the ability to summon 2d4 tentacles from their back at the cost of 2d4 HP."
+  - roll: 845
+    text: "An eldritch being puts you and your Target in the time-out corner until your next turn. You cannot fight here."
+  - roll: 846
+    text: "Everything you say sounds like gibberish for d4 hours."
+  - roll: 847
+    text: "Everything your Target says sounds like gibberish for d4 hours."
+  - roll: 848
+    text: "Time becomes convoluted. Everyone reroll initiative."
+  - roll: 849
+    text: "It begins raining blood outside for the next d4 days."
+  - roll: 850
+    text: "It begins raining emerald tears outside for the next d4 days."
+  - roll: 851
+    text: "You gain a third eye. You have advantage on Perception checks and can see invisible creatures within 30 feet for 1 hour."
+  - roll: 852
+    text: "You gain a second tongue. You can speak two languages at once, and can cast a spell with a verbal component as a free action once."
+  - roll: 853
+    text: "You gain two more ears. You have advantage on Perception checks that rely on hearing, and can’t be surprised."
+  - roll: 854
+    text: "You or your Target’s left and right hands are switched. Flip a coin to see who."
+  - roll: 855
+    text: "You or your Target has your skin turned inside out for d10 Turns. Flip a coin to see who."
+  - roll: 856
+    text: "You or your Target gain unbreakable emerald nails. Flip a coin to see who. They count as magical weapons (1d4 slashing)."
+  - roll: 857
+    text: "You and your Target now bleed emerald blood. For 1 hour, any creature that tastes it has advantage on saving throws against poison."
+  - roll: 858
+    text: "An Eldritch being borrows your weapon briefly, and will return it on your next turn. [It will be covered in toxic goo and sprouting eyeballs. The weapon is now somewhat sentient.]"
+  - roll: 859
+    text: "An Eldritch being will whisper a riddle of the future to you soon."
+  - roll: 860
+    text: "Time stops for everything except sentient unit on the field. This continues until the encounter ends."
+  - roll: 861
+    text: "Confetti drops on you and your Target, accompanied by a sudden pop and the sound of party blowers. You each gain 1d6 temporary hit points."
+  - roll: 862
+    text: "A cosmic itch crawls up your leg. You take 1d6 psychic damage, but your next spell cast is cast as if at one level higher."
+  - roll: 863
+    text: "For the next d6 hours you can move through any living creature."
+  - roll: 864
+    text: "For the next 2d20 hours you can see through your Target’s eyes."
+  - roll: 865
+    text: "Your lymph nodes swell and you vomit a terrible blue bile, dealing 2d10 acid DMG to anything withing 15’ of you."
+  - roll: 866
+    text: "The market in the nearest city crashes. Prices for magic items drop by half there for the next 24 hours."
+  - roll: 867
+    text: "What appears to be a version of you from the future appears beside you. They deal 3d20 DMG to your Target and say there’s no time to explain. They then ask you to lend them all of your money. They will not leave until you pay them or deal with them."
+  - roll: 868
+    text: "A set of runic handcuffs now bind you and your Target. [The cuffs will only release through the casting of powerful magic or after a week has passed.]"
+  - roll: 869
+    text: "You download an ancient spell. You learn one 3rd-level spell of your choice, but you must prepare it by completing a short ritual."
+  - roll: 870
+    text: "You gain a teddy bear that can hold d4 souls. When it holds a soul, it grants you advantage on one roll and then releases it."
+  - roll: 871
+    text: "You gain a sentient teddy bear that chitters eldritch secrets with its human-looking teeth."
+  - roll: 872
+    text: "You gain an elixir of holy healing blood. It’s bottomless, but is said to drive the drinker slowly mad."
+  - roll: 873
+    text: "The GM asks you to reiterate what you rolled. [Loop to taste.]"
+  - roll: 874
+    text: "Chance smiles on you and grants 2 immediate Wild Magic Rolls."
+  - roll: 875
+    text: "You gain a crystal from a dying star. Once, it can cast *daylight* or *sunbeam* for you."
+  - roll: 876
+    text: "Your Target begins bleeding from every orifice."
+  - roll: 877
+    text: "Everyone on the field gains party blowers in their mouths. They can’t cast spells with verbal components until the end of the next Turn."
+  - roll: 878
+    text: "Three left hands sprout on your body. You can use all three, gaining an extra attack on your turn, but you must succeed on a Wisdom save at the start of each of your turns or lose control of one."
+  - roll: 879
+    text: "A demi-being hosts you and your Target to an underwhelming pizza party. You each regain 2d6 hit points but owe it a minor favor."
+  - roll: 880
+    text: "You hit your Target so hard they are slightly cooked by the force of the kinetic impact."
+  - roll: 881
+    text: "Down is up. Up is down. [Uninvert in 2d4 Turns.]"
+  - roll: 882
+    text: "You and your Target feel bloated with Aether. You each have advantage on spell attack rolls but cannot take reactions for 1 minute."
+  - roll: 883
+    text: "You and your Target are now blood related. For 1 hour, damage dealt to one of you is shared equally between you both."
+  - roll: 884
+    text: "Cheese tastes of arcane power. You and your Target each regain one 1st-level spell slot."
+  - roll: 885
+    text: "Your Target is replaced with a version of them from an alternate reality. This version is much kinder."
+  - roll: 886
+    text: "Your Target is replaced with a version of them from an alternate reality. This version is much crueler."
+  - roll: 887
+    text: "Your Target is replaced with a version of them from an alternate reality. This version is more advanced."
+  - roll: 888
+    text: "Your Target is replaced with a version of them from an alternate reality. This version is more primordial."
+  - roll: 889
+    text: "You and your Target feel pure. For 1 week, neither of you can be poisoned or diseased, but you must eat only plants."
+  - roll: 890
+    text: "You can read any written text in any language for 2d4 days."
+  - roll: 891
+    text: "Your Target is chosen as the champion of an demi-being. If they’re not defeated they will usher in the end of the universe."
+  - roll: 892
+    text: "??? [Upon defeat the Target gains an extra final form semi-angelic form and attempts to end the world.]"
+  - roll: 893
+    text: "An alien ray gun appears in your hand. It fires one ray of 6d6 force damage (range 120 feet), then dissolves."
+  - roll: 894
+    text: "If the moon is visible you transform into an unstoppable monster for the rest of the encounter."
+  - roll: 895
+    text: "If the moon is visible your Target explodes into gore, permanently turning the moon red. [Consequences to follow…]"
+  - roll: 896
+    text: "All the teeth you’ve collected turn into unknowable priceless alien gemstones that can be used in crafting."
+  - roll: 897
+    text: "You are granted a deed to a small plot of land of your choice in a safe place. It comes with a 1,000 gp stipend."
+  - roll: 898
+    text: "You begin the end of the cosmos by awakening the Sleeping One. Thankfully it’ll take 300 years for it to properly awaken, so it’s probably not your problem."
+  - roll: 899
+    text: "You speak the name of the Unspeakable One. Your tongue twists and snaps and bleeds as you utter its horrible vowels. Your Target then takes 8d20 DMG."
+  - roll: 900
+    text: "JACKPOT. You may pick one: gain +1 to an ability score of your choice (max 20), or gain 20 temporary hit points, or take a free level-up’s worth of hit points (roll your hit die and add your Constitution modifier)."
+  - roll: 901
+    text: "Fortune smiles. Your hit point maximum increases by 2d10, permanently."
+  - roll: 902
+    text: "You gain a +2 bonus to one ability score of your choice, to a maximum of 22, for 24 hours."
+  - roll: 903
+    text: "A golden light fills you. You regain all hit points and end every condition and curse affecting you."
+  - roll: 904
+    text: "You gain Inspiration. Additionally, you can give it to every ally on the field (they must use it within 1 hour)."
+  - roll: 905
+    text: "You learn one feat of your choice that you qualify for. It lasts until your next long rest."
+  - roll: 906
+    text: "You gain proficiency in all saving throws until your next long rest."
+  - roll: 907
+    text: "You are blessed by fate. For 1 hour, every d20 you roll counts as a 10 or higher."
+  - roll: 908
+    text: "Your next three attacks are automatic critical hits."
+  - roll: 909
+    text: "You gain advantage on every d20 roll you make for the next 10 minutes."
+  - roll: 910
+    text: "A coin-sized chest appears in your hand. It grows into a treasure chest holding 2d6 x 100 gp and one uncommon magic item of the GM’s choice."
+  - roll: 911
+    text: "You gain a +1 weapon of your choice, which you can give to any creature that lacks one."
+  - roll: 912
+    text: "You gain a rare magic item of your choice from a common-subject list: *bag of holding*, *cloak of protection*, or *boots of elvenkind*."
+  - roll: 913
+    text: "You gain your choice of a *bag of holding*, *cloak of protection* or *boots of elvenkind*."
+  - roll: 914
+    text: "A ring appears on your finger. It is a *ring of protection*, and cannot be removed for 1 hour."
+  - roll: 915
+    text: "You gain a *potion of supreme healing*. Whoever drinks it regains the maximum on their healing dice."
+  - roll: 916
+    text: "A *deck of many things* flutters onto the field. Draw one card, then it vanishes."
+  - roll: 917
+    text: "You gain a +2 shield of your choice, which glows with a faint aura of safety."
+  - roll: 918
+    text: "A cloak of colors made of pure luck settles on your shoulders. Until your next long rest, once per turn you can reroll a d20."
+  - roll: 919
+    text: "A spellbook appears with 6 random spells of 1st to 3rd level. You can copy them for free."
+  - roll: 920
+    text: "You can cast *fireball* three times in the next hour, without using spell slots."
+  - roll: 921
+    text: "You can cast *wish* once in the next 24 hours, but only to duplicate another spell of 8th level or lower."
+  - roll: 922
+    text: "You learn one 4th-level spell of your choice from any class’s list and can cast it once, free, at any time before your next long rest."
+  - roll: 923
+    text: "You can cast *teleport* once in the next 24 hours, free of cost, to any place you have visited."
+  - roll: 924
+    text: "You regain all expended spell slots and sorcery points."
+  - roll: 925
+    text: "Magic surges through you. For 1 minute, all of your spells deal maximum damage."
+  - roll: 926
+    text: "You can cast *time stop* once in the next hour, free of cost."
+  - roll: 927
+    text: "A choir of angels sings. You and your allies within 30 feet are affected by *heroes’ feast* and *bless*."
+  - roll: 928
+    text: "You can cast any spell of 3rd level or lower once per turn, for 1 minute, without using a spell slot."
+  - roll: 929
+    text: "All creatures of your choice within 60 feet gain the benefits of *haste* for 1 minute, with no concentration."
+  - roll: 930
+    text: "A loyal gryphon, pegasus or other mount of your choice appears and pledges itself to you."
+  - roll: 931
+    text: "A noble knight arrives to defend you. They have the statistics of a Knight and serve you for 24 hours."
+  - roll: 932
+    text: "A dragon wyrmling of your choice bonds with you. It can’t be commanded, but fights at your side for the next day."
+  - roll: 933
+    text: "A celestial guardian appears beside you. It has the statistics of a Deva and obeys your commands for 1 minute."
+  - roll: 934
+    text: "A pack of 1d6 war dogs, loyal to you, joins your side for the day."
+  - roll: 935
+    text: "A friendly giant arrives and fights on your side for 1 hour, as if summoned by *conjure elemental* but a giant of your choice."
+  - roll: 936
+    text: "A fairy queen blesses your party. Everyone in your party gains advantage on saving throws for 24 hours."
+  - roll: 937
+    text: "A rival NPC (GM’s choice) becomes your ally for the rest of the adventure."
+  - roll: 938
+    text: "A helpful genie appears and grants you one non-wish request of reasonable size."
+  - roll: 939
+    text: "The ghosts of the heroes who came before you fight beside you. Everyone in your party gains 5 temporary hit points at the start of each turn for 1 minute."
+  - roll: 940
+    text: "A road paved with gold appears and leads to the nearest treasure hoard. It holds 5d6 x 100 gp."
+  - roll: 941
+    text: "A hidden vault in the nearest town is revealed to you, with its key. It holds a rare magic item and 1,000 gp."
+  - roll: 942
+    text: "A map to a legendary lost dungeon appears in your pocket. It is accurate, and rewards are rumored to be great."
+  - roll: 943
+    text: "A noble offers you a title and a small stronghold in exchange for a minor task."
+  - roll: 944
+    text: "A famous guild offers you full membership and a 500 gp stipend."
+  - roll: 945
+    text: "A portal opens to a safe, comfortable demiplane for a long rest. Everyone who rests in it gains the benefits of a long rest in 1 hour."
+  - roll: 946
+    text: "A passing merchant, who is actually a god in disguise, offers you any single mundane item of your choice, for free."
+  - roll: 947
+    text: "A rare herb and a rare ink are revealed in the nearby area. Together they allow you to craft one potion or scroll of up to 5th level."
+  - roll: 948
+    text: "A rare herb and a rare ink are revealed nearby. Together they let you craft one potion or spell scroll of up to 5th level in a single day."
+  - roll: 949
+    text: "The gods reveal the location of a vault of magical weapons to you. You find one very rare weapon after a day’s journey."
+  - roll: 950
+    text: "You transform into a young dragon of your choice for 1 minute, with the statistics of a Young Dragon. You can speak and cast spells."
+  - roll: 951
+    text: "You become a fey creature of your choice for 1 hour, gaining its senses and one innate spellcasting ability."
+  - roll: 952
+    text: "You gain a pair of angelic wings for 24 hours. You gain a flying speed of 60 feet."
+  - roll: 953
+    text: "You become as large as a giant for 1 minute, as *enlarge*, but your Strength becomes 25."
+  - roll: 954
+    text: "You turn into a living elemental of your choice for 1 minute, as *wild shape*, with resistance to its damage type."
+  - roll: 955
+    text: "Your body becomes a mist of stars for 1 minute. You are immune to physical damage but can’t attack."
+  - roll: 956
+    text: "You are transformed into a legendary beast for 1 hour. You gain advantage on all attack rolls."
+  - roll: 957
+    text: "You become a perfect statue for 1 minute: you are invulnerable and can still speak, but cannot move."
+  - roll: 958
+    text: "You become an avatar of your deity for 1 minute. You are immune to all damage and your attacks deal an extra 4d8 radiant damage."
+  - roll: 959
+    text: "You are blessed with the form of a legend. For 1 hour you gain +4 to Strength, Dexterity and Constitution, to a maximum of 24."
+  - roll: 960
+    text: "Your Target is struck down by divine judgment. They take 10d10 radiant damage (Wisdom save for half)."
+  - roll: 961
+    text: "A thunderbolt from the heavens strikes your Target for 8d10 lightning damage and stuns them for 1 round."
+  - roll: 962
+    text: "You may immediately make an attack against every enemy within 30 feet of you."
+  - roll: 963
+    text: "You are granted a Boon of Combat Prowess: for 1 hour, once per turn, you may add +10 to an attack roll you make."
+  - roll: 964
+    text: "A meteor falls on the field. Creatures of your choice take 12d6 fire damage (Dexterity save for half)."
+  - roll: 965
+    text: "A *wall of force* encircles your party, protecting it from all harm for 1 round."
+  - roll: 966
+    text: "You deal double damage with all attacks for the next 3 turns."
+  - roll: 967
+    text: "All allies on the field gain advantage on their next 2 attacks and +2 to AC for 1 minute."
+  - roll: 968
+    text: "You instantly defeat one enemy of your choice of CR 10 or lower."
+  - roll: 969
+    text: "All enemies on the field are paralyzed (as *hold monster*) until the end of your next turn."
+  - roll: 970
+    text: "Every creature that died on the field within the last hour returns to life with 1 hit point, as *raise dead*."
+  - roll: 971
+    text: "You and your allies regain all hit points and expended hit dice."
+  - roll: 972
+    text: "A fountain of life springs up. Anyone drinking from it is healed, cured of all conditions and gains 10 temporary hit points."
+  - roll: 973
+    text: "You may heal any one creature of any disease, curse, poison or madness."
+  - roll: 974
+    text: "A Random Curse (see Random Curses) afflicting you or an ally is lifted, and it cannot return for 1 year."
+  - roll: 975
+    text: "You stabilize every creature on the field that is dying, and each regains 1 hit point."
+  - roll: 976
+    text: "A *revivify* wave rolls across the field: all creatures that died within the last minute return to life with half their hit points."
+  - roll: 977
+    text: "Your party gains the benefits of a full long rest, instantly. No time passes."
+  - roll: 978
+    text: "You may reroll or cancel any one roll you or an ally made in the last minute."
+  - roll: 979
+    text: "A blessing of the gods grants you and your allies resistance to all damage for 1 minute."
+  - roll: 980
+    text: "The stars rearrange. You may change one thing that happened in the last hour, as long as it is not too large."
+  - roll: 981
+    text: "A vision of your future shows you a way to avoid disaster. You and your allies have advantage on all rolls for the next 10 minutes."
+  - roll: 982
+    text: "A comet passes. The next time you roll a 1 on any die, you may reroll it, once per turn, for the next week."
+  - roll: 983
+    text: "A god notices you. You gain Divine Intervention, usable once without a roll."
+  - roll: 984
+    text: "Time slows for you. You gain two extra turns, taken one after the other, immediately."
+  - roll: 985
+    text: "You learn the true name of a powerful being, who may be called on for aid once."
+  - roll: 986
+    text: "You step through a gate and are fully rested. When you come back, you gain all the benefits of a long rest."
+  - roll: 987
+    text: "A star falls and grants you a *wish*. It is a real wish."
+  - roll: 988
+    text: "You gain an additional level in a class you already have. If you reach a new level, you gain all features."
+  - roll: 989
+    text: "The Aether sings your name. For 24 hours, no spell, effect or creature can reduce your hit points below 1."
+  - roll: 990
+    text: "JACKPOT! Treasure rains from the sky: 10d10 x 100 gp, 1d6 gems worth 100 gp each, and a rare magic item of your choice."
+  - roll: 991
+    text: "A great hero’s legacy passes to you. You gain a legendary weapon as a +3 weapon, with a unique ability determined by the GM."
+  - roll: 992
+    text: "You are granted a temporary Boon of Fortitude, gaining +40 hit points until your next long rest."
+  - roll: 993
+    text: "You are granted a Boon of Combat Prowess: +10 to hit, once, within the next hour."
+  - roll: 994
+    text: "You gain a Boon of Spell Recall. For 1 hour, you can cast any spell you know without using a spell slot."
+  - roll: 995
+    text: "You gain a Boon of Speed. You can use your bonus action to take the Dash action and add +30 feet to your speed for 1 hour."
+  - roll: 996
+    text: "You gain a Boon of the Night Spirit. You can become incorporeal at will for 1 hour."
+  - roll: 997
+    text: "You gain a Boon of Dimensional Travel. You can use your bonus action to teleport 30 feet for 1 hour."
+  - roll: 998
+    text: "You gain a Boon of Truesight. You have truesight to 120 feet for 24 hours."
+  - roll: 999
+    text: "EPIC JACKPOT! The GM grants you one wish, any wish, so long as it is not game-breaking. Choose wisely."

@@ -1,0 +1,38 @@
+# Challenge rating inputs. Everything that changes a number is listed here; the base
+# numbers (HP, AC, DC, attacks) come from the stat block. See guides/reference/challenge-rating.md.
+name: Skellug
+pronoun: he
+page: npc.html
+
+defense:
+  hp_multiplier: none
+  hp_bonus: []
+  ac_bonus:
+    - {name: Magic Resistance, rule: magic-resistance, value: 2, prose: Magic Resistance}
+    - {name: Favorable Omen, rule: luck, value: 1, prose: Favorable Omen}
+    - {name: Evasion, rule: house, value: 1, prose: Evasion}
+
+offense:
+  compare: attack
+  compare_from: Elven Longbow
+  compare_bonus: []
+  rounds:
+    - summary: two Elven Longbow hits, Dreadful Strikes and *hail of thorns* at 2nd level on two targets
+      damage:
+        - {attack: Elven Longbow, times: 2, targets: 1}
+        - {name: Dreadful Strikes, dice: 1d4, times: 1, targets: 1}
+        - {name: hail of thorns (2nd level), dice: 2d10, times: 1, targets: 2}
+    - summary: the same again
+      damage:
+        - {attack: Elven Longbow, times: 2, targets: 1}
+        - {name: Dreadful Strikes, dice: 1d4, times: 1, targets: 1}
+        - {name: hail of thorns (2nd level), dice: 2d10, times: 1, targets: 2}
+    - summary: "*hail of thorns* at 1st level"
+      damage:
+        - {attack: Elven Longbow, times: 2, targets: 1}
+        - {name: Dreadful Strikes, dice: 1d4, times: 1, targets: 1}
+        - {name: hail of thorns (1st level), dice: 1d10, times: 1, targets: 2}
+
+final:
+  rounding: up
+  rounding_reason: his hidden strengths (Khazaash's Toll)

@@ -1,0 +1,209 @@
+# Random Curses, d100 (000-099 style, start: 0). Pandemonium Incarnate by Sandro A.D. (Magical Games, Ink.), CC BY-NC 4.0.
+name: Random Curses
+die: d100
+start: 0
+source: Pandemonium Incarnate, by Sandro A.D. (Magical Games, Ink.)
+license: CC BY-NC 4.0
+short: Pandemonium Incarnate
+intro: "Roll a d100 for a random curse (00 is the first entry). Curses can be lifted by Wild Magic or by intensive ritual magic, usually a large group of casters or a very ancient one; if one feels too punishing, make lifting it easier. [Text in brackets] is for the GM only."
+entries:
+  - roll: 0
+    text: "You have no idea what this curse does. You’re pretty sure it’s one of the worst curses a person could think of. [This curse takes the form of whatever someone at the table thinks the curse is.]"
+  - roll: 1
+    text: "You are turned to stone."
+  - roll: 2
+    text: "You are turned to gold."
+  - roll: 3
+    text: "You are turned to glass."
+  - roll: 4
+    text: "You cannot distinguish faces."
+  - roll: 5
+    text: "You take d4 DMG whenever you speak."
+  - roll: 6
+    text: "You take d4 DMG whenever you hear a name."
+  - roll: 7
+    text: "You trust everyone."
+  - roll: 8
+    text: "You smell horrible to everything."
+  - roll: 9
+    text: "You have no sense of direction, ever."
+  - roll: 10
+    text: "You trust no one."
+  - roll: 11
+    text: "Your hands are always greasy."
+  - roll: 12
+    text: "Your feet feel like bricks and your movement is halved."
+  - roll: 13
+    text: "Whenever you speak you say the opposite of what you mean."
+  - roll: 14
+    text: "Whenever you speak it sounds like a whisper."
+  - roll: 15
+    text: "Everything you try to eat turns to gold."
+  - roll: 16
+    text: "Everything you try to eat turns to ash."
+  - roll: 17
+    text: "Everything you try to eat turns to nutritious worms."
+  - roll: 18
+    text: "Everything you try to drink turns to strong wine."
+  - roll: 19
+    text: "Your footsteps are slimey."
+  - roll: 20
+    text: "Your footsteps make clown shoe noises."
+  - roll: 21
+    text: "You can’t see in the light."
+  - roll: 22
+    text: "Everything you cook comes out burnt."
+  - roll: 23
+    text: "You owe a debt to a devil."
+  - roll: 24
+    text: "You owe a debt to a lich."
+  - roll: 25
+    text: "You owe a debt to a dragon."
+  - roll: 26
+    text: "You owe a debt to a crime lord."
+  - roll: 27
+    text: "A fairy now owns your name and collects royalties from you whenever it is said in the amount of 4d4 copper."
+  - roll: 28
+    text: "Your blood is cold and can’t be warmed up."
+  - roll: 29
+    text: "You suffer constant hot flashes."
+  - roll: 30
+    text: "You have an allergy to dairy."
+  - roll: 31
+    text: "You have an allergy to tomatoes."
+  - roll: 32
+    text: "You have an allergy to animal fur."
+  - roll: 33
+    text: "You have an allergy to magic. [Grants +3 on Detect Magic rolls.]"
+  - roll: 34
+    text: "You have a crippling fear of blood."
+  - roll: 35
+    text: "You feel a shadow constantly stalking you."
+  - roll: 36
+    text: "You never age, but rather you now have a painting that ages in your stead. [Caster dies if the painting is destroyed.]"
+  - roll: 37
+    text: "You no longer float in water. Instead you sink, fast."
+  - roll: 38
+    text: "You are turned into a cow."
+  - roll: 39
+    text: "You are turned into a newt."
+  - roll: 40
+    text: "You are turned into an owl."
+  - roll: 41
+    text: "??? [Every spell they cast fails spectacularly.]"
+  - roll: 42
+    text: "??? [Every spell they cast hits you and you alone.]"
+  - roll: 43
+    text: "??? [Spell casting costs are doubled for them.]"
+  - roll: 44
+    text: "You can no longer spell."
+  - roll: 45
+    text: "You can no longer read."
+  - roll: 46
+    text: "Your hair is infested with tiny biting spiders that somehow always repopulate when you think you’re rid of them."
+  - roll: 47
+    text: "Your clothes are always moldy."
+  - roll: 48
+    text: "Your first born is or will be turned into a toad."
+  - roll: 49
+    text: "You turn into a werewolf under the full moon."
+  - roll: 50
+    text: "You turn into a small dog under the full moon."
+  - roll: 51
+    text: "When angry, an insatiable blood lust is awoken inside you."
+  - roll: 52
+    text: "You can never remember names."
+  - roll: 53
+    text: "You turn to living stone."
+  - roll: 54
+    text: "You turn into a sentient tree."
+  - roll: 55
+    text: "??? [Caster is struck by lightning for 2d10 DMG every time a party member says “Look out!” or issues similar warnings to them.]"
+  - roll: 56
+    text: "You vomit every time someone says your name in front of you."
+  - roll: 57
+    text: "??? [The Caster passes out every time someone mentions or asks them about their curse.]"
+  - roll: 58
+    text: "You lose control of yourself while you sleep. [Caster commits awful deeds and even takes lives.]"
+  - roll: 59
+    text: "You lose control of yourself while you sleep. [You grind you teeth loudly enough to have a chance to wake up others.]"
+  - roll: 60
+    text: "You lose control of yourself while you sleep. [Caster collects acorns that you stow away under your bed.]"
+  - roll: 61
+    text: "You can no longer rest."
+  - roll: 62
+    text: "You can no longer sleep for more than 2 hours at a time."
+  - roll: 63
+    text: "You can no longer wield weapons effectively."
+  - roll: 64
+    text: "Your hands are invisible."
+  - roll: 65
+    text: "You are always seen as and called “short” or “tall” by others. Flip a coin to see which one."
+  - roll: 66
+    text: "You are always called by the wrong name."
+  - roll: 67
+    text: "You are always asked about your heritage."
+  - roll: 68
+    text: "You must always move your full movement when moving."
+  - roll: 69
+    text: "You are allergic to nuts. [Interpretive.]"
+  - roll: 70
+    text: "You are allergic to the undead."
+  - roll: 71
+    text: "All the music you try to make sounds awful."
+  - roll: 72
+    text: "You always feel high."
+  - roll: 73
+    text: "You always feel drunk."
+  - roll: 74
+    text: "You always feel like somebody’s watching you."
+  - roll: 75
+    text: "You will always get denied when requesting something."
+  - roll: 76
+    text: "Every voice you hear sounds like your voice."
+  - roll: 77
+    text: "You narrate everything you do. [Whatever the Player says is the Caster’s narration.]"
+  - roll: 78
+    text: "You fall asleep when you health drops below 5 HP."
+  - roll: 79
+    text: "You fall asleep when people tickle you."
+  - roll: 80
+    text: "Your face is covered in markings that change each morning."
+  - roll: 81
+    text: "You are always hungry."
+  - roll: 82
+    text: "You are always thirsty."
+  - roll: 83
+    text: "You are convinced you are a tortoise."
+  - roll: 84
+    text: "You start coughing violently whenever you laugh, taking d4 DMG."
+  - roll: 85
+    text: "You need to use the bathroom once every 2d4 hours, or you’ll literally explode."
+  - roll: 86
+    text: "You must remind your viewers to like and subscribe every time you do something cool, or take 3d20 DMG."
+  - roll: 87
+    text: "You will never get a discount."
+  - roll: 88
+    text: "When you sleep it is always for 8 hours and nothing can wake you."
+  - roll: 89
+    text: "You age at triple the normal speed."
+  - roll: 90
+    text: "You are destined to die in one month if this curse isn’t lifted."
+  - roll: 91
+    text: "You have terrible hand-eye coordination and suffer disadvantage on all attack rolls."
+  - roll: 92
+    text: "You think every act of kindness is a trap."
+  - roll: 93
+    text: "If you return to your home or hometown you’ll combust into flames and take 2d20 DMG."
+  - roll: 94
+    text: "Your stocks are always dropping."
+  - roll: 95
+    text: "You can never find the other sock or glove."
+  - roll: 96
+    text: "You must hide your face or deal an initial 2d10 DMG to anyone who witnesses it for the first time."
+  - roll: 97
+    text: "A gremlin lives inside your pouch and is constantly stealing random items and gold for its treasure horde."
+  - roll: 98
+    text: "Your entire family forgets who you are and everything about you."
+  - roll: 99
+    text: "Roll on this curse table 3 times. These three curses are counted as a singular combined mega-curse."

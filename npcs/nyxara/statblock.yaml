@@ -1,0 +1,101 @@
+# Stat block (page 2). Numbers are worked out from scores and proficiency; see guides/reference/npc-details.md.
+name: Nyxara
+pronoun: she
+size: Medium
+type: humanoid (harpy)
+alignment: neutral evil
+armor_class: 14
+hit_points:
+  dice: 8d6
+  maximum: true
+speed: 30 ft., fly 30 ft.
+proficiency: 3
+scores:
+  STR: 8
+  DEX: 14
+  CON: 14
+  INT: 10
+  WIS: 10
+  CHA: 18
+saving_throws:
+- CON
+- WIS
+- CHA
+skills:
+  proficient:
+  - Intimidation
+  - Performance
+  - Persuasion
+  expertise: []
+damage_resistances: necrotic
+senses: darkvision 120 ft.
+languages: Common
+challenge: 7
+spellcasting:
+  class: sorcerer
+  level: 8
+  ability: CHA
+  intro: 'Nyxara is an 8th-level spellcaster. Her spellcasting ability is Charisma (spell save DC {DC}, {SPELL_ATTACK} to hit with spell attacks). She knows the following sorcerer and harpy spells and casts them with her 4th-level slots when it counts:'
+  spells:
+    cantrips: [chill touch, friends, gust, mage hand, mind sliver, ray of frost]
+    1: [charm person, shield]
+    2: [crown of madness, darkness, hold person, misty step, suggestion]
+    3: [counterspell, enemies abound, fireball, hypnotic pattern]
+    4: [blight, charm monster, confusion]
+  glance:
+    cast_at: {fireball: [3, 4]}
+    order: [chill touch, mind sliver, gust, ray of frost, fireball, blight, confusion, hypnotic pattern, enemies abound, crown of madness, hold person, suggestion, darkness]
+    notes:
+      chill touch: no healing until her next turn; undead have disadvantage on attacks against her
+      mind sliver: −1d4 on its next save
+      ray of frost: −10 ft. speed
+      confusion: on a failure, it acts at random each turn
+      enemies abound: on a failure, it treats everyone as an enemy
+      crown of madness: on a failure, it attacks whom she chooses; costs her action each turn
+      darkness: magical darkness
+    summary:
+      blight: one creature within 30 ft.; DC {DC} Con save, {DAMAGE}, half on a success
+      hypnotic pattern: 30-ft. cube within 120 ft.; DC {DC} Wis save or charmed and incapacitated until damaged or shaken awake
+      hold person: one humanoid within 60 ft.; DC {DC} Wis save or paralyzed, repeating the save each turn
+      gust: one Medium or smaller creature within 30 ft.; DC {DC} Str save or pushed 5 ft. away. Or it pushes a loose object up to 5 lb. 10 ft. away
+      suggestion: one creature within 30 ft., DC {DC} Wis save; *charm person* and *charm monster* work the same way, *charm monster* on any creature
+    closing: Her other cantrips are *friends* and *mage hand*. She casts *shield* and *counterspell* as reactions and escapes with *misty step*.
+traits:
+- name: Collected Souls
+  text: Nyxara can hold up to 7 soul dice (d4s), the debts of those who died under her mark. Whenever a creature bearing her Mark of Death dies, she gains one soul die.
+- name: Favorable Omen
+  text: When Nyxara makes an attack roll, ability check, or saving throw, or when a creature makes an attack roll against her, she can expend one soul die after seeing the d20 but before the outcome is determined. She rolls the die and adds the number to her own roll or subtracts it from the attacker's.
+- name: Eyes of the Dark
+  text: Nyxara can see through magical darkness, including her own *darkness* spell.
+- name: Strength of the Grave
+  text: When damage reduces Nyxara to 0 hit points, she can make a Charisma saving throw (DC 5 + the damage taken), unless the damage is radiant or from a critical hit. On a success, she drops to 1 hit point instead. Once she uses this trait, she can't use it again until she finishes a long rest.
+- name: Harpy's Charms
+  text: Nyxara knows *friends*, *charm person*, *suggestion*, *enemies abound* and *charm monster* as a harpy; they don't count against her sorcerer spells. She casts them using only verbal components.
+- name: Enthralling Voice
+  text: 'While Nyxara sings her Luring Song, creatures charmed by it automatically fail every saving throw against her enchantment spells. When one affects them, it replaces the song''s effects for its duration: the spell''s save DC and ending conditions apply, and the creature acts as the spell directs. Creatures that can hear her singing but aren''t charmed by the song have disadvantage on saving throws against her enchantment spells.'
+- name: Magic Resistance
+  text: Nyxara has advantage on saving throws against spells and other magical effects.
+- name: Sorcery Points
+  text: Nyxara has 8 sorcery points and regains them after a long rest. She can spend them on Metamagic (see Bonus Actions), to cast *darkness* for 2 points, or to create spell slots.
+- name: Twinned Spell
+  text: When Nyxara casts a spell that targets only one creature and doesn't have a range of self, she can spend sorcery points equal to the spell's level (1 for a cantrip) to target a second creature in range with the same spell.
+actions:
+- multiattack: [{attack: Claw, times: 2}]
+- name: Claw
+  attack:
+    type: Melee Weapon Attack
+    ability: STR
+    range: reach 5 ft.
+    target: one target
+    damage:
+    - dice: 2d4
+      type: slashing
+- name: Luring Song
+  text: Nyxara sings. Each humanoid and giant within 300 feet of her that can hear her must succeed on a DC {DC} Wisdom saving throw or be charmed for as long as she keeps singing (a bonus action on each of her later turns). The song breaks as concentration does (taking damage forces a Constitution saving throw), though it doesn't stop her concentrating on a spell; if it breaks, she must start again. A charmed target is incapacitated and must move toward her by the most direct route, ignoring opportunity attacks. It repeats the saving throw at the end of each of its turns, before entering harmful terrain, and when it takes damage from anyone but Nyxara. On a success, it is immune to her song for 24 hours.
+- name: Khazaash's Toll
+  text: Nyxara expends all her soul dice (minimum 1) and rolls them. The creature bearing her Mark of Death, if within 60 feet of her, must make a DC {DC} Charisma saving throw. On a failed save, the target dies if its current hit points are equal to or less than the total; otherwise it takes necrotic damage equal to the total. On a successful save, it takes half as much damage.
+bonus_actions:
+- name: Quickened Spell
+  text: Nyxara spends 2 sorcery points to cast a spell with a casting time of 1 action.
+- name: Mark of Death
+  text: Nyxara marks one living creature she can see within 60 feet of her for 1 minute. Only one creature can bear the mark at a time; undead and constructs are immune. If the marked creature dies, she can move the mark to a new creature as a bonus action.

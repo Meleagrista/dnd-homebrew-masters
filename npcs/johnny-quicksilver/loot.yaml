@@ -1,0 +1,9 @@
+# Loot Dropped. Every key is required; use "" or [] for none. Format: guides/reference/npc-details.md.
+coins: 23 gp and 40 sp in a belt pouch
+gear: [dagger, thieves' tools, fine clothes, a deck of marked cards]
+other: [a forged writ of passage]
+items:
+  - item: dead-genies-ring
+    note: >-
+      The ring of Johnny's old patron, a genie that gave him his lightning magic.
+      Khazaash, patron of death, killed the genie when Johnny signed his new contract.

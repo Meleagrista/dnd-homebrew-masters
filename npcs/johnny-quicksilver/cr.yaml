@@ -1,0 +1,34 @@
+# Challenge rating inputs. Everything that changes a number is listed here; the base
+# numbers (HP, AC, DC, attacks) come from the stat block. See guides/reference/challenge-rating.md.
+name: Johnny
+pronoun: he
+page: npc.html
+
+defense:
+  hp_multiplier: none
+  hp_bonus:
+    - {name: Transferred Debt, rule: damage-avoidance, value: 15, prose: Transferred Debt adds about 15 more}
+  ac_bonus:
+    - {name: Additional Save, rule: saves, value: 2, prose: three saves}
+    - {name: Favorable Omen, rule: luck, value: 1, prose: Favorable Omen}
+    - {name: Stormborne Stride, rule: flying-conditional, value: 1, prose: Stormborne Stride}
+
+offense:
+  compare: dc
+  compare_from: Spellcasting
+  compare_bonus:
+    - {name: Eye of the Storm, rule: save-disadvantage, value: 4, prose: Eye of the Storm adds about 4 to his DC on lightning saves}
+  rounds:
+    - summary: "*lightning bolt*, two targets"
+      damage:
+        - {name: lightning bolt (4th level), dice: 9d6 + 5, times: 1, targets: 2}
+    - summary: "*thunder step*, two targets"
+      damage:
+        - {name: thunder step (4th level), dice: 4d10, times: 1, targets: 2}
+    - summary: "*agonizing blast*"
+      damage:
+        - {name: eldritch blast, dice: 1d10 + 5, times: 2, targets: 1}
+
+final:
+  rounding: none
+  rounding_reason: ""

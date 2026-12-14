@@ -1,0 +1,7 @@
+# Loot Dropped. Every key is required; use "" or [] for none. Format: guides/reference/npc-details.md.
+coins: 15 gp and 12 sp
+gear: [a stage costume, a hand mirror, a component pouch]
+other: [sealed orders from Khazaash's army]
+items:
+  - item: harpys-mummified-claw
+    note: Nyxara's own claw, lost during Khazaash's trials.
