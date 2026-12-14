@@ -20,7 +20,7 @@ Rules may have `icon: <file name>` in the front matter (a file from `.toolkit/as
 
 This folder is for your own rules (The Soul Collector, Oath of the Reaper, Drakkar Knight, the Harpy, Reptilard, Slime, Steppe Orc and Steppe Kobold races). Published material written up in our own words lives in `.toolkit/data/<kind>/`. The Rules catalog lists everything, filtered by source (Base, Homebrew or a book); Creations lists only your own.
 
-**A picture for a race.** Put it in `images/` inside `races/`, named like the race (`harpy.png`, `steppe-orc.jpg`, or `dwarf.jpg` for a published one). It shows on the race's card and page in Reference › Races.
+**A picture for a race.** Put it in `images/` inside `races/`, named like the race (`harpy.png`, `steppe-orc.jpg`, or `dwarf.jpg` for a published one). It shows on the race's card and page in Reference › Races. Pictures of published races and classes belong to the toolkit (`.toolkit/data/images/`); keep only your own here.
 
 **Extra lore in a race.** Put it after a line of `---` at the end of the file. It shows last, in a panel titled *Lore*; write `--- Your title` to name the panel yourself. Each `***Name.***` paragraph in it gets its own small heading (the Steppe Orc clans, for example).
 
