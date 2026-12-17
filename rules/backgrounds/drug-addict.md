@@ -13,9 +13,9 @@ New homebrew background. The dependency is a story element (the player decides w
 
 You have lived with a dependency on drugs, and it shaped your past, your habits and the people you know. How it shows up in play, and whether you are still using, is for you and your table to decide.
 
-- **Skills:** Insight, Survival.
-- **Tools:** Poisoner's kit.
+- **Skills:** Medicine, Deception.
+- **Tools:** Herbalism kit.
 - **Languages:** One of your choice.
-- **Equipment:** A set of common clothes, a poisoner's kit, a vial of the substance you depend on (or the empty vial), a keepsake from before the habit, and a pouch containing 5 gp.
+- **Equipment:** A set of common clothes, an herbalism kit, a vial of the substance you depend on (or the empty vial), a keepsake from before the habit, and a pouch containing 5 gp.
 
-***Street Knowledge.*** You have advantage on saving throws against effects caused by narcotics: drugs that intoxicate, sedate or alter the mind.
+***Seen Worse.*** You have advantage on saving throws against effects caused by narcotics: drugs that intoxicate, sedate or alter the mind.
