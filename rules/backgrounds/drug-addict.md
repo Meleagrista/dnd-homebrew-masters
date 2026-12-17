@@ -15,7 +15,7 @@ You have lived with a dependency on drugs, and it shaped your past, your habits 
 
 - **Skills:** Medicine, Deception.
 - **Tools:** Herbalism kit.
-- **Languages:** One of your choice.
+- **Languages:** Undercommon.
 - **Equipment:** A set of common clothes, an herbalism kit, a vial of the substance you depend on (or the empty vial), a keepsake from before the habit, and a pouch containing 5 gp.
 
 ***Seen Worse.*** You have advantage on saving throws against effects caused by narcotics: drugs that intoxicate, sedate or alter the mind.

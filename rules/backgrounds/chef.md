@@ -13,7 +13,7 @@ New homebrew background. Uses the cook's utensils tool proficiency. No feat.
 
 You cooked for a living, in a tavern kitchen, a noble household or a traveling camp, and learned that a good meal opens doors.
 
-- **Skills:** Persuasion, Survival.
+- **Skills:** Nature, Intimidation.
 - **Tools:** Cook's utensils.
 - **Languages:** One of your choice.
 - **Equipment:** A set of cook's utensils, a good kitchen knife, a pouch of rare spices, a set of common clothes, and a pouch containing 10 gp.
