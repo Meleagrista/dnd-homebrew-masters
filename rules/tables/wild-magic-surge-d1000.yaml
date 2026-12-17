@@ -3,12 +3,13 @@
 name: Wild Magic Surge
 topic: Wild Magic Surge
 mode: d1000
+order: 3
 die: d1000
 start: 0
 source: Pandemonium Incarnate, by Sandro A.D. (Magical Games, Ink.)
 license: CC BY-NC 4.0, adapted (many entries replaced or rewritten, 900–999 added)
 short: Pandemonium Incarnate
-intro: "Roll a d1000 (three d10s, or a d10 for the hundreds and a d100): the hundreds digit picks the theme, from Raw Chaos (000-099) to Elder Calling (800-899), and 900-999 is the Jackpot, a hundred legendary boons. Effects talk about the Caster (who rolled) and the Target (who the magic hit). Text in [brackets] is for the GM only: do not read it aloud. The original table holds crude language, gore, one-hit kills and campaign-changing events, so agree on it with your table first."
+intro: "Roll a d1000 when a Wild Magic Surge happens, or type the roll you made, to see the effect. [Brackets] are for the GM only."
 entries:
   - roll: 0
     text: "Everything in a 30 ft. radius turns purple. Creatures in it have disadvantage on Stealth checks and can’t benefit from camouflage until the end of your next turn."
