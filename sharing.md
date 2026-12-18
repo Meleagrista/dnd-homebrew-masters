@@ -31,6 +31,10 @@ users:
 - Every email must also be allowed in the Cloudflare Access policy, or it can't log in.
 - Older lines still work: `dm` alone means admin, and a bare name (`Martín`) means that player.
 
+## DMs are players too
+
+Every DM can switch to their player copy with **Player view** in the line under the top bar (and back with **DM view**). The player copy is what a player named like the DM sees: their own characters, no spoilers. Nothing to add in `access.yaml`. **Log out** is on the same line.
+
 ## Worlds: what a DM sees
 
 A DM's worlds come after the `@`. Worldbuilding, Encounters (NPCs, monsters), their items and the Characters of their DM show only those worlds' content, plus whatever is in `world/shared/`. A DM with no `@` sees no world content. The admin sees every world. A player sees the worlds of the DMs who run their characters; a player without a character sees none.
