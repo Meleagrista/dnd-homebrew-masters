@@ -7,7 +7,7 @@ The website has one copy per role. Each person logs in and gets only their copy,
 | Role | Sees |
 |---|---|
 | **Admin** | Everything: every DM's content, every spoiler, every character. |
-| **DM** | Every tab. Shared content, their own content, spoilers for DMs and their own named spoilers. The characters whose `dm` is them, and the ones they play themselves (`player` spelled like their DM name), without the spoilers of the DM who runs those. |
+| **DM** | Every tab, limited to the worlds `access.yaml` gives them (see below) plus `shared`. Shared content, their own content, spoilers for DMs and their own named spoilers. The characters whose `dm` is them, and the ones they play themselves (`player` spelled like their DM name), without the spoilers of the DM who runs those. |
 | **Player** | Worldbuilding, Workshop, Characters (only their own) and Chronicles, plus the Reference catalogs. Shared content and the content of their characters' DMs. No spoilers. |
 | **Player without a character** | The same, without the Characters tab. |
 
@@ -20,7 +20,7 @@ On the server, in `/srv/docker/dnd-homebrew/config/access.yaml`, one line per em
 ```yaml
 users:
   you@gmail.com: admin
-  ana@gmail.com: dm Ana
+  ana@gmail.com: dm Ana @ argain, pabloland   # a DM and the worlds they run
   martin@gmail.com: player Martín
   martin.work@company.com: player Martín   # several emails can be the same person
   friend@gmail.com: player                 # no character yet
@@ -30,6 +30,14 @@ users:
 - A player's name is the `player` in their `character.json`. A DM's name is the one used in `owner`, `spoiler` and a character's `dm`.
 - Every email must also be allowed in the Cloudflare Access policy, or it can't log in.
 - Older lines still work: `dm` alone means admin, and a bare name (`Martín`) means that player.
+
+## Worlds: what a DM sees
+
+A DM's worlds come after the `@`. Worldbuilding, Encounters (NPCs, monsters), their items and the Characters of their DM show only those worlds' content, plus whatever is in `world/shared/`. A DM with no `@` sees no world content. The admin sees every world. A player sees the worlds of the DMs who run their characters; a player without a character sees none.
+
+Encounters and Characters get one tab per world when there are two or more. The Workshop's Player and DM fields are dropdowns filled from `access.yaml` (names only, never emails) plus the names already in the character files.
+
+The builder reads `access.yaml` from `/config/access.yaml` (mounted in `deploy/compose.yml`). On your own computer there is no such file: nothing is limited by world and the dropdowns list the names found in the characters.
 
 ## Characters: which DM
 
@@ -42,19 +50,9 @@ A character shows up for the DM named in its `dm` field (and for the admin):
 
 Without `dm`, only the admin sees the character (and its player).
 
-## Owner: content for one DM
+## Owner (shelved)
 
-Add `owner: Ana` to the top of a file and only Ana, the admin and Ana's players (the players whose characters have `"dm": "Ana"`) see it. Without `owner`, everyone sees it as usual.
-
-| What | Where the line goes |
-|---|---|
-| NPC, monster | front matter of `npc.md` / `monster.md` |
-| World doc | its front matter |
-| Rule (race, subclass, feat, background...) | its front matter |
-| Spell | a top-level line in its `.yaml` |
-| Magic item | a comment on the first line of `item.html`: `<!-- owner: Ana -->` |
-
-NPCs and monsters are never shown to players anyway; `owner` keeps them from the other DMs.
+`owner: Ana` in a file's header is ignored for now: worlds decide what a DM sees. The lines can stay where they are.
 
 ## Spoilers
 
