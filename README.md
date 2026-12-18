@@ -5,17 +5,6 @@ Everything the players must not see: NPCs, monsters, magic items, your own spell
 ## Folders
 
 ```
-npcs/
-  <npc>/                one folder per NPC, lowercase-with-dashes (johnny-quicksilver)
-    npc.md              pages 1, 3 and 4: lore, Meeting, Facing (required)
-    statblock.yaml      page 2: the stat block (required)
-    loot.yaml           the Loot Dropped box (optional)
-    cr.yaml             the Challenge Rating Estimation box (optional)
-    images/             the portrait; your original drawings in images/source/
-monsters/
-  <monster>/            monster.md + statblock.yaml (one page)
-items/
-  <item>/               item.html: a magic item, DMG style
 spells/                 <spell>.yaml: spells you made (source: Homebrew)
 rules/
   subclasses/ races/ feats/ backgrounds/ features/ boons/    one <rule>.md each
@@ -24,10 +13,22 @@ rules/
   source/               originals of your own material
 world/
   <world>/              world.md + sectors/ people/ organizations/ creeds/ figures/ events/ myths/, one <doc>.md each
+    npcs/
+      <npc>/            one folder per NPC, lowercase-with-dashes (johnny-quicksilver)
+        npc.md          pages 1, 3 and 4: lore, Meeting, Facing (required)
+        statblock.yaml  page 2: the stat block (required)
+        loot.yaml       the Loot Dropped box (optional)
+        cr.yaml         the Challenge Rating Estimation box (optional)
+        images/         the portrait; your original drawings in images/source/
+    monsters/
+      <monster>/        monster.md + statblock.yaml (one page)
+    items/
+      <item>/           item.html: a magic item, DMG style
+  shared/               npcs/ monsters/ items/ that belong to no world or to several (no world.md)
   source/               originals
 ```
 
-Folder names are unique across all categories (an NPC and an item can't share one): the toolkit's commands, the built pages and loot references use just the name.
+NPCs, monsters and items are grouped by world only to keep the folders tidy: the website shows them all the same. Folder names are unique across all categories and worlds (an NPC and an item can't share one): the toolkit's commands, the built pages and loot references use just the name.
 
 ## Starting something new
 
