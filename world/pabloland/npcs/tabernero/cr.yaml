@@ -1,0 +1,33 @@
+# Challenge rating inputs for the Challenge Rating Estimation note.
+# The base numbers (hit points, AC, attack bonus, save DC, attack damage) are read from the stat block.
+# Here you list everything else that changes them, and the fight plan. Every key is required.
+# Full reference: guides/reference/challenge-rating.md, "Using the calculator".
+# Check your working any time with:  python dnd.py cr <folder>
+
+name: "[Short name used in the note, e.g. Johnny]"
+pronoun: he              # he | she | they | it
+page: npc.html           # the page with the stat block
+
+defense:
+  hp_multiplier: none    # or {rule: resistances, value: 1.5, prose: ...} with 3+ damage types
+  hp_bonus: []           # e.g. - {name: Transferred Debt, rule: damage-avoidance, value: 15, prose: Transferred Debt adds about 15 more}
+  ac_bonus: []           # e.g. - {name: Magic Resistance, rule: magic-resistance, value: 2, prose: Magic Resistance}
+
+offense:
+  compare: attack        # attack | dc
+  compare_from: "[Action name, or Spellcasting for the save DC]"
+  compare_bonus: []      # e.g. - {name: Eye of the Storm, rule: save-disadvantage, value: 4, prose: ...}
+  rounds:                # all three rounds, each written out in full
+    - summary: "[what happens in round 1, e.g. two Claw hits]"
+      damage:
+        - {attack: "[Action name]", times: 1, targets: 1}
+    - summary: "[round 2]"
+      damage:
+        - {name: "[spell or feature]", dice: 1d6, times: 1, targets: 1}
+    - summary: "[round 3]"
+      damage:
+        - {name: "[spell or feature]", dice: 1d6, times: 1, targets: 1}
+
+final:
+  rounding: none         # none | down | up (only when the average is exactly halfway)
+  rounding_reason: ""    # with down or up, e.g. "a glass cannon"

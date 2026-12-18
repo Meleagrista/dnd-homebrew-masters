@@ -1,0 +1,40 @@
+# Stat block (page 2). You give the scores and the proficiency bonus; the toolkit works out
+# modifiers, saves, skills, passive Perception, spell DC and attack, attack to-hit and damage,
+# hit points and XP. Full reference: guides/reference/npc-details.md, "The stat block".
+name: "Holara"
+short_name: "Holara"    # the name in generated sentences (Johnny, not the full name)
+pronoun: she              # he, she, they or it
+size: Medium
+type: humanoid (firbolg)
+alignment: neutral
+armor_class: {value: 12, note: leather armor}     # or just a number: 12
+hit_points: {dice: 5d8, maximum: false}           # maximum: true gives "40 (maximum of 5d8 + 5)"
+speed: 30 ft.
+proficiency: 2
+scores: {STR: 10, DEX: 14, CON: 12, INT: 10, WIS: 12, CHA: 14}
+saving_throws: [DEX, CHA]
+skills:
+  proficient: [Perception]
+  expertise: []
+senses: ""                # e.g. darkvision 60 ft. (passive Perception is added for you)
+languages: Common
+challenge: 1
+spellcasting:             # delete if they don't cast spells; writes the Spellcasting trait and enables {DC}, {SPELL_ATTACK}
+  class: sorcerer         # any spellcasting class, eldritch knight, arcane trickster, or innate
+  level: 3
+  ability: CHA
+  spells:                 # each spell under its own level; slots come from the class table
+    cantrips: [fire bolt, minor illusion]
+    1: [shield, sleep]
+    2: [misty step]
+traits:
+  - name: "[Trait Name]"
+    text: "[What it does. Write *spell names* in asterisks for italics.]"
+actions:
+  - multiattack: [{attack: Dagger, times: 2}]   # delete if they attack once
+  - name: Dagger
+    attack: {type: Melee or Ranged Weapon Attack, ability: DEX, range: reach 5 ft. or range 20/60 ft., target: one target, damage: [{dice: 1d4, type: piercing}]}
+  - name: "[Action Name]"
+    text: "[What it does. Use {DC} for the spell save DC.]"
+bonus_actions: []
+reactions: []
