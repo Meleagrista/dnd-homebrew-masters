@@ -7,13 +7,13 @@ A death spawn is the last service a marked soul pays. When a creature bearing th
 
 ## Which Spawn Rises
 
-***By Strength.*** The stronger the creature, the stronger its spawn. It keeps the size of the body it came from.
+***By Strength.*** The stronger the creature, the stronger its spawn. The stat block shows a Death Spawn; the others differ only as the table shows. A spawn keeps the size of the body it came from.
 
-| Spawn | Rises from | CR |
-|---|---|---|
-| Lesser Death Spawn | CR 0–2 or level 1–4 | 1/4 |
-| Death Spawn | CR 3–5 or level 5–8 | 1 |
-| Greater Death Spawn | CR 6–9 or level 9–12 | 2 |
-| Elder Death Spawn | CR 10+ or level 13+ | 2 |
+| Spawn | From CR / level | CR | AC | HP | Slam |
+|---|---|---|---|---|---|
+| Lesser | 0–2 / 1–4 | 1/4 | 11 | 25 | +4, 1d8 + 2 |
+| Spawn | 3–5 / 5–8 | 1 | 12 | 40 | +5, 2d8 + 3 |
+| Greater | 6–9 / 9–12 | 2 | 13 | 55 | +6, 2d8 + 4, +1d6 necrotic |
+| Elder | 10+ / 13+ | 2 | 14 | 70 | +7, 2d10 + 4, +2d6 necrotic |
 
 ***How Many.*** A warlock can control as many spawn at once as `their Charisma modifier (minimum of one)`.
