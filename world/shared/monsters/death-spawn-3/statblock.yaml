@@ -1,5 +1,5 @@
-# The Soul Collector's Death Spawn (homebrew/rules/subclasses/soul-collector.md), CR 3 tier.
-name: Death Spawn (CR 3)
+# The Soul Collector's Death Spawn (homebrew/rules/subclasses/soul-collector.md), tier 3; CR as calculated.
+name: Death Spawn (Tier 3)
 short_name: the spawn
 pronoun: it
 size: Medium
@@ -18,12 +18,12 @@ damage_immunities: poison
 condition_immunities: frightened, poisoned
 senses: ""
 languages: "—"
-challenge: 3
+challenge: 2
 traits:
   - name: Death's Tenacity
     text: The first time the spawn would drop to 0 hit points, roll a d6. On a 5 or 6, it drops to 1 hit point instead.
   - name: Bound Servant
-    text: The spawn acts right after its summoner on their turn and follows their commands without an action. It crumbles to dust at the end of its summoner's third turn after it rises.
+    text: The spawn acts on its summoner's turn, right after them, and obeys their commands, which cost them no action. At the end of its summoner's third turn after it rises, it crumbles to dust.
 actions:
   - name: Slam
     attack: {type: Melee Weapon Attack, ability: STR, range: reach 5 ft., target: one target, damage: [{dice: 2d8, type: bludgeoning}, {dice: 1d6, type: necrotic}]}
