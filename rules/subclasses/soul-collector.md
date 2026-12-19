@@ -44,7 +44,7 @@ You can expend soul dice in the following ways.
 
 ***Favorable Omen.*** When you make an attack roll, ability check, or saving throw, or when a creature makes an attack roll against you, you can expend one soul die after seeing the d20 but before the outcome is determined. You roll the die and add the number to your own roll or subtract it from the attacker's.
 
-***Summon Death Hound.*** As a bonus action, you expend one soul die to summon a Death Hound (see its stat block below) in an unoccupied space within 30 feet of you. It lasts for 1 minute, until it drops to 0 hit points, or until you summon another one.
+***Summon Death Hound.*** As a bonus action, you expend one soul die to summon a Death Hound (see Summons below) in an unoccupied space within 30 feet of you. It lasts for 1 minute, until it drops to 0 hit points, or until you summon another one.
 
 ***Death's Toll.*** As an action, you expend all your soul dice (minimum 1) and roll them. The creature bearing your Mark of Death, if within 60 feet of you, must make a Charisma saving throw against your spell save DC. On a failed save, the target dies if its current hit points are equal to or less than the total; otherwise it takes necrotic damage equal to the total. On a successful save, it takes half as much damage.
 
@@ -58,16 +58,9 @@ Once you use this feature, you can't use it again until you finish a short or lo
 
 ## Level 10: Spawn Harvest
 
-Starting at 10th level, when a creature bearing your Mark of Death is killed by one of your attacks or spells, or by your Death Hound, it rises at the start of your next turn as a Death Spawn under your control (see its stat block below). The spawn crumbles to dust at the end of your third turn after it rises.
+Starting at 10th level, when a creature bearing your Mark of Death is killed by one of your attacks or spells, or by your Death Hound, it rises at the start of your next turn as a Death Spawn under your control (see Summons below). The spawn crumbles to dust at the end of your third turn after it rises.
 
-The spawn's challenge rating depends on the challenge rating or level of the creature it came from:
-
-| Original CR / level | Spawn |
-|---|---|
-| CR 0–2 / level 1–4 | CR 1 |
-| CR 3–5 / level 5–8 | CR 2 |
-| CR 6–9 / level 9–12 | CR 3 |
-| CR 10+ / level 13+ | CR 4 |
+Which spawn rises depends on the challenge rating or level of the creature it came from (see Summons below).
 
 You can control a number of spawn at once equal to your Charisma modifier (minimum of one).
 
@@ -75,49 +68,34 @@ You can control a number of spawn at once equal to your Charisma modifier (minim
 
 At 14th level, the creature bearing your Mark of Death feels death breathing down its neck. While it bears the mark, it can't regain hit points and takes 2d6 psychic damage at the start of each of its turns. At the start of each of your turns, you can pull it up to 10 feet toward you; no saving throw is allowed. It also has disadvantage on its saving throw against your Death's Toll.
 
-## Stat Blocks
+## Summons
+
+The full stat blocks are in the Monsters catalog; the numbers that depend on you are below.
 
 ### Death Hound
 
-*Medium undead, neutral*
+Stat block: [Death Hound](/catalog/monsters#hb-death-hound) (shown for a 10th-level warlock with Charisma 18). Its numbers come from yours:
 
-- **Armor Class** 13 + half your proficiency bonus (rounded down)
-- **Hit Points** 5 + 5 × your warlock level
-- **Speed** 40 ft.
-
-| STR | DEX | CON | INT | WIS | CHA |
-|---|---|---|---|---|---|
-| 14 (+2) | 14 (+2) | 14 (+2) | 4 (−3) | 12 (+1) | 6 (−2) |
-
-- **Damage Immunities** necrotic, poison
-- **Condition Immunities** exhaustion, frightened, poisoned
-- **Senses** darkvision 60 ft.
-- **Languages** understands the languages you speak
-
-***Death Tracker.*** The hound always knows where the creature bearing your Mark of Death is, if it is within 1 mile.
-
-**Actions**
-
-***Bite.*** *Melee Attack:* your spell attack bonus, reach 5 ft. *Hit:* 1d8 + 2 + your proficiency bonus necrotic damage. If the target is the marked creature, it must succeed on a Strength saving throw against your spell save DC or be knocked prone.
-
-***Multiattack (level 10+).*** The hound makes two Bite attacks.
+| Statistic | Value |
+|---|---|
+| Armor Class | 13 + half your proficiency bonus (rounded down) |
+| Hit Points | 5 + 5 × your warlock level |
+| Bite to hit | your spell attack bonus |
+| Bite damage | 1d8 + 2 + your proficiency bonus necrotic |
+| Prone save DC | your spell save DC |
+| Bites per Attack | 1, or 2 from 10th level |
 
 It acts right after you in initiative and obeys your commands without you spending an action. If you give none, it attacks the marked creature or, if there is none, takes the Dodge action.
 
 ### Death Spawn
 
-*Medium (or the original creature's size) undead, neutral evil*
+The spawn that rises depends on the creature it came from. It keeps that creature's size.
 
-| CR | AC | HP | Melee attack | Damage |
-|---|---|---|---|---|
-| 1 | 11 | 25 | +4 | 1d8 + 2 bludgeoning |
-| 2 | 12 | 40 | +5 | 2d8 + 3 bludgeoning |
-| 3 | 13 | 55 | +6 | 2d8 + 4 bludgeoning + 1d6 necrotic |
-| 4 | 14 | 70 | +7 | 2d10 + 4 bludgeoning + 2d6 necrotic |
-
-- **Speed** 30 ft.
-- **Immunities** poison; poisoned, frightened
-
-***Death's Tenacity.*** The first time it would drop to 0 hit points, roll 1d6: on a 5–6 it drops to 1 hit point instead.
+| Original CR / level | Spawn | CR | AC | HP | Slam |
+|---|---|---|---|---|---|
+| CR 0–2 / level 1–4 | [Lesser Death Spawn](/catalog/monsters#hb-lesser-death-spawn) | 1 | 12 | 75 | +4, 2d8 + 2 bludgeoning |
+| CR 3–5 / level 5–8 | [Death Spawn](/catalog/monsters#hb-death-spawn) | 2 | 13 | 90 | +5, 2d8 + 3 bludgeoning + 1d6 necrotic |
+| CR 6–9 / level 9–12 | [Greater Death Spawn](/catalog/monsters#hb-greater-death-spawn) | 3 | 13 | 105 | +6, 2d8 + 4 bludgeoning + 2d6 necrotic |
+| CR 10+ / level 13+ | [Elder Death Spawn](/catalog/monsters#hb-elder-death-spawn) | 4 | 14 | 120 | +7, 2d10 + 4 bludgeoning + 2d6 necrotic |
 
 It acts on your turn, right after you, and follows your commands without you spending an action.
