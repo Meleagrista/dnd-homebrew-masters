@@ -7,8 +7,13 @@ A death spawn is the last service a marked soul pays. When a creature bearing th
 
 ## Which Spawn Rises
 
-***This Tier.*** A tier 3 spawn rises from a creature of CR 6–9 or level 9–12. It keeps the size of the body it came from.
+***Tiers.*** A tier 3 spawn rises from a creature of CR 6–9 or level 9–12. It keeps the size of the body it came from. The stronger the creature, the stronger its spawn:
 
-***The Other Tiers.*** The stronger the creature, the stronger its spawn: tier 1 from CR 0–2 or level 1–4, tier 2 from CR 3–5 or level 5–8, tier 4 from CR 10 or higher, or level 13 or higher.
+| Tier | Rises from | Spawn CR |
+|---|---|---|
+| 1 | CR 0–2 or level 1–4 | 1/4 |
+| 2 | CR 3–5 or level 5–8 | 1 |
+| 3 | CR 6–9 or level 9–12 | 2 |
+| 4 | CR 10+ or level 13+ | 2 |
 
-***How Many.*** A warlock can control as many spawn at once as their Charisma modifier (minimum of one).
+***How Many.*** A warlock can control as many spawn at once as `their Charisma modifier (minimum of one)`.
