@@ -1,4 +1,4 @@
-# The Soul Collector's Elder Death Spawn (homebrew/rules/subclasses/soul-collector.md); CR as calculated.
+# The Soul Collector's Elder Death Spawn (homebrew/rules/subclasses/soul-collector.md); numbers tuned to land its intended CR.
 name: Elder Death Spawn
 short_name: the spawn
 pronoun: it
@@ -6,7 +6,7 @@ size: Medium
 type: undead
 alignment: neutral evil
 armor_class: 14
-hit_points: "70"
+hit_points: "120"
 speed: 30 ft.
 proficiency: 2
 scores: {STR: 18, DEX: 10, CON: 14, INT: 3, WIS: 8, CHA: 5}
@@ -18,7 +18,7 @@ damage_immunities: poison
 condition_immunities: frightened, poisoned
 senses: ""
 languages: "—"
-challenge: 2
+challenge: 4
 traits:
   - name: Death's Tenacity
     text: The first time the spawn would drop to 0 hit points, roll a d6. On a 5 or 6, it drops to 1 hit point instead.

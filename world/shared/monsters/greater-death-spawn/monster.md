@@ -11,9 +11,9 @@ A death spawn is the last service a marked soul pays. When a creature bearing th
 
 | Spawn | Rises from | CR |
 |---|---|---|
-| Lesser Death Spawn | CR 0–2 or level 1–4 | 1/4 |
-| Death Spawn | CR 3–5 or level 5–8 | 1 |
-| Greater Death Spawn | CR 6–9 or level 9–12 | 2 |
-| Elder Death Spawn | CR 10+ or level 13+ | 2 |
+| Lesser Death Spawn | CR 0–2 or level 1–4 | 1 |
+| Death Spawn | CR 3–5 or level 5–8 | 2 |
+| Greater Death Spawn | CR 6–9 or level 9–12 | 3 |
+| Elder Death Spawn | CR 10+ or level 13+ | 4 |
 
 ***How Many.*** A warlock can control as many spawn at once as `their Charisma modifier (minimum of one)`.
