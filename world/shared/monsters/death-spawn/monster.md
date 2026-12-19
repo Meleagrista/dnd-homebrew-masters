@@ -2,6 +2,7 @@
 name: Death Spawn
 quote: It was yours to collect. Now it fights for you.
 quote_by: a Soul Collector warlock
+wide_tables: true
 ---
 A death spawn is the last service a marked soul pays. When a creature bearing the Mark of Death of a Soul Collector warlock of 10th level or higher dies to the warlock's attack, spell or Death Hound, its body rises at the start of the warlock's next turn and fights for them. At the end of the warlock's third turn after that, it falls to dust.
 
