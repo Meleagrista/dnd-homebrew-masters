@@ -1,0 +1,49 @@
+name: Wyrmslime
+short_name: the wyrmslime
+pronoun: it
+size: Large
+type: ooze
+alignment: unaligned
+armor_class: {value: 11, note: natural armor}
+hit_points: {dice: 14d10, maximum: false}
+speed: 30 ft., climb 30 ft., swim 30 ft.
+proficiency: 3
+scores: {STR: 18, DEX: 8, CON: 16, INT: 3, WIS: 8, CHA: 6}
+saving_throws: []
+skills:
+  proficient: []
+  expertise: []
+damage_immunities: acid
+damage_resistances: slashing
+condition_immunities: blinded, charmed, deafened, exhaustion, frightened, prone
+senses: blindsight 60 ft. (blind beyond this radius)
+languages: "—"
+challenge: 5
+traits:
+  - name: Amorphous
+    text: The wyrmslime can move through a space as narrow as 1 inch wide without squeezing.
+  - name: Dragon Guise
+    text: From more than 30 feet away, the wyrmslime looks like a dragon unless a creature succeeds on a DC 14 Intelligence (Investigation) check. Touching it reveals the truth.
+  - name: Corrosive Body
+    text: A creature that touches the wyrmslime or hits it with a melee attack within 5 feet takes 4 (1d8) acid damage. A nonmagical weapon that hits it takes a cumulative −1 penalty to damage rolls, and is destroyed at −5.
+actions:
+  - multiattack: [{attack: Bite, times: 1}, {attack: Claw, times: 2}]
+  - name: Bite
+    attack: {type: Melee Weapon Attack, ability: STR, range: reach 10 ft., target: one target,
+             damage: [{dice: 2d8, type: bludgeoning}, {dice: 2d6, type: acid}]}
+  - name: Claw
+    attack: {type: Melee Weapon Attack, ability: STR, range: reach 5 ft., target: one target,
+             damage: [{dice: 1d6, type: bludgeoning}, {dice: 1d6, type: acid}]}
+  - name: Acid Breath
+    uses: recharge 5-6
+    save: {ability: DEX, dc: CON}
+    area: each creature in a 30-foot line that is 5 feet wide
+    damage: [{dice: 8d6, type: acid}]
+    on_success: half
+  - name: False Roar
+    uses: recharge 5-6
+    text: Each creature of the wyrmslime's choice within 60 feet that can hear it must succeed on a DC 14 Wisdom saving throw or be frightened of it for 1 minute, repeating the save at the end of each of its turns. A creature that has seen through its Dragon Guise is unaffected.
+bonus_actions: []
+reactions:
+  - name: Split
+    text: When the wyrmslime is Medium or larger, has at least 10 hit points and takes lightning or slashing damage, it splits into two oozes one size smaller, each with half its hit points (rounded down). Below Large they lose Dragon Guise and False Roar.

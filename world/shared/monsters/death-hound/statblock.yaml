@@ -1,0 +1,34 @@
+# The Soul Collector's Death Hound (homebrew/rules/subclasses/soul-collector.md), worked out for an 8th-level warlock
+# with Charisma 18 (spell attack +7, save DC 15). Scaling is on the monster page.
+name: Death Hound
+short_name: the hound
+pronoun: it
+size: Medium
+type: undead
+alignment: neutral
+armor_class: 14
+hit_points: 45 (5 + 5 × warlock level)
+speed: 40 ft.
+proficiency: 3
+scores: {STR: 14, DEX: 14, CON: 14, INT: 4, WIS: 12, CHA: 6}
+saving_throws: []
+skills:
+  proficient: []
+  expertise: []
+damage_immunities: necrotic, poison
+condition_immunities: exhaustion, frightened, poisoned
+senses: darkvision 60 ft.
+languages: understands the languages of its summoner
+challenge: 2
+traits:
+  - name: Death Tracker
+    text: The hound always knows where the creature bearing its summoner's Mark of Death is, if it is within 1 mile.
+  - name: Bound Servant
+    text: The hound acts right after its summoner in initiative and obeys their commands without an action. Without a command, it attacks the marked creature or, if there is none, takes the Dodge action.
+actions:
+  - name: Bite
+    attack: {type: Melee Attack, ability: STR, range: reach 5 ft., target: one target, to_hit_bonus: 2, damage_bonus: 3,
+             damage: [{dice: 1d8, type: necrotic}],
+             on_hit: "If the target bears the Mark of Death, it must succeed on a DC 15 Strength saving throw or be knocked prone."}
+bonus_actions: []
+reactions: []
