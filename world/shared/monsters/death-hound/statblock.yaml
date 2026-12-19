@@ -7,7 +7,7 @@ size: Medium
 type: undead
 alignment: neutral
 armor_class: 15
-hit_points: 55 (5 + 5 × warlock level)
+hit_points: 55 (`5 + 5 × warlock level`)
 speed: 40 ft.
 proficiency: 4
 scores: {STR: 14, DEX: 14, CON: 14, INT: 4, WIS: 12, CHA: 6}
@@ -30,6 +30,6 @@ actions:
   - name: Bite
     attack: {type: Melee Attack, ability: STR, range: reach 5 ft., target: one target, to_hit_bonus: 2, damage_bonus: 4,
              damage: [{dice: 1d8, type: necrotic}],
-             on_hit: "If the target bears the Mark of Death, it must succeed on a DC 16 Strength saving throw or be knocked prone."}
+             on_hit: "and if the target bears the Mark of Death, it must succeed on a DC 16 Strength saving throw or be knocked prone"}
 bonus_actions: []
 reactions: []

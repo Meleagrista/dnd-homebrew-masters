@@ -1,5 +1,5 @@
-name: Ooze Wyrm
-short_name: the ooze wyrm
+name: Ooze False Wyrm
+short_name: the false wyrm
 pronoun: it
 size: Large
 type: ooze
@@ -21,11 +21,11 @@ languages: "—"
 challenge: 5
 traits:
   - name: Amorphous
-    text: The ooze wyrm can move through a space as narrow as 1 inch wide without squeezing.
+    text: The false wyrm can move through a space as narrow as 1 inch wide without squeezing.
   - name: Dragon Guise
-    text: From more than 30 feet away, the ooze wyrm looks like a dragon unless a creature succeeds on a DC 14 Intelligence (Investigation) check. Touching it reveals the truth.
+    text: From more than 30 feet away, the false wyrm looks like a dragon unless a creature succeeds on a DC 14 Intelligence (Investigation) check. Touching it reveals the truth.
   - name: Corrosive Body
-    text: A creature that touches the ooze wyrm or hits it with a melee attack within 5 feet takes 4 (1d8) acid damage. A nonmagical weapon that hits it takes a cumulative −1 penalty to damage rolls, and is destroyed at −5.
+    text: A creature that touches the false wyrm or hits it with a melee attack within 5 feet takes 4 (1d8) acid damage. A nonmagical weapon that hits it takes a cumulative −1 penalty to damage rolls, and is destroyed at −5.
 actions:
   - multiattack: [{attack: Bite, times: 1}, {attack: Claw, times: 2}]
   - name: Bite
@@ -42,8 +42,8 @@ actions:
     on_success: half
   - name: False Roar
     uses: recharge 5-6
-    text: Each creature of the ooze wyrm's choice within 60 feet that can hear it must succeed on a DC 14 Wisdom saving throw or be frightened of it for 1 minute, repeating the save at the end of each of its turns. A creature that has seen through its Dragon Guise is unaffected.
+    text: Each creature of the false wyrm's choice within 60 feet that can hear it must succeed on a DC 14 Wisdom saving throw or be frightened of it for 1 minute, repeating the save at the end of each of its turns. A creature that has seen through its Dragon Guise is unaffected.
 bonus_actions: []
 reactions:
   - name: Split
-    text: When the ooze wyrm is Medium or larger, has at least 10 hit points and takes lightning or slashing damage, it splits into two oozes one size smaller, each with half its hit points (rounded down). Below Large they lose Dragon Guise and False Roar.
+    text: When the false wyrm is Medium or larger, has at least 10 hit points and takes lightning or slashing damage, it splits into two oozes one size smaller, each with half its hit points (rounded down). Below Large they lose Dragon Guise and False Roar.
