@@ -1,0 +1,42 @@
+# What the crossbows give the character who carries them (item_powers.py): the attacks always,
+# the features and their uses only when attuned. The item page (item.html) is the full text.
+attunement: true
+scaling:            # by character level, from the item's Scaling table
+  9:  {die: d4, far1: 1d4, far2: 2d4, far3: 3d4, join_far: 6d4, radiant: 1d6, join_radiant: 2d6, join: 1/short rest, threshold: 60}
+  13: {die: d6, far1: 1d6, far2: 2d6, far3: 3d6, join_far: 6d6, radiant: 1d6, join_radiant: 2d6, join: 1/short rest, threshold: 80}
+  17: {die: d6, far1: 1d6, far2: 2d6, far3: 3d6, join_far: 6d6, radiant: 2d6, join_radiant: 4d6, join: 2/short rest, threshold: 100}
+attacks:
+  - name: Bannerless Crossbow
+    kind: action
+    ranged: true
+    to_hit: DEX + PB + 2
+    damage: 1d6 + DEX + 2 piercing
+    notes: "Far Shot: +{far1} elemental at 30 ft., {far2} at 60 ft., {far3} at 90 ft., {far3} + {radiant} radiant at 100 ft. or more (acid, cold, fire, lightning or thunder). Range 150/600 ft.; no disadvantage within 5 ft. of an enemy; ignores half and three-quarters cover."
+  - name: Second Crossbow
+    kind: bonus
+    ranged: true
+    to_hit: DEX + PB + 2
+    damage: 1d6 + DEX + 2 piercing
+    notes: "Two Hands, Two Crossbows: after attacking with one crossbow, attack with the other. Far Shot applies."
+  - name: Join the Crossbows
+    kind: action
+    ranged: true
+    advantage: true
+    uses: "{join}"
+    to_hit: DEX + PB + 2
+    damage: 2d6 + DEX + 4 piercing + {join_far} elemental + {join_radiant} radiant
+    notes: "One attack with advantage with the crossbows locked together; Far Shot counts as 100 ft. or more, its dice doubled. They separate at the end of the turn."
+features:
+  - name: Narrator's Eye
+    kind: passive
+    text: Being within 5 ft. of an enemy doesn't give you disadvantage on attack rolls with the crossbows, and your attacks with them ignore half and three-quarters cover.
+  - name: Far Shot
+    kind: passive
+    text: "Each hit with a crossbow deals extra elemental damage of your choice (acid, cold, fire, lightning or thunder) by distance: {far1} at 30 ft. or more, {far2} at 60 ft., {far3} at 90 ft., {far3} + {radiant} radiant at 100 ft. or more."
+  - name: Read the Story
+    kind: bonus
+    text: Aim at a creature you can see within 150 ft. and learn its current hit points. The reading holds until it regains hit points.
+  - name: The Last Page
+    kind: action
+    uses: 1/day
+    text: Against a creature you have read whose current hit points are {threshold} or fewer, a bolt of light hits automatically and drops it to 0 hit points, even past traits that would keep it at 1 or stop it from dying.
