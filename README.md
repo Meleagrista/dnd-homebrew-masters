@@ -23,7 +23,7 @@ world/
     monsters/
       <monster>/        monster.md + statblock.yaml (one page)
     items/
-      <item>/           item.html: a magic item, DMG style
+      <item>/           item.html: a magic item, DMG style; optional item.yaml: what it gives a character (attacks, features)
   shared/               npcs/ monsters/ items/ that belong to no world or to several (no world.md)
   source/               originals
 ```
