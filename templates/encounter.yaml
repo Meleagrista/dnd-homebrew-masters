@@ -1,0 +1,13 @@
+# An encounter. Copy to world/<world>/encounters/<name>.yaml (world/shared/encounters/ if it
+# belongs to no world), fill it in and delete the lines you don't need. Guide: guides/encounters.md
+name: "{{NAME}}"          # optional: without it, it is called by its monsters
+spoiler: "[DM]"           # your DM name: only you and the admin see it
+monsters:                 # required. Folder name (yours) or base monster name in lowercase-with-dashes: how many
+  "[monster]": 1
+
+# Optional. Remove the # to use one.
+# party: "[party]"        # a file in the players repo's parties/, without .yaml. No party: leave it out
+# absent: ["[character]"]       # characters of that party who are not in this fight
+# characters: ["[character]"]   # characters outside the party who are
+# allies:                 # NPCs on the party's side: how many
+#   "[npc]": 1
