@@ -37,9 +37,9 @@ Every DM can switch to their player copy with **Player view** in the line under 
 
 ## Worlds: what a DM sees
 
-A DM's worlds come after the `@`. Worldbuilding, Encounters (NPCs, monsters), their items and the Characters of their DM show only those worlds' content, plus whatever is in `world/shared/`. A DM with no `@` sees no world content. The admin sees every world. A player sees the worlds of the DMs who run their characters; a player without a character sees none.
+A DM's worlds come after the `@`. Worldbuilding, Adventure (encounters, NPCs, monsters), their items and the Characters of their DM show only those worlds' content, plus whatever is in `world/shared/`. A DM with no `@` sees no world content. The admin sees every world. A player sees the worlds of the DMs who run their characters; a player without a character sees none.
 
-Encounters and Characters get one tab per world when there are two or more. The Workshop's Player and DM fields are dropdowns filled from `access.yaml` (names only, never emails) plus the names already in the character files.
+Adventure and Characters get a world filter when there are two or more. The Workshop's Player and DM fields are dropdowns filled from `access.yaml` (names only, never emails) plus the names already in the character files.
 
 The builder reads `access.yaml` from `/config/access.yaml` (mounted in `deploy/compose.yml`). On your own computer there is no such file: nothing is limited by world and the dropdowns list the names found in the characters.
 

@@ -1,0 +1,7 @@
+# Goes in world/argain/encounters/
+name: Pawns of the Harpy
+spoiler: Argenta
+monsters:
+  nyxara: 1
+  hobgoblin: 1
+  goblin: 6

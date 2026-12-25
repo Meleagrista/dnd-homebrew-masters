@@ -1,0 +1,6 @@
+# Goes in world/argain/encounters/
+name: Loose Cannon
+spoiler: Argenta
+monsters:
+  skellug: 1
+  dire-wolf: 2
