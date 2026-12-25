@@ -1,0 +1,6 @@
+# Goes in world/argain/encounters/
+name: Never Short of a Crew
+spoiler: Argenta
+monsters:
+  johnny-quicksilver: 1
+  bugbear: 2

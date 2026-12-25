@@ -1,17 +1,19 @@
 # Encounters
 
-An encounter is one small file: who fights, how many, and for which party.
-
-> **Not on the website yet.** These files are the agreed format. The Adventure tab and Workshop › Encounter that will read and make them are not built, and the toolkit's check does not look at them.
+An encounter is one small file: who fights, how many, and for which party. It shows in **Adventure**, only to its DM and the admin.
 
 ## Steps
 
-1. Copy [`templates/encounter.yaml`](../templates/encounter.yaml) to `world/<world>/encounters/`. Use `world/shared/encounters/` if it belongs to no world.
-2. Rename it in lowercase with hyphens: `bridge-ambush.yaml`.
-3. Fill it in and delete the lines you don't need.
-4. Commit and push.
+1. Open **Workshop › Encounter** on the website (or **New encounter** in Adventure).
+2. Add creatures, pick a party or an estimate, and write your notes.
+3. **Download YAML**. The first line of the file says which folder it goes in.
+4. Put it there, commit and push. The website shows it within about a minute.
 
-To delete an encounter, delete its file.
+To change one, open it in Adventure and press **Edit**, then download it again over the old file. To delete one, delete its file.
+
+Your draft stays in your browser until you replace it. There is no Save button yet.
+
+**By hand:** copy [`templates/encounter.yaml`](../templates/encounter.yaml) to `world/<world>/encounters/` (or `world/shared/encounters/` if it belongs to no world), name it in lowercase with hyphens (`bridge-ambush.yaml`) and fill it in. `python dnd.py check` in the toolkit lists anything wrong.
 
 ## Example
 
@@ -25,6 +27,8 @@ allies:
 monsters:
   hobgoblin: 1
   goblin: 4
+notes: |
+  Your text, as many lines as you want.
 ```
 
 ## Fields
@@ -35,14 +39,18 @@ monsters:
 | `spoiler` | Always write it | Your DM name. Only you and the admin see the encounter |
 | `name` | Optional | Without it, the encounter is called by its monsters |
 | `party` | Optional | The party's file name in the players repo's `parties/`, without `.yaml` |
-| `absent` | Optional | Characters of that party who miss this fight |
+| `estimate` | Optional | Instead of a party: `{characters: 4, level: 3}` |
+| `absent` | Optional | Characters of the party who miss this fight |
 | `characters` | Optional | Characters outside the party who join it |
 | `allies` | Optional | NPCs on the party's side, and how many |
+| `notes` | Optional | Terrain, tactics, what starts the fight. `notes: \|` and the text under it, indented |
 
 **Names of creatures and characters** are never the title on the page:
 
 - Your NPCs and monsters, and the characters: the folder name (`johnny-quicksilver`).
 - Base monsters: the name in lowercase with hyphens (`dire-wolf`).
+
+The world is the folder the file is in, not a field.
 
 ## Difficulty
 
@@ -50,4 +58,4 @@ Nothing calculated goes in the file. Difficulty and XP are worked out from the c
 
 - It follows the 2014 rules: the monsters' XP, multiplied for how many there are, against what the party can take at its level.
 - **Allies** count by their level, like one more character, and take an equal share of the XP. An NPC without a level does not count towards the difficulty, but still takes a share.
-- **No party** means no difficulty, only the XP.
+- **No party or estimate** means no difficulty, only the XP.

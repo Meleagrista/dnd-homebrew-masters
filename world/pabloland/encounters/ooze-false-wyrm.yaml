@@ -1,0 +1,5 @@
+# Goes in world/pabloland/encounters/
+spoiler: Pablo
+party: rusted-swords-guild
+monsters:
+  ooze-false-wyrm: 1

@@ -25,7 +25,7 @@ world/
     items/
       <item>/           item.html: a magic item, DMG style; optional item.yaml: what it gives a character (attacks, features)
     encounters/
-      <encounter>.yaml  prepared fights (not on the website yet)
+      <encounter>.yaml  prepared fights
   shared/               npcs/ monsters/ items/ encounters/ that belong to no world or to several (no world.md)
   source/               originals
 templates/              what to copy to start an encounter
@@ -38,7 +38,7 @@ NPCs, monsters and items are grouped by world only to keep the folders tidy: the
 
 Copy the matching folder from the toolkit's [`templates/`](https://github.com/Meleagrista/dnd-homebrew/tree/main/templates) (`npc/`, `monster/`, `item/`, `spell.yaml`, `world/`) into the right folder here and fill it in. Replace every `{{NAME}}` and `[text in brackets]`: the toolkit's check lists any left. The catalogs' **Make my own version** button does the copying for you in the live preview.
 
-An encounter starts from [`templates/encounter.yaml`](templates/encounter.yaml) in this repo.
+An encounter is made in the website's **Workshop › Encounter**, which downloads the file, or by hand from [`templates/encounter.yaml`](templates/encounter.yaml) in this repo.
 
 ## Formats
 
