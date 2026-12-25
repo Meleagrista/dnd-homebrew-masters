@@ -24,8 +24,12 @@ world/
       <monster>/        monster.md + statblock.yaml (one page)
     items/
       <item>/           item.html: a magic item, DMG style; optional item.yaml: what it gives a character (attacks, features)
-  shared/               npcs/ monsters/ items/ that belong to no world or to several (no world.md)
+    encounters/
+      <encounter>.yaml  prepared fights (not on the website yet)
+  shared/               npcs/ monsters/ items/ encounters/ that belong to no world or to several (no world.md)
   source/               originals
+templates/              what to copy to start an encounter
+guides/                 how to write one
 ```
 
 NPCs, monsters and items are grouped by world only to keep the folders tidy: the website shows them all the same. Folder names are unique across all categories and worlds (an NPC and an item can't share one): the toolkit's commands, the built pages and loot references use just the name.
@@ -33,6 +37,8 @@ NPCs, monsters and items are grouped by world only to keep the folders tidy: the
 ## Starting something new
 
 Copy the matching folder from the toolkit's [`templates/`](https://github.com/Meleagrista/dnd-homebrew/tree/main/templates) (`npc/`, `monster/`, `item/`, `spell.yaml`, `world/`) into the right folder here and fill it in. Replace every `{{NAME}}` and `[text in brackets]`: the toolkit's check lists any left. The catalogs' **Make my own version** button does the copying for you in the live preview.
+
+An encounter starts from [`templates/encounter.yaml`](templates/encounter.yaml) in this repo.
 
 ## Formats
 
@@ -42,6 +48,7 @@ The toolkit's guides explain each format, step by step:
 |---|---|
 | NPCs: the four pages, stat block, loot, CR | [`guides/npcs.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/npcs.md) |
 | Items, spells and rules | [`guides/items-spells-rules.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/items-spells-rules.md) |
+| Encounters: prepared fights | [`guides/encounters.md`](guides/encounters.md) |
 | The world | [`guides/world.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/world.md) |
 | Every allowed value (tags, types, icons) | [`guides/pick-lists.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/pick-lists.md) |
 | Where each thing goes | [`guides/where-things-go.md`](https://github.com/Meleagrista/dnd-homebrew/blob/main/guides/where-things-go.md) |
