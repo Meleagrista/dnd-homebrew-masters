@@ -52,6 +52,8 @@ notes: |
 
 The world is the folder the file is in, not a field.
 
+**Your own monsters:** players can look up every monster in the Monsters catalog. To keep one secret, add `spoiler: true` under its name in `monster.md`; `check` reminds you when a monster in an encounter is still open to players.
+
 ## Difficulty
 
 Nothing calculated goes in the file. Difficulty and XP are worked out from the creatures and the characters' current levels, so they stay right when the party levels up.

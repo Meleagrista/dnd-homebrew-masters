@@ -1,5 +1,6 @@
 ---
 name: Ooze False Wyrm
+spoiler: true
 quote: The dragon dripped. Dragons don't drip.
 quote_by: a surviving treasure hunter
 ---
