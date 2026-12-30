@@ -4,7 +4,7 @@ An encounter is one small file: who fights, how many, and for which party. It sh
 
 ## Steps
 
-1. Open **Workshop › Encounter** on the website (or **New encounter** in Adventure).
+1. Open **Workshop › Encounter** on the website.
 2. Add creatures, pick a party or an estimate, and write your notes.
 3. **Download YAML**. The first line of the file says which folder it goes in.
 4. Put it there, commit and push. The website shows it within about a minute.
