@@ -9,7 +9,7 @@ The website has one copy per role. Each person logs in and gets only their copy,
 | **Admin** | Everything: every DM's content, every spoiler, every character. |
 | **DM** | Every tab, limited to the worlds `access.yaml` gives them (see below) plus `shared`. Shared content, their own content, spoilers for DMs and their own named spoilers. The characters whose `dm` is them, and the ones they play themselves (`player` spelled like their DM name), without the spoilers of the DM who runs those. |
 | **Player** | Worldbuilding, Workshop, Characters (only their own) and Chronicles, plus the Reference catalogs. Shared content and the content of their characters' DMs. No spoilers. |
-| **Player without a character** | The same, without the Characters tab. |
+| **Player without a character** | The same, with the Characters tab dimmed. |
 
 A DM with nothing of their own yet sees the shared content and no characters. The live home page on your computer always shows everything, like the admin.
 
