@@ -18,7 +18,6 @@ world/
         npc.md          pages 1, 3 and 4: lore, Meeting, Facing (required)
         statblock.yaml  page 2: the stat block (required)
         loot.yaml       the Loot Dropped box (optional)
-        cr.yaml         the Challenge Rating Estimation box (optional)
         images/         the portrait; your original drawings in images/source/
     monsters/
       <monster>/        monster.md + statblock.yaml (one page)
@@ -57,8 +56,8 @@ The toolkit's guides explain each format, step by step:
 Short version:
 
 - **Markdown files** (`npc.md`, rules, world docs) start with a front matter block between `---` lines (`name:`, `kind:`, `source:`, `summary:`...). Quote a value that has a colon in it.
-- **YAML files** (`statblock.yaml`, `loot.yaml`, `cr.yaml`, spells): two-space indent, no tabs. In stat block text write `{DC}`, `{CHA}`... instead of numbers.
-- **Stat blocks without typing YAML:** the toolkit's Workshop › Monster (DMs only) makes a monster or changes an NPC's or monster's `statblock.yaml`, with its CR worked out live. Lair actions go under `lair_actions:`; `legendary_per_round: 3` adds the legendary actions' opening line.
+- **YAML files** (`statblock.yaml`, `loot.yaml`, spells): two-space indent, no tabs. In stat block text write `{DC}`, `{CHA}`... instead of numbers.
+- **Stat blocks without typing YAML:** the toolkit's Workshop › Creature (DMs only) makes a monster or changes an NPC's or monster's `statblock.yaml`, with its CR worked out live. Lair actions go under `lair_actions:`; `legendary_per_round: 3` adds the legendary actions' opening line.
 - **Art**: drop the original in `images/source/` and run `python dnd.py art <slug> <image> --bg none|white|black` in the toolkit; it makes the page portrait.
 - **Spanish versions**: `page.es.md` next to `page.md` is the same page in Spanish.
 - **For one DM**: `owner: Ana` at the top (front matter; a top-level line in a spell's `.yaml`; `<!-- owner: Ana -->` on the first line of `item.html`). Only Ana, the admin and Ana's players see it; without it every DM sees it.

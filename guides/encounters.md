@@ -5,13 +5,13 @@ An encounter is one small file: who fights, how many, and for which party. It sh
 ## Steps
 
 1. Open **Workshop › Encounter** on the website.
-2. Add creatures, pick a party or an estimate, and write your notes.
-3. **Download YAML**. The first line of the file says which folder it goes in.
-4. Put it there, commit and push. The website shows it within about a minute.
+2. Answer the questions: who plays, how hard, what it looks like and who takes each place. **Fill** suggests creatures; you can also make a new one there.
+3. **Download**. When the fight has creatures you made or changed, it is a zip with every file in its folder; if not, the first line of the file says where it goes.
+4. Put the files there, commit and push. The website shows the fight within about a minute.
 
 To change one, open it in Adventure and press **Edit**, then download it again over the old file. To delete one, delete its file.
 
-Your draft stays in your browser until you replace it. There is no Save button yet.
+Unsaved work stays in your browser. In the live preview on your own computer, **Save** writes the files for you.
 
 **By hand:** copy [`templates/encounter.yaml`](../templates/encounter.yaml) to `world/<world>/encounters/` (or `world/shared/encounters/` if it belongs to no world), name it in lowercase with hyphens (`bridge-ambush.yaml`) and fill it in. `python dnd.py check` in the toolkit lists anything wrong.
 
