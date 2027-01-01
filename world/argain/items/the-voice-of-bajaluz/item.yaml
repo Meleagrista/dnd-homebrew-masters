@@ -1,0 +1,28 @@
+# What the pendant gives the character who wears it (item_powers.py), only when attuned.
+# The item page (item.html) is the full text.
+attunement: true
+scaling:            # by character level, from the item's Scaling table
+  9:  {audience: 1, mandate: 1/short rest, people: 1/day, orders: a one-word order to every enemy in the audience}
+  13: {audience: 1, mandate: 1/short rest, people: 1/day, orders: "one or two one-word orders, each to a part of the audience's enemies"}
+  17: {audience: 2, mandate: 2/short rest, people: 2/day, orders: "one or two one-word orders, each to a part of the audience's enemies"}
+features:
+  - name: Golden Tongue
+    kind: passive
+    text: You have advantage on Charisma (Persuasion) and Charisma (Deception) checks.
+  - name: A Voice That Carries
+    kind: passive
+    text: Your voice is heard clearly up to 300 ft. away, and every creature that speaks a language understands you.
+  - name: "Act I: Call for Attention"
+    kind: bonus
+    text: "Choose creatures within 60 ft. that can hear you, up to your pendant modifier + {audience} (your spellcasting ability modifier, or the highest of INT, WIS or CHA if you aren't a spellcaster): they are your audience until the combat ends or you use Act III. Each enemy among them makes a WIS save (DC 8 + your proficiency bonus + your pendant modifier) or can't take reactions until the start of your next turn."
+  - name: "Act II: Persuade"
+    kind: bonus
+    text: "Each ally in the audience gains temporary hit points equal to your level + your pendant modifier and advantage on its next attack roll. Each enemy in it makes a WIS save (pendant DC) or has disadvantage on attacks against allies in the audience until the end of its next turn. Only on a turn after Act I."
+  - name: "Act III: Mandate"
+    kind: action
+    uses: "{mandate}"
+    text: "Give {orders}: Flee, Kneel, Drop it, Halt or Attack (a creature you point out). Each makes a WIS save (pendant DC) or obeys on its next turn. The audience then disbands and the speech starts over from Act I. Only on a turn after Act II."
+  - name: The Voice of the People
+    kind: action
+    uses: "{people}"
+    text: "Each enemy within 120 ft. that can hear you makes a WIS save (pendant DC) or is charmed for 1 minute and stops fighting: no attacks and no damaging spells. It ends if the creature takes damage, and it repeats the save at the end of each of its turns. Each ally within 120 ft. gains temporary hit points equal to 14 + your pendant modifier and advantage on saving throws for 1 minute."
