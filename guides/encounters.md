@@ -24,15 +24,21 @@ Open the **Encounters** tab. **Right now** makes a fight on the spot: choose the
 ## Running it
 
 1. Open the encounter in **Adventure** and press **Run**.
-2. Say who plays (a party fills this in) and type the initiative the players rolled. Empty ones are rolled for you. Monsters of one kind share a roll unless you choose **Roll for each one**.
+2. Say who plays (the last party is there already) and type the initiative the players rolled, or press the die. Empty ones are rolled for you. Monsters of one kind share a roll unless you choose **Roll for each one**.
 3. Whoever's turn it is stays on the left. Tap someone in the list to make them the target; tap again to let go.
-4. Press an attack's bonus, or open a spell and press **Cast**. Choose whom it hits, then mark the hit or the saves and the damage. Nothing is spent until you have chosen. **Roll** buttons roll for you.
+4. Press an attack's bonus, or open a spell and press **Cast**. Choose whom it hits, then mark the hit or the saves and the damage. Nothing is spent until you have chosen. **Roll** buttons roll for you, the players' saving throws too.
 5. To change hit points by hand, type a number and press **Damage** or **Heal**. The **+** on others does it to them too: once for full, twice for half.
 6. When someone acts on another's turn, press **Someone else acts** or, on the target, **acts on**. Say what it is: an opportunity attack, a reaction, a legendary action, or nothing spent. It acts against whoever's turn it is, and then the turn goes on.
 7. **Next** moves on. **Undo** takes back the last thing, whatever it was.
 8. **Finish** shows the XP and moves the fight to the encounter's **History**, with its log.
 
 Close the page whenever you like: everything is saved as you go. The encounter's page then says **Continue** in that browser, and lists the fight under **Browse** in any other. Resuming it elsewhere moves the fight there.
+
+The page warns but never stops you. Whoever is out of reach, a used action or one target too many shows dimmed with the reason, and **Attack anyway** goes ahead.
+
+- **Down characters** roll their death saves on their turn. Damage while down counts as a failed one.
+- **Wild Shape** and summoning spells ask which creature. **+ Add a creature** brings in anyone in the middle of the fight.
+- **Conditions** from spells and attacks end when they should, and ask for the repeat save. Rage ends after a turn without attacking or taking damage. Those you set by hand stay until you take them off.
 
 ### On a map
 
