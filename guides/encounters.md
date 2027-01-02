@@ -15,6 +15,23 @@ Unsaved work stays in your browser. In the live preview on your own computer, **
 
 **By hand:** copy [`templates/encounter.yaml`](../templates/encounter.yaml) to `world/<world>/encounters/` (or `world/shared/encounters/` if it belongs to no world), name it in lowercase with hyphens (`bridge-ambush.yaml`) and fill it in. `python dnd.py check` in the toolkit lists anything wrong.
 
+## Running it
+
+1. Open the encounter in **Adventure** and press **Run**.
+2. Say who plays (a party fills this in) and type the initiative the players rolled. Empty ones are rolled for you. Monsters of one kind share a roll unless you choose **Roll for each one**.
+3. Whoever's turn it is stays on the left. Tap someone in the list to make them the target; tap again to let go.
+4. Type the damage and press **Damage** or **Heal**. Tapping an attack's bonus rolls it and fills in the damage. The **+** on others hits them too: once for full, twice for half.
+5. **Next** moves on. **Undo** takes back the last thing, whatever it was.
+6. **Finish** shows the XP and moves the fight to the encounter's **History**, with its log.
+
+Close the page whenever you like: everything is saved as you go. The encounter's page then says **Continue** in that browser, and lists the fight under **Browse** in any other. Resuming it elsewhere moves the fight there.
+
+Worth knowing:
+
+- Players' hit points are typed by you, not read from their pages. **Player HP** hides them.
+- Advantage and resistances are read from the creatures' and characters' texts. A trait worded in an unusual way may not show a hint.
+- Changing the encounter's file doesn't change a fight already started.
+
 ## Example
 
 ```yaml
