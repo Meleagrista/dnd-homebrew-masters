@@ -15,22 +15,46 @@ Unsaved work stays in your browser. In the live preview on your own computer, **
 
 **By hand:** copy [`templates/encounter.yaml`](../templates/encounter.yaml) to `world/<world>/encounters/` (or `world/shared/encounters/` if it belongs to no world), name it in lowercase with hyphens (`bridge-ambush.yaml`) and fill it in. `python dnd.py check` in the toolkit lists anything wrong.
 
+**The map:** the Workshop asks where it happens, and **The map** is the last panel afterwards. Paint the ground, set the size and drag everyone to where they start. An encounter's page shows its map, with **Edit map**.
+
+## Without preparing it
+
+Open the **Encounters** tab. **Right now** makes a fight on the spot: choose the party, add creatures and press **Run it now**. Nothing is written to a file. The tab also lists the prepared encounters, each with **Run**.
+
 ## Running it
 
 1. Open the encounter in **Adventure** and press **Run**.
 2. Say who plays (a party fills this in) and type the initiative the players rolled. Empty ones are rolled for you. Monsters of one kind share a roll unless you choose **Roll for each one**.
 3. Whoever's turn it is stays on the left. Tap someone in the list to make them the target; tap again to let go.
-4. Type the damage and press **Damage** or **Heal**. Tapping an attack's bonus rolls it and fills in the damage. The **+** on others hits them too: once for full, twice for half.
-5. **Next** moves on. **Undo** takes back the last thing, whatever it was.
-6. **Finish** shows the XP and moves the fight to the encounter's **History**, with its log.
+4. Press an attack's bonus, or open a spell and press **Cast**. Choose whom it hits, then mark the hit or the saves and the damage. Nothing is spent until you have chosen. **Roll** buttons roll for you.
+5. To change hit points by hand, type a number and press **Damage** or **Heal**. The **+** on others does it to them too: once for full, twice for half.
+6. When someone acts on another's turn, press **Someone else acts** or, on the target, **acts on**. Say what it is: an opportunity attack, a reaction, a legendary action, or nothing spent. It acts against whoever's turn it is, and then the turn goes on.
+7. **Next** moves on. **Undo** takes back the last thing, whatever it was.
+8. **Finish** shows the XP and moves the fight to the encounter's **History**, with its log.
 
 Close the page whenever you like: everything is saved as you go. The encounter's page then says **Continue** in that browser, and lists the fight under **Browse** in any other. Resuming it elsewhere moves the fight there.
+
+### On a map
+
+Press **Map** above the list (on a phone, the **Map** tab). Each square is 5 feet, and diagonals too.
+
+- Drag a creature, or tap a green square to move whoever's turn it is.
+- Distance, cover and reach are worked out. Area spells ask where they go.
+- When someone walks out of an enemy's reach, it asks whether the enemy takes its opportunity attack.
+- **Edit map** paints floor, blocked, difficult and dangerous squares, or puts a picture under them. That browser remembers it for the encounter's next fight.
+- To keep a map in the encounter's file, press **Copy for its file** and paste it there. A picture goes beside the file with the same name (`bridge-ambush.jpg`).
 
 Worth knowing:
 
 - Players' hit points are typed by you, not read from their pages. **Player HP** hides them.
 - Advantage and resistances are read from the creatures' and characters' texts. A trait worded in an unusual way may not show a hint.
 - Changing the encounter's file doesn't change a fight already started.
+
+## Trying it first
+
+**Simulate**, on the encounter's page, plays the fight by itself: once, with its log, or 1,000 times to see how it usually ends. Choose the party and whether it happens on a map; on a map, **replay** plays the fight, or goes through it step by step, with everyone's hit points beside it.
+
+It is a guide, not a promise. Monsters pick targets at random, the party finishes off the weakest and starts fresh, and abilities worded in an unusual way are left out.
 
 ## Example
 
@@ -60,6 +84,8 @@ notes: |
 | `absent` | Optional | Characters of the party who miss this fight |
 | `characters` | Optional | Characters outside the party who join it |
 | `allies` | Optional | NPCs on the party's side, and how many |
+| `map` | Optional | `map: \|` and a row of characters for each row of squares: `.` floor, `#` blocked, `~` difficult, `x` hurts |
+| `places` | Optional | Who starts where: `goblin: T5 T6`, a column letter and a row number from the top left. `party` is for whoever plays; a character's folder name, for that character |
 | `notes` | Optional | Terrain, tactics, what starts the fight. `notes: \|` and the text under it, indented |
 
 **Names of creatures and characters** are never the title on the page:

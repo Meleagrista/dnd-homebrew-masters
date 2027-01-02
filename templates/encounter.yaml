@@ -13,5 +13,14 @@ monsters:                 # required. Folder name (yours) or base monster name i
 # characters: ["[character]"]   # characters outside the party who are
 # allies:                 # NPCs on the party's side: how many
 #   "[npc]": 1
+# map: |                  # one character a square of 5 ft: . floor, # blocked, ~ difficult, x hurts
+#   ############
+#   #....~~....#
+#   #....##..x.#
+#   #..........#
+#   ############
+# places:                 # where each one starts: column letter and row number, from the top left
+#   party: B3 B4
+#   "[monster]": J3
 # notes: |                # terrain, tactics, what starts the fight...
 #   [Your text]
